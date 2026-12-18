@@ -1,0 +1,44 @@
+rules_version = '2';
+// avtotest20 — Firestore qoidalari. Firebase konsol → Firestore Database → Rules ga shu matnni qo'ying va «Publish».
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function isAdmin() { return signedIn() && exists(/databases/$(database)/documents/admins/$(request.auth.uid)); }
+    function isTeacher() { return signedIn() && (isAdmin() || exists(/databases/$(database)/documents/teachers/$(request.auth.uid))); }
+    function str(v, n) { return v is string && v.size() <= n; }
+
+    // Profil: ism, guruh, login, rol. Bittasini o'qish — har bir kirgan (ustoz o'quvchi ismini tekshiradi); ro'yxat — faqat admin.
+    match /users/{uid} {
+      allow get: if signedIn();
+      allow list: if isAdmin();
+      allow create, update: if signedIn() && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['name','group','login','rol','at'])
+        && str(request.resource.data.name, 40) && request.resource.data.name.size() >= 3
+        && str(request.resource.data.group, 20) && str(request.resource.data.login, 30)
+        && request.resource.data.rol in ['oquvchi','oqituvchi'];
+    }
+    // Tasdiqlangan o'qituvchilar — faqat admin yozadi
+    match /teachers/{uid} {
+      allow read: if signedIn();
+      allow write: if isAdmin();
+    }
+    // Administratorlar — faqat Firebase konsolidan qo'shiladi
+    match /admins/{uid} {
+      allow get: if signedIn() && request.auth.uid == uid;
+    }
+    // Test natijalari
+    match /results/{id} {
+      allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(['uid','name','group','topic','correct','total','at'])
+        && request.resource.data.uid == request.auth.uid
+        && exists(/databases/$(database)/documents/users/$(request.auth.uid))
+        && request.resource.data.name == get(/databases/$(database)/documents/users/$(request.auth.uid)).data.name
+        && request.resource.data.group == get(/databases/$(database)/documents/users/$(request.auth.uid)).data.group
+        && str(request.resource.data.topic, 120)
+        && request.resource.data.correct is int && request.resource.data.total is int
+        && request.resource.data.correct >= 0 && request.resource.data.correct <= request.resource.data.total && request.resource.data.total <= 200
+        && request.resource.data.at == request.time;
+      allow read: if isTeacher() || (signedIn() && resource.data.uid == request.auth.uid);
+    }
+  }
+}

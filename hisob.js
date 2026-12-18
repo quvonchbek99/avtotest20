@@ -1,0 +1,100 @@
+/* avtotest20 — hisoblar (login + parol) va natijalar. Alohida Firebase loyihasi: sozlama.js.
+   API (eski kurs kodlari bilan mos): window.kaAccount.{me, open, status, cloud, logout}, window.kaCloud.{ready, session, sendResult, listResultsPrefix, profil, ...} */
+(function () {
+  'use strict';
+  if (window.kaAccount) return;
+  var BASE = 'https://www.gstatic.com/firebasejs/13.0.0/', CFG = window.AT20_FIREBASE, DOM = '@hisob.avtotest20.uz', KEY = 'at20.me';
+  var P = null, ME = null, ST = null, stT = 0;
+  try { ME = JSON.parse(localStorage.getItem(KEY)) || null; } catch (e) {}
+  function emit() { try { window.dispatchEvent(new Event('ka-acc')); } catch (e) {} chip(); }
+  function saveMe(m) { ME = m; try { m ? localStorage.setItem(KEY, JSON.stringify(m)) : localStorage.removeItem(KEY); } catch (e) {} }
+  function load() {
+    if (!CFG) return Promise.reject({ code: 'sozlanmagan' });
+    return P = P || Promise.all([import(BASE + 'firebase-app.js'), import(BASE + 'firebase-auth.js'), import(BASE + 'firebase-firestore.js')]).then(function (m) {
+      var app = m[0].initializeApp(CFG), auth = m[1].getAuth(app), db = m[2].getFirestore(app), c = { A: m[1], F: m[2], auth: auth, db: db };
+      m[1].onAuthStateChanged(auth, function (u) {
+        if (!u) { if (ME) { saveMe(null); ST = null; emit(); } return; }
+        m[2].getDoc(m[2].doc(db, 'users', u.uid)).then(function (s) { var d = s.exists() ? s.data() : {}; saveMe({ cloud: u.uid, name: d.name || '', group: d.group || '', login: d.login || '', rol: d.rol || 'oquvchi' }); ST = null; emit(); });
+      });
+      return c;
+    });
+  }
+  var ex = function (c, col, id) { return c.F.getDoc(c.F.doc(c.db, col, id)).then(function (s) { return s.exists(); }, function () { return false; }); };
+  var K = {
+    ready: function () { return load().then(function (c) { return c.auth.authStateReady().then(function () { return true; }); }, function () { return false; }); },
+    session: function () { return load().then(function (c) { return c.auth.currentUser ? c.auth.currentUser.uid : null; }); },
+    uid: function () { return ME && ME.cloud; },
+    sendResult: function (topic, correct, total) {
+      return load().then(function (c) { var u = c.auth.currentUser; if (!u || !total || !ME) return false;
+        return c.F.addDoc(c.F.collection(c.db, 'results'), { uid: u.uid, name: ME.name, group: ME.group, topic: String(topic).slice(0, 120), correct: correct | 0, total: total | 0, at: c.F.serverTimestamp() }).then(function () { return true; }, function () { return false; }); });
+    },
+    listResultsPrefix: function (prefix, n) {
+      return load().then(function (c) { var p = String(prefix || ''), q = c.F.query(c.F.collection(c.db, 'results'), c.F.where('topic', '>=', p), c.F.where('topic', '<', p + '\uf8ff'), c.F.limit(n || 2000));
+        return c.F.getDocs(q).then(function (s) { var o = []; s.forEach(function (d) { var x = d.data(); o.push({ id: d.id, name: x.name, group: x.group, topic: x.topic, correct: x.correct | 0, total: x.total | 0, at: x.at && x.at.toDate ? x.at.toDate() : null }); }); return o; }); });
+    },
+    profil: function (uid) { return load().then(function (c) { if (!/^[A-Za-z0-9]{1,128}$/.test(String(uid))) return null; return c.F.getDoc(c.F.doc(c.db, 'users', String(uid))).then(function (s) { return s.exists() ? { name: s.data().name || '', group: s.data().group || '' } : null; }); }); },
+    /* admin */
+    requests: function () { return load().then(function (c) { return c.F.getDocs(c.F.query(c.F.collection(c.db, 'users'), c.F.where('rol', '==', 'oqituvchi'), c.F.limit(300))).then(function (s) { var o = []; s.forEach(function (d) { o.push({ uid: d.id, name: d.data().name, login: d.data().login, group: d.data().group }); }); return o; }); }); },
+    teachers: function () { return load().then(function (c) { return c.F.getDocs(c.F.collection(c.db, 'teachers')).then(function (s) { var o = {}; s.forEach(function (d) { o[d.id] = d.data(); }); return o; }); }); },
+    grant: function (uid, name) { return load().then(function (c) { return c.F.setDoc(c.F.doc(c.db, 'teachers', uid), { name: String(name || '').slice(0, 40), by: c.auth.currentUser.uid, at: c.F.serverTimestamp() }); }); },
+    revoke: function (uid) { return load().then(function (c) { return c.F.deleteDoc(c.F.doc(c.db, 'teachers', uid)); }); }
+  };
+  function status(age) {
+    if (!ME) return Promise.resolve(null);
+    if (ST && Date.now() - stT < (age == null ? 3e5 : age)) return Promise.resolve(ST);
+    return load().then(function (c) { return c.auth.authStateReady().then(function () { var u = c.auth.currentUser; if (!u) return null;
+      return Promise.all([ex(c, 'teachers', u.uid), ex(c, 'admins', u.uid)]).then(function (r) { ST = { signed: true, uid: u.uid, teacher: r[0], admin: r[1], rol: ME && ME.rol }; stT = Date.now(); return ST; }); }); }, function () { return null; });
+  }
+  /* kirish oynasi */
+  var css = '.at-bg{position:fixed;inset:0;z-index:2147483600;background:#0b1d40aa;display:grid;place-items:center;padding:14px;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}.at-dl{background:#fff;color:#16213a;border-radius:16px;padding:20px;width:min(420px,100%);max-height:92vh;overflow:auto;box-shadow:0 12px 40px #0006}.at-dl h2{margin:0 0 4px;font-size:22px}.at-dl p{margin:4px 0 0;color:#5c6781;font-size:14px}.at-tb{display:flex;background:#eef3fb;border-radius:12px;padding:4px;margin:14px 0 6px}.at-tb button{flex:1;border:0;background:none;padding:10px;border-radius:9px;font-weight:700;min-height:44px;cursor:pointer}.at-tb .on{background:#fff;box-shadow:0 1px 3px #0002}.at-dl label{display:block;font-weight:600;font-size:14px;margin:10px 0 4px}.at-dl input,.at-dl select{width:100%;box-sizing:border-box;border:1.5px solid #dfe5f0;border-radius:10px;padding:10px 12px;font:inherit;font-size:16px;min-height:44px}.at-rl{display:flex;gap:8px}.at-rl label{flex:1;margin:0;border:1.5px solid #dfe5f0;border-radius:10px;padding:10px;display:flex;gap:8px;align-items:center;cursor:pointer;font-weight:600}.at-rl input{width:20px;min-height:0}.at-go{width:100%;margin-top:16px;border:0;border-radius:12px;background:#ffb300;color:#1b1300;font-weight:800;font-size:17px;min-height:48px;cursor:pointer}.at-go:disabled{opacity:.6}.at-x{float:right;border:0;background:#eef3fb;border-radius:10px;width:40px;height:40px;font-size:18px;cursor:pointer}.at-er{color:#c62828!important;font-weight:600;min-height:20px}.at-chip{border:0;border-radius:20px;padding:7px 13px;font-weight:700;background:#ffffff22;color:#fff;cursor:pointer;font:inherit;font-weight:700}.at-chip.fx{position:fixed;top:10px;right:10px;z-index:50;background:#143a7a}.at-me{display:flex;gap:12px;align-items:center;margin:14px 0}.at-me b{display:block}.at-av{width:48px;height:48px;border-radius:50%;background:#143a7a;color:#fff;display:grid;place-items:center;font-weight:800;font-size:20px;flex:none}';
+  function el(h) { var d = document.createElement('div'); d.innerHTML = h; return d.firstElementChild; }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  var ERR = { 'auth/invalid-credential': 'Login yoki parol notoʻgʻri.', 'auth/wrong-password': 'Login yoki parol notoʻgʻri.', 'auth/user-not-found': 'Bunday login yoʻq.', 'auth/email-already-in-use': 'Bu login band — boshqasini tanlang.', 'auth/weak-password': 'Parol kamida 6 belgi boʻlsin.', 'auth/too-many-requests': 'Juda koʻp urinish. Birozdan keyin qayta urining.', 'auth/network-request-failed': 'Internet yoʻq yoki sekin.', sozlanmagan: 'Sayt hali sozlanmoqda — hisoblar tez orada ishlaydi.' };
+  function open(tab) {
+    if (!document.getElementById('at-css')) { var s = document.createElement('style'); s.id = 'at-css'; s.textContent = css; document.head.appendChild(s); }
+    var bg = el('<div class="at-bg" role="dialog" aria-modal="true" aria-label="Hisob"><div class="at-dl"></div></div>'), dl = bg.firstChild, close = function () { bg.remove(); };
+    bg.onclick = function (e) { if (e.target === bg) close(); }; bg.onkeydown = function (e) { if (e.key === 'Escape') close(); };
+    function draw(t) {
+      if (ME) {
+        dl.innerHTML = '<button class="at-x" aria-label="Yopish">✕</button><h2>Hisobim</h2><div class="at-me"><span class="at-av">' + esc((ME.name || '?')[0].toUpperCase()) + '</span><span><b>' + esc(ME.name) + '</b><p>' + esc(['Login: ' + ME.login, ME.group, ME.rol === 'oqituvchi' ? 'Oʻqituvchi' : 'Oʻquvchi'].filter(Boolean).join(' · ')) + '</p></span></div><p id="at-st"></p><button class="at-go" id="at-out" style="background:#eef3fb;color:#143a7a">Chiqish</button>';
+        status().then(function (s) { var e = dl.querySelector('#at-st'); if (!e) return; e.textContent = s && s.admin ? 'Siz administratorsiz.' : s && s.teacher ? 'Siz tasdiqlangan oʻqituvchisiz.' : ME.rol === 'oqituvchi' ? 'Oʻqituvchi soʻrovingiz administrator tasdigʻini kutmoqda.' : ''; });
+        dl.querySelector('#at-out').onclick = function () { load().then(function (c) { return c.A.signOut(c.auth); }).catch(function () {}).then(function () { saveMe(null); ST = null; emit(); close(); }); };
+      } else {
+        var reg = t === 'reg';
+        dl.innerHTML = '<button class="at-x" aria-label="Yopish">✕</button><h2>avtotest20</h2><p>Alohida hisob: kuvonch.uz hisobi bu yerda ishlamaydi.</p><div class="at-tb"><button data-t="in" class="' + (reg ? '' : 'on') + '">Kirish</button><button data-t="reg" class="' + (reg ? 'on' : '') + '">Roʻyxatdan oʻtish</button></div><form novalidate>' +
+          (reg ? '<label for="at-n">Ism va familiya</label><input id="at-n" maxlength="40" autocomplete="name" required><label for="at-g">Guruh (ixtiyoriy)</label><input id="at-g" maxlength="20" placeholder="masalan: 03-25"><label>Siz kimsiz?</label><div class="at-rl"><label><input type="radio" name="at-r" value="oquvchi" checked>Oʻquvchi</label><label><input type="radio" name="at-r" value="oqituvchi">Oʻqituvchi</label></div>' : '') +
+          '<label for="at-l">Login</label><input id="at-l" maxlength="30" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="masalan: Axmadustoz" required><label for="at-p">Parol</label><input id="at-p" type="password" minlength="6" autocomplete="' + (reg ? 'new-password' : 'current-password') + '" required>' +
+          '<p class="at-er" id="at-er" role="alert"></p><button class="at-go">' + (reg ? 'Hisob ochish' : 'Kirish') + '</button>' + (reg ? '' : '<p>Parolni unutsangiz, ustozingiz yoki administratorga murojaat qiling.</p>') + '</form>';
+        Array.prototype.forEach.call(dl.querySelectorAll('[data-t]'), function (b) { b.onclick = function () { draw(b.getAttribute('data-t')); }; });
+        dl.querySelector('form').onsubmit = function (e) {
+          e.preventDefault(); var er = dl.querySelector('#at-er'), go = dl.querySelector('.at-go'), L = dl.querySelector('#at-l').value.trim(), pw = dl.querySelector('#at-p').value;
+          if (!/^[A-Za-z0-9_.]{3,30}$/.test(L)) { er.textContent = 'Login 3–30 ta lotin harfi yoki raqamdan iborat boʻlsin.'; return; }
+          if (pw.length < 6) { er.textContent = 'Parol kamida 6 belgi boʻlsin.'; return; }
+          var nm = reg ? dl.querySelector('#at-n').value.trim().replace(/\s+/g, ' ') : '', gr = reg ? dl.querySelector('#at-g').value.trim() : '', rl = reg ? dl.querySelector('[name=at-r]:checked').value : '';
+          if (reg && nm.length < 3) { er.textContent = 'Ism va familiyangizni yozing.'; return; }
+          go.disabled = true; er.textContent = '';
+          var mail = L.toLowerCase() + DOM;
+          load().then(function (c) {
+            if (!reg) return c.A.signInWithEmailAndPassword(c.auth, mail, pw);
+            return c.A.createUserWithEmailAndPassword(c.auth, mail, pw).then(function (r) { var d = { name: nm, group: gr, login: L, rol: rl, at: c.F.serverTimestamp() }; return c.F.setDoc(c.F.doc(c.db, 'users', r.user.uid), d).then(function () { saveMe({ cloud: r.user.uid, name: nm, group: gr, login: L, rol: rl }); }); });
+          }).then(function () { setTimeout(function () { emit(); close(); }, 400); }, function (x) { go.disabled = false; er.textContent = ERR[x && x.code] || 'Xatolik: ' + (x && (x.code || x.message) || ''); });
+        };
+        setTimeout(function () { var f = dl.querySelector('input'); f && f.focus(); }, 30);
+      }
+      dl.querySelector('.at-x').onclick = close;
+    }
+    draw(tab); document.body.appendChild(bg);
+  }
+  /* yuqoridagi hisob tugmasi */
+  function chip() {
+    if (!document.body || document.documentElement.dataset.noChip !== undefined) return;
+    if (!document.getElementById('at-css')) { var s = document.createElement('style'); s.id = 'at-css'; s.textContent = css; document.head.appendChild(s); }
+    var c = document.getElementById('at-chip'), host = document.querySelector('.top .sp');
+    if (!c) { c = document.createElement('button'); c.id = 'at-chip'; c.type = 'button'; c.onclick = function () { open(); }; if (host) host.after(c); else document.body.appendChild(c); c.className = 'at-chip' + (host ? '' : ' fx'); }
+    c.textContent = ME ? '👤 ' + (ME.name || 'Hisob').split(' ')[0] : 'Kirish';
+  }
+  window.kaAccount = { me: function () { return ME; }, open: open, status: status, cloud: function () { return load().then(function () { return K; }, function () { return null; }); }, logout: function () { return load().then(function (c) { return c.A.signOut(c.auth); }); } };
+  window.kaCloud = K;
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', chip); else chip();
+  if (CFG) load().catch(function () {});
+})();
