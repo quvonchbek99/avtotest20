@@ -1,5 +1,5 @@
 // Kuvonch Dars — kirish serveri (Cloudflare Worker).
-// Sozlamalar (Settings → Variables and Secrets): LIVEKIT_URL (wss://...), LIVEKIT_KEY, LIVEKIT_SECRET, HOST_PASS, ORIGINS (https://kuvonch.uz,https://texnikum1son.uz)
+// Sozlamalar (Settings → Variables and Secrets): LIVEKIT_URL (wss://...), LIVEKIT_KEY, LIVEKIT_SECRET, HOST_PASS, ORIGINS (https://quvonchbek99.github.io,https://texnikum1son.uz)
 const b64 = b => btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 const enc = new TextEncoder();
 async function jwt(env, claims, ttl) {

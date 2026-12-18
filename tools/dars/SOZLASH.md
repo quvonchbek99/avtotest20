@@ -20,7 +20,7 @@
 | LIVEKIT_KEY | API Key |
 | LIVEKIT_SECRET | API Secret (Secret turida) |
 | HOST_PASS | ustozlar paroli, kamida 12 belgi (Secret turida) |
-| ORIGINS | https://kuvonch.uz,https://texnikum1son.uz |
+| ORIGINS | https://quvonchbek99.github.io,https://texnikum1son.uz |
 
 **C. Ulash.** `src/index.html` ichidan `window.KD_CONFIG=window.KD_CONFIG||{};` qatorini toping va almashtiring, keyin `build.py` ni ishga tushiring:
 
@@ -36,6 +36,6 @@ Maxfiy kalitlarni (API Secret, ustoz paroli) hech qachon sahifa ichiga yoki GitH
 - Ustoz kabelli internetdan kirsin.
 
 ## Login
-- Kirish kuvonch.uz hisobi (`akkount.js`, Firebase) orqali. Parolsiz mahalliy hisob qabul qilinmaydi.
+- Kirish avtotest20 hisobi (`hisob.js`, alohida Firebase) orqali. Parolsiz mahalliy hisob qabul qilinmaydi.
 - Darsni faqat `teachers/{uid}` yoki `admins/{uid}` da bor odam ochadi (`src/6login.js`).
 - Tekshiruv brauzerda bajariladi; 200 kishilik rejimda ustozdan qo'shimcha HOST_PASS so'raladi.
