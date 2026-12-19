@@ -162,7 +162,7 @@
     h += '<div class="card">' + theory(l) + '</div><div class="row">' + (pr ? '<a class="btn" href="#/dars/' + pr.id + '">← ' + H(pr.no + '-mavzu') + '</a>' : '') + '<a class="btn p" href="#/test/' + id + '">📝 ' + H('Testni boshlash') + '</a>' + (nx ? '<a class="btn" href="#/dars/' + nx.id + '">' + H(nx.no + '-mavzu') + ' →</a>' : '') + '</div>';
     V.innerHTML = h; scrollTo(0, 0);
     var lh = V.querySelector('.lhero img'); if (lh) lh.parentNode.onclick = function () { var o = document.createElement('div'); o.className = 'imgfull'; o.innerHTML = '<img alt="" src="' + lh.src + '">'; o.onclick = function () { o.remove(); }; document.body.appendChild(o); };
-    clearTimeout(lesson.t); if (VID[id] && me()) lesson.t = setTimeout(function () { if (location.hash === '#/dars/' + id && window.kaAccount.cloud) window.kaAccount.cloud().then(function (K) { return K && K.markVideo && K.markVideo(id); }).catch(function () {}); }, 45000);
+    clearTimeout(lesson.t); if (me()) lesson.t = setTimeout(function () { if (location.hash === '#/dars/' + id && window.kaAccount.cloud) window.kaAccount.cloud().then(function (K) { return K && K.markVideo && K.markVideo(id); }).catch(function () {}); }, 20000);
   }
 
   /* ---------- ilovadagi vazifa (o'qituvchi bergan test) ---------- */
