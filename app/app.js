@@ -47,10 +47,11 @@
       return window.kaAccount.status(force ? 0 : undefined).then(function (s) { ST = s; return k; });
     }).then(function (k) {
       var gP = isT() ? k.teacherGroups() : k.myGroups();
-      return gP.then(function (groups) {
+      return gP.then(function (all) {
+        var groups = all.filter(function (g) { return !g.pending; }), pend = all.filter(function (g) { return g.pending; });
         var gids = groups.map(function (g) { return g.id; });
         return Promise.all([k.assignmentsFor(gids), k.attendanceFor(gids), isT() ? [] : k.myResults(), isT() ? [] : k.mySubmissions(), isT() ? { v: {} } : k.progress()]).then(function (r) {
-          D = { uid: (me() || {}).cloud, st: ST, groups: groups, gids: gids, as: r[0].sort(function (a, b) { return (b.at || 0) - (a.at || 0); }), att: r[1], res: r[2], subs: r[3], prog: r[4] || { v: {} }, t: Date.now() };
+          D = { uid: (me() || {}).cloud, st: ST, groups: groups, pend: pend, gids: gids, as: r[0].sort(function (a, b) { return (b.at || 0) - (a.at || 0); }), att: r[1], res: r[2], subs: r[3], prog: r[4] || { v: {} }, t: Date.now() };
           return D;
         });
       });
@@ -149,7 +150,8 @@
     nav('');
     var u = me(), o = stats(), g = D.groups.map(function (x) { return x.name; }).join(', ');
     var h = '<div class="hi"><span class="av">' + E(initials(u.name)) + '</span><div><h1>Salom, ' + E(String(u.name).split(' ')[0]) + ' 👋</h1><p>' + E(g || 'Guruhga qoʻshilmagansiz') + '</p></div></div>' + liveBanner();
-    if (!D.groups.length) h += '<a class="it" href="#/profil"><span class="ico y">🔑</span><span class="tx"><b>Guruhga qoʻshiling</b><span>Ustozingiz bergan 6 harfli kodni kiriting</span></span><span class="ch">›</span></a>';
+    if (D.pend && D.pend.length) h += '<a class="it" href="#/profil"><span class="ico y">⏳</span><span class="tx"><b>Ustoz tasdiqlashini kuting</b><span>' + E(D.pend.map(function (g) { return g.name; }).join(', ')) + ' — ustoz qabul qilgach vazifalar ochiladi</span></span><span class="ch">›</span></a>';
+    if (!D.groups.length && !(D.pend && D.pend.length)) h += '<a class="it" href="#/profil"><span class="ico y">🔑</span><span class="tx"><b>Guruhga qoʻshiling</b><span>Ustozingiz bergan 6 harfli kodni kiriting</span></span><span class="ch">›</span></a>';
     var s0 = ST || D.st; if (s0 && s0.rol === 'oqituvchi' && !isT()) h += '<div class="card"><b>Oʻqituvchi soʻrovingiz tasdiq kutmoqda.</b><p class="mut sm">Administrator tasdiqlagach, oʻqituvchi menyusi ochiladi.</p></div>';
     h += '<div class="card"><h2>Mening natijam</h2>' + seg('per', [['7', '7 kun'], ['30', '30 kun'], ['all', 'Hammasi']], period) + '<div class="prog" style="margin-top:12px">' + ring(o) + '<div class="tiles">' +
       tile('#1a6fd6', o.att, 'Davomat') + tile('#f29a0b', o.hw, 'Uy vazifa') + tile('#1f9d55', o.test, 'Testlar') + tile('#64b5f6', o.vid, 'Video darslar') + '</div></div></div>';
@@ -234,7 +236,7 @@
     var u = me(), th = localStorage.getItem('at20.theme') || 'system';
     var h = '<div class="card" style="text-align:center"><div class="av" style="width:84px;height:84px;font-size:36px;margin:0 auto 8px">' + E(initials(u.name)) + '</div><h2 style="margin:0">' + E(u.name) + ' <button class="btn" id="ed" style="min-height:34px;padding:4px 10px;font-size:14px" aria-label="Ismni oʻzgartirish">✏️</button></h2><p class="mut">Login: ' + E(u.login) + ' · ' + (isT() ? ((ST || D.st).admin ? 'Administrator' : 'Oʻqituvchi') : u.rol === 'oqituvchi' ? 'Oʻqituvchi (tasdiq kutilmoqda)' : 'Oʻquvchi') + '</p></div>';
     if (!isT()) {
-      h += '<h2>Guruhlarim</h2>' + (D.groups.length ? D.groups.map(function (g) { return '<div class="it"><span class="ico">👥</span><span class="tx"><b>' + E(g.name) + '</b><span>Ustoz: ' + E(g.tname || '—') + '</span></span><button class="btn bad" data-lv="' + g.id + '">Chiqish</button></div>'; }).join('') : '<p class="mut">Hali guruhga qoʻshilmagansiz.</p>');
+      h += (D.pend && D.pend.length ? '<h2>Tasdiq kutilmoqda</h2>' + D.pend.map(function (g) { return '<div class="it"><span class="ico y">⏳</span><span class="tx"><b>' + E(g.name) + '</b><span>Ustoz ' + E(g.tname || '') + ' tasdiqlashi kerak</span></span><button class="btn bad" data-lv="' + g.id + '">Bekor</button></div>'; }).join('') : '') + '<h2>Guruhlarim</h2>' + (D.groups.length ? D.groups.map(function (g) { return '<div class="it"><span class="ico">👥</span><span class="tx"><b>' + E(g.name) + '</b><span>Ustoz: ' + E(g.tname || '—') + '</span></span><button class="btn bad" data-lv="' + g.id + '">Chiqish</button></div>'; }).join('') : '<p class="mut">Hali guruhga qoʻshilmagansiz.</p>');
       h += '<div class="card"><h3>Guruhga qoʻshilish</h3><form id="jf" class="row"><input id="jc" maxlength="6" placeholder="Kod: ABCDEF" autocapitalize="characters" style="flex:1;text-transform:uppercase;letter-spacing:3px"><button class="btn p">Qoʻshilish</button></form></div>';
     } else if ((ST || D.st || {}).admin) h += '<a class="it" href="../admin.html"><span class="ico y">🛡️</span><span class="tx"><b>Oʻqituvchilarni tasdiqlash</b><span>Administrator sahifasi</span></span><span class="ch">›</span></a>';
     h += '<div class="card"><h3>Koʻrinish</h3>' + seg('th', [['light', '☀️ Yorugʻ'], ['dark', '🌙 Qorongʻi'], ['system', '💻 Tizim']], th) + '</div>';
@@ -257,8 +259,9 @@
     busy('Guruh qidirilmoqda…');
     K.groupByCode(code).then(function (g) {
       if (!g) { toast('Bunday kodli guruh topilmadi'); location.hash = '#/profil'; return; }
+      if ((D.pend || []).some(function (x) { return x.id === g.id; })) { toast('Soʻrov yuborilgan — ustoz tasdiqlashini kuting'); location.hash = '#/profil'; return; }
       if (D.gids.indexOf(g.id) >= 0) { toast('Siz allaqachon shu guruhdasiz'); location.hash = '#/'; return; }
-      return K.joinGroup(g.id).then(function () { toast('«' + g.name + '» guruhiga qoʻshildingiz ✓'); return loadAll(true); }).then(function () { location.hash = '#/'; });
+      return K.joinGroup(g.id).then(function () { toast('«' + g.name + '» guruhiga soʻrov yuborildi. Ustoz tasdiqlagach ochiladi ⏳'); return loadAll(true); }).then(function () { location.hash = '#/profil'; });
     }).catch(function (x) { err(x); location.hash = '#/profil'; });
   }
 
@@ -272,7 +275,7 @@
     h += D.groups.length ? D.groups.map(function (g) { return '<a class="it" href="#/g/' + g.id + '"><span class="ico">👥</span><span class="tx"><b>' + E(g.name) + '</b><span>Kod: <b style="display:inline;letter-spacing:2px">' + E(g.code) + '</b> · <span data-mn="' + g.id + '">…</span></span></span><span class="ch">›</span></a>'; }).join('') : empty('👥', 'Hali guruh yoʻq. Birinchi guruhingizni oching.');
     h += '<a class="it" href="#/natijalar"><span class="ico g">📊</span><span class="tx"><b>Natijalar</b><span>Guruhlar boʻyicha davomat, test va uy vazifa jadvali</span></span><span class="ch">›</span></a><div class="card"><h3>Yangi guruh</h3><form id="gf" class="row"><input id="gn" maxlength="40" placeholder="Masalan: 03-25 YHQ" style="flex:1" required><button class="btn p">＋ Ochish</button></form><p class="mut sm">Guruh ochilgach 6 harfli kod chiqadi — oʻquvchilar shu kod yoki havola bilan qoʻshiladi.</p></div>';
     V.innerHTML = h;
-    D.groups.forEach(function (g) { members(g.id).then(function (m) { var e = V.querySelector('[data-mn="' + g.id + '"]'); if (e) e.textContent = m.length + ' oʻquvchi'; }, function () {}); });
+    D.groups.forEach(function (g) { members(g.id).then(function (m) { var e = V.querySelector('[data-mn="' + g.id + '"]'), p = m.filter(function (x) { return x.ok === false; }).length; if (e) e.innerHTML = (m.length - p) + ' oʻquvchi' + (p ? ' · <b style="display:inline;color:#c2410c">' + p + ' ta soʻrov</b>' : ''); }, function () {}); });
     document.getElementById('gf').onsubmit = function (e) { e.preventDefault(); var n = document.getElementById('gn').value.trim(); if (n.length < 2) return;
       K.createGroup(n).then(function (r) { toast('Guruh ochildi · kod ' + r.code); return loadAll(true).then(function () { location.hash = '#/g/' + r.id; }); }, err); };
   }
@@ -287,9 +290,12 @@
     document.getElementById('gd').onclick = function () { if (!confirm('«' + g.name + '» guruhi oʻchirilsinmi? Vazifalar va natijalar qoladi.')) return; K.deleteGroup(gid).then(function () { return loadAll(true); }).then(function () { location.hash = '#/'; }, err); };
     onSeg('gt', function (k) { tGroup(gid, k); });
     var B = document.getElementById('gb');
-    members(gid, true).then(function (m) {
+    members(gid, true).then(function (all) {
+      var pd = all.filter(function (x) { return x.ok === false; }), m = all.filter(function (x) { return x.ok !== false; });
       if (gtab === 'azo') {
-        B.innerHTML = m.length ? m.map(function (x) { return '<div class="it"><span class="ico">' + E(initials(x.name)) + '</span><span class="tx"><b>' + E(x.name) + '</b><span>' + E(x.group || '') + '</span></span><button class="btn bad" data-rm="' + x.id + '" aria-label="Chiqarish">✕</button></div>'; }).join('') : empty('🙋', 'Hali hech kim qoʻshilmagan. Kodni oʻquvchilarga yuboring.');
+        B.innerHTML = (pd.length ? '<div class="card"><div class="row"><h3 style="margin:0">Qoʻshilish soʻrovlari (' + pd.length + ')</h3><span class="sp"></span>' + (pd.length > 1 ? '<button class="btn p" id="okall">Hammasini qabul qilish</button>' : '') + '</div>' + pd.map(function (x) { return '<div class="it"><span class="ico y">' + E(initials(x.name)) + '</span><span class="tx"><b>' + E(x.name) + '</b><span>' + E(x.group || '') + '</span></span><button class="btn p" data-ok="' + x.id + '">✓ Qabul</button><button class="btn bad" data-rm="' + x.id + '" aria-label="Rad etish">✕</button></div>'; }).join('') + '</div>' : '') + (m.length ? m.map(function (x) { return '<div class="it"><span class="ico">' + E(initials(x.name)) + '</span><span class="tx"><b>' + E(x.name) + '</b><span>' + E(x.group || '') + '</span></span><button class="btn bad" data-rm="' + x.id + '" aria-label="Chiqarish">✕</button></div>'; }).join('') : (pd.length ? '' : empty('🙋', 'Hali hech kim qoʻshilmagan. Kodni oʻquvchilarga yuboring.')));
+        Array.prototype.forEach.call(B.querySelectorAll('[data-ok]'), function (b) { b.onclick = function () { b.disabled = true; K.approveMember(gid, b.getAttribute('data-ok')).then(function () { toast('Qabul qilindi ✓'); tGroup(gid); }, err); }; });
+        var oa = document.getElementById('okall'); if (oa) oa.onclick = function () { oa.disabled = true; Promise.all(pd.map(function (x) { return K.approveMember(gid, x.id); })).then(function () { toast('Hammasi qabul qilindi ✓'); tGroup(gid); }, err); };
         Array.prototype.forEach.call(B.querySelectorAll('[data-rm]'), function (b) { b.onclick = function () { if (!confirm('Oʻquvchi guruhdan chiqarilsinmi?')) return; K.removeMember(gid, b.getAttribute('data-rm')).then(function () { tGroup(gid); }, err); }; });
       } else if (gtab === 'dav') attendance(g, m, B);
       else table(g, m, B);
@@ -374,7 +380,7 @@
     V.innerHTML = h;
     document.getElementById('td').onclick = function () { if (!confirm('Vazifa oʻchirilsinmi?')) return; K.deleteAssignment(aid).then(function () { return loadAll(true); }).then(function () { location.hash = '#/vazifalar'; }, err); };
     var B = document.getElementById('tr');
-    Promise.all([members(a.gid), a.type === 'hw' ? K.submissionsFor(aid) : K.resultsFor(aid)]).then(function (r) {
+    Promise.all([members(a.gid).then(function (m) { return m.filter(function (x) { return x.ok !== false; }); }), a.type === 'hw' ? K.submissionsFor(aid) : K.resultsFor(aid)]).then(function (r) {
       var m = r[0], L = r[1];
       if (a.type === 'test') {
         var best = {}; L.forEach(function (x) { if (/\(xatolar\)$/.test(x.topic)) return; var p = pct(x.correct, x.total); if (!best[x.name] || p > best[x.name].p) best[x.name] = { p: p, c: x.correct, t: x.total, at: x.at }; });

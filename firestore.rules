@@ -53,8 +53,16 @@ service cloud.firestore {
       allow update, delete: if signedIn() && resource.data.teacher == request.auth.uid;
       match /members/{uid} {
         allow read: if signedIn() && (request.auth.uid == uid || groupOwner(gid));
-        allow create, update: if signedIn() && request.auth.uid == uid
-          && request.resource.data.keys().hasOnly(['name','group','at']) && str(request.resource.data.name, 40);
+        // O'quvchi o'zi qo'shiladi, lekin faqat ok:false (tasdiqlanmagan) holatda; tasdiqni faqat guruh ustozi beradi
+        allow create: if signedIn() && request.auth.uid == uid
+          && request.resource.data.keys().hasOnly(['name','group','at','ok']) && str(request.resource.data.name, 40)
+          && request.resource.data.ok == false;
+        allow update: if signedIn() && (
+          (request.auth.uid == uid && request.resource.data.keys().hasOnly(['name','group','at','ok'])
+            && str(request.resource.data.name, 40)
+            && request.resource.data.get('ok', true) == resource.data.get('ok', true))
+          || (groupOwner(gid) && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['ok'])
+            && request.resource.data.ok is bool));
         allow delete: if signedIn() && (request.auth.uid == uid || groupOwner(gid));
       }
     }

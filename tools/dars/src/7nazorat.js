@@ -1,5 +1,5 @@
 /* NAZORAT: aloqa o'lchovlari (ping, yo'qotish, tezlik, sifat), ustoz sozlamalari, test banneri va Kuvi yordamchisi */
-const SDEF={chat:1,mic:1,cam:1,react:1,sec:0,keep:1,smooth:0,mon:1,gok:1,gauto:0};
+const SDEF={chat:1,mic:1,cam:1,react:1,sec:0,keep:1,smooth:0,mon:1,gok:1,gauto:0,sask:1};
 let SS={...SDEF,...(()=>{try{return JSON.parse(lsg('kdset','{}'))}catch{return{}}})()};
 const NZ={rows:[],me:null,log:[],seen:{},bad:{},errs:0};
 const fmtMs=v=>v==null?'—':Math.round(v)+' ms',lvl=r=>!r||r.rtt==null?0:(r.rtt>400||r.loss>8||r.fps!=null&&r.fps<3&&r.cam)?3:(r.rtt>150||r.loss>2)?2:1;
@@ -45,7 +45,7 @@ function settings(){if(!isHost())return;const ck=(k,t,d)=>h('label',{class:'row 
  const sec=h('select',{class:'in',onchange:e=>{SS.sec=+e.target.value;save()}},[[0,'Cheklanmagan'],[15,'15 soniya'],[30,'30 soniya'],[60,'1 daqiqa'],[120,'2 daqiqa']].map(([v,n])=>h('option',{value:v,selected:v===SS.sec},n)));
  dlg('Ustoz sozlamalari',h('div',{class:'sets'},h('h3',{},'Video'),h('label',{class:'f'},'Video sifati'),vq,ck('keep','Tiniqlikni saqlash','Internet sekinlashsa tasvir xiralashmaydi, faqat kadr soni kamayadi. Doska va slayd uchun eng yaxshisi.'),ck('smooth','Silliq ko‘rsatish','O‘quvchilarda tasvir 0,4 soniya kechroq, lekin uzilmasdan keladi. Internet beqaror bo‘lsa yoqing.'),
   h('h3',{},'O‘quvchilarga ruxsat'),ck('mic','Mikrofonni yoqish'),ck('cam','Kamerani yoqish'),ck('chat','Chatga yozish'),ck('react','Reaksiya yuborish'),
-  h('h3',{},'Loginsiz kirish (mehmonlar)'),ck('gok','Loginsiz kirishga ruxsat','Hisobi yo‘q odam ismini yozib, kod bilan kira oladi.'),ck('gauto','Mehmonlarni so‘ramasdan qo‘shish','O‘chiq bo‘lsa, har bir mehmonga siz «Ruxsat» bosasiz.'),h('h3',{},'Savol va test'),h('label',{class:'f'},'Javob berish vaqti'),sec,h('h3',{},'Nazorat'),ck('mon','Aloqa holatini hamma ko‘rsin','O‘quvchilar ham hammaning ping va sifatini ko‘radi. O‘chirilsa, har kim faqat o‘zinikini ko‘radi.')))}
+  h('h3',{},'Kirish ruxsati'),ck('sask','Oʻquvchilarni ustoz tasdiqlasin','Yoqiq boʻlsa, hisob bilan kirgan har bir oʻquvchi siz «Ruxsat» bosguncha kutadi.'),h('h3',{},'Loginsiz kirish (mehmonlar)'),ck('gok','Loginsiz kirishga ruxsat','Hisobi yo‘q odam ismini yozib, kod bilan kira oladi.'),ck('gauto','Mehmonlarni so‘ramasdan qo‘shish','O‘chiq bo‘lsa, har bir mehmonga siz «Ruxsat» bosasiz.'),h('h3',{},'Savol va test'),h('label',{class:'f'},'Javob berish vaqti'),sec,h('h3',{},'Nazorat'),ck('mon','Aloqa holatini hamma ko‘rsin','O‘quvchilar ham hammaning ping va sifatini ko‘radi. O‘chirilsa, har kim faqat o‘zinikini ko‘radi.')))}
 /* Nazorat paneli */
 const td=(x,c)=>h('td',c?{style:'color:'+c+';font-weight:600'}:{},x);
 function monPane(){const w=h('div',{class:'pane mon',id:'monp'});monDraw(w);return w}
