@@ -50,6 +50,12 @@
       return c.F.getDocs(c.F.query(c.F.collection(c.db, 'groups'), c.F.where('teacher', '==', u.uid), c.F.limit(100))).then(docs); }); },
     updateProfile: function (name, group) { return load().then(function (c) { var u = c.auth.currentUser;
       return c.F.updateDoc(c.F.doc(c.db, 'users', u.uid), { name: String(name).slice(0, 40), group: String(group || '').slice(0, 20) }).then(function () { saveMe(Object.assign({}, ME, { name: String(name).slice(0, 40), group: String(group || '').slice(0, 20) })); ST = null; }); }); },
+    allStudents: function () { return load().then(function (c) {
+      return Promise.all([
+        c.F.getDocs(c.F.query(c.F.collection(c.db, 'users'), c.F.where('rol', '==', 'oquvchi'), c.F.limit(2000))).then(docs),
+        c.F.getDocs(c.F.query(c.F.collection(c.db, 'results'), c.F.limit(5000))).then(function (s) { return docs(s).map(function (x) { var r = resFix(x); r.uid = x.uid; return r; }); }),
+        c.F.getDocs(c.F.query(c.F.collection(c.db, 'progress'), c.F.limit(2000))).then(docs)
+      ]); }); },
     setLive: function (gid, live) { return load().then(function (c) { return c.F.updateDoc(c.F.doc(c.db, 'groups', gid), { live: live ? { code: String(live.code), topic: String(live.topic || ''), name: String(live.name || ''), at: Date.now() } : null }); }); },
     deleteGroup: function (gid) { return load().then(function (c) { return c.F.deleteDoc(c.F.doc(c.db, 'groups', gid)); }); },
     groupByCode: function (code) { return load().then(function (c) { return c.F.getDocs(c.F.query(c.F.collection(c.db, 'groups'), c.F.where('code', '==', String(code).toUpperCase()), c.F.limit(1))).then(function (s) { return docs(s)[0] || null; }); }); },

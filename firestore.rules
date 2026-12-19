@@ -10,7 +10,7 @@ service cloud.firestore {
     // Profil: ism, guruh, login, rol. Bittasini o'qish — har bir kirgan (ustoz o'quvchi ismini tekshiradi); ro'yxat — faqat admin.
     match /users/{uid} {
       allow get: if signedIn();
-      allow list: if isAdmin();
+      allow list: if isTeacher();
       allow create, update: if signedIn() && request.auth.uid == uid
         && (resource == null || request.resource.data.rol == resource.data.rol)
         && request.resource.data.keys().hasOnly(['name','group','login','rol','at','gids'])
