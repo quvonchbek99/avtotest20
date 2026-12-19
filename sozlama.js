@@ -7,3 +7,5 @@ window.AT20_FIREBASE = window.AT20_FIREBASE || {
   messagingSenderId: "514657050518",
   appId: "1:514657050518:web:060b40c999ac96671147b7"
 };
+/* Telegram orqali kirish: tools/tg-kirish/worker.js Cloudflare'ga joylangach, uning manzilini api ga yozing. Bo'sh bo'lsa, Telegram tugmasi ko'rinmaydi. */
+window.AT20_TG = window.AT20_TG || { api: '', bot: 'avtotest20uz_bot' };
