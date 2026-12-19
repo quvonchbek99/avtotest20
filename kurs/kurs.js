@@ -42,7 +42,7 @@
     s.son = (s.son || 0) + 1; save(s);
     var u = me(); if (!u || !u.cloud || !window.kaAccount.cloud) return;
     var kd = s.kod && /^[A-Z]{6}$/.test(s.kod) ? s.kod + ': ' : '';
-    window.kaAccount.cloud().then(function (K) { return K && K.sendResult(KURS + ': ' + kd + nomi, c, t); }).then(function (ok) { if (ok === false) toast('Natija ustozga yuborilmadi — internetni tekshiring'); }, function () {});
+    window.kaAccount.cloud().then(function (K) { return K && K.sendResult(/^a20v:/.test(nomi) ? nomi : KURS + ': ' + kd + nomi, c, t); }).then(function (ok) { if (ok === false) toast('Natija ustozga yuborilmadi — internetni tekshiring'); }, function () {});
   }
   var ST = null; function status() { if (!me() || !window.kaAccount.status) return Promise.resolve(null); return window.kaAccount.status().then(function (s) { ST = s; return s; }, function () { return null; }); }
   function isUstoz() { return !!(ST && (ST.teacher || ST.admin)); }
@@ -156,6 +156,22 @@
     if (VID[id]) h += '<div class="card"><h3>🎬 ' + H('Video dars') + '</h3>' + video(VID[id]) + '</div>';
     h += '<div class="card">' + theory(l) + '</div><div class="row">' + (pr ? '<a class="btn" href="#/dars/' + pr.id + '">← ' + H(pr.no + '-mavzu') + '</a>' : '') + '<a class="btn p" href="#/test/' + id + '">📝 ' + H('Testni boshlash') + '</a>' + (nx ? '<a class="btn" href="#/dars/' + nx.id + '">' + H(nx.no + '-mavzu') + ' →</a>' : '') + '</div>';
     V.innerHTML = h; scrollTo(0, 0);
+    clearTimeout(lesson.t); if (VID[id] && me()) lesson.t = setTimeout(function () { if (location.hash === '#/dars/' + id && window.kaAccount.cloud) window.kaAccount.cloud().then(function (K) { return K && K.markVideo && K.markVideo(id); }).catch(function () {}); }, 45000);
+  }
+
+  /* ---------- ilovadagi vazifa (o'qituvchi bergan test) ---------- */
+  function vazifa(aid) {
+    V.innerHTML = '<p class="mut">' + H('Vazifa yuklanmoqda…') + '</p>';
+    window.kaAccount.cloud().then(function (K) { return K && K.assignment(aid); }).then(function (a) {
+      if (!a || a.type !== 'test') { V.innerHTML = '<div class="card c"><h3>' + H('Vazifa topilmadi') + '</h3><a class="btn" href="../app/">' + H('Ilovaga qaytish') + '</a></div>'; return; }
+      if (a.due && Date.now() > a.due) { V.innerHTML = '<div class="card c"><h3>' + H('Vazifa muddati tugagan') + '</h3><a class="btn" href="../app/#/testlar">' + H('Ilovaga qaytish') + '</a></div>'; return; }
+      var nomi = 'a20v:' + a.id + ': ' + a.title, o;
+      if (a.mode === 'bilet' && B.tickets[a.bilet - 1]) o = { ids: B.tickets[a.bilet - 1].filter(function (id) { return QID[id]; }), err: B.exam.err, min: B.exam.min };
+      else if (a.mode === 'imtihon') o = { ids: examIds(), err: B.exam.err, stop: true, min: B.exam.min };
+      else { var l = LID[a.topic]; if (!l) { V.innerHTML = '<p>' + H('Mavzu topilmadi') + '</p>'; return; } o = { ids: pick(l.ids, 20) }; }
+      o.title = a.title; o.kind = 'v'; o.key = a.id; o.nomi = nomi; o.back = '../app/#/testlar';
+      start(o);
+    }, function () { V.innerHTML = '<div class="card c"><h3>' + H('Internet yoʻq yoki sekin') + '</h3><button class="btn p" onclick="location.reload()">' + H('Qayta urinish') + '</button></div>'; });
   }
 
   /* ---------- test ---------- */
@@ -278,6 +294,7 @@
     if (p[0] === 'test' && (l = LID[p[1]])) { if (!need()) return; var all = p[2] === 'hammasi'; return start({ title: l.no + '-mavzu. ' + l.n, ids: all ? shuffle(l.ids) : pick(l.ids, 20), kind: all ? 'h' : 'm', key: l.id, nomi: l.no + '-mavzu. ' + l.n + (all ? ' (barcha savollar)' : ''), back: '#/dars/' + l.id }); }
     if (p[0] === 'bilet' && B.tickets[+p[1] - 1]) { if (!need()) return; return start({ title: p[1] + '-bilet', ids: B.tickets[+p[1] - 1].filter(function (id) { return QID[id]; }), kind: 'b', key: +p[1], nomi: 'Bilet ' + p[1], err: B.exam.err, min: B.exam.min }); }
     if (p[0] === 'imtihon') { if (!need()) return; return start({ title: 'Yakuniy imtihon', ids: examIds(), kind: 'i', key: 'yakuniy', nomi: 'Yakuniy imtihon', err: B.exam.err, stop: true, min: B.exam.min }); }
+    if (p[0] === 'vazifa' && p[1]) return need() && vazifa(p[1]);
     if (p[0] === 'natijalar') return need() && status().then(natijalar);
     if (p[0] === 'guruh') return need() && qoshil(p[1], p[2] ? decodeURIComponent(p[2]) : '');
     home();

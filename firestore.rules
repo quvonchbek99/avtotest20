@@ -12,7 +12,9 @@ service cloud.firestore {
       allow get: if signedIn();
       allow list: if isAdmin();
       allow create, update: if signedIn() && request.auth.uid == uid
-        && request.resource.data.keys().hasOnly(['name','group','login','rol','at'])
+        && (resource == null || request.resource.data.rol == resource.data.rol)
+        && request.resource.data.keys().hasOnly(['name','group','login','rol','at','gids'])
+        && (!('gids' in request.resource.data) || (request.resource.data.gids is list && request.resource.data.gids.size() <= 20))
         && str(request.resource.data.name, 40) && request.resource.data.name.size() >= 3
         && str(request.resource.data.group, 20) && str(request.resource.data.login, 30)
         && request.resource.data.rol in ['oquvchi','oqituvchi'];
@@ -39,6 +41,51 @@ service cloud.firestore {
         && request.resource.data.correct >= 0 && request.resource.data.correct <= request.resource.data.total && request.resource.data.total <= 200
         && request.resource.data.at == request.time;
       allow read: if isTeacher() || (signedIn() && resource.data.uid == request.auth.uid);
+    }
+
+    // Guruhlar: o'qituvchi ochadi; o'quvchi 6 harfli kod bilan qo'shiladi
+    function groupOwner(gid) { return get(/databases/$(database)/documents/groups/$(gid)).data.teacher == request.auth.uid; }
+    match /groups/{gid} {
+      allow read: if signedIn();
+      allow create: if isTeacher() && request.resource.data.teacher == request.auth.uid
+        && request.resource.data.keys().hasOnly(['name','code','teacher','tname','at'])
+        && str(request.resource.data.name, 40) && request.resource.data.code.matches('^[A-Z]{6}$');
+      allow update, delete: if signedIn() && resource.data.teacher == request.auth.uid;
+      match /members/{uid} {
+        allow read: if signedIn() && (request.auth.uid == uid || groupOwner(gid));
+        allow create, update: if signedIn() && request.auth.uid == uid
+          && request.resource.data.keys().hasOnly(['name','group','at']) && str(request.resource.data.name, 40);
+        allow delete: if signedIn() && (request.auth.uid == uid || groupOwner(gid));
+      }
+    }
+    // Vazifalar (test yoki uy ishi) — guruh egasi beradi
+    match /assignments/{aid} {
+      allow read: if signedIn();
+      allow create: if isTeacher() && request.resource.data.by == request.auth.uid && groupOwner(request.resource.data.gid)
+        && request.resource.data.type in ['test','hw'] && str(request.resource.data.title, 120) && str(request.resource.data.text, 4000);
+      allow update, delete: if signedIn() && resource.data.by == request.auth.uid;
+    }
+    // Uy ishi javoblari: o'quvchi yozadi (bahosiz), vazifa egasi baholaydi
+    match /submissions/{sid} {
+      allow read: if signedIn() && (resource.data.uid == request.auth.uid || resource.data.by == request.auth.uid);
+      allow create, update: if signedIn() && sid == request.resource.data.aid + '_' + request.auth.uid
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.keys().hasOnly(['aid','gid','by','uid','name','text','at'])
+        && request.resource.data.by == get(/databases/$(database)/documents/assignments/$(request.resource.data.aid)).data.by
+        && str(request.resource.data.text, 4000);
+      allow update: if signedIn() && resource.data.by == request.auth.uid
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['grade','note'])
+        && request.resource.data.grade is int && request.resource.data.grade >= 0 && request.resource.data.grade <= 100;
+    }
+    // Davomat: guruh egasi yozadi, guruh a'zolari o'qiydi
+    match /attendance/{id} {
+      allow read: if signedIn();
+      allow write: if isTeacher() && request.resource.data.by == request.auth.uid && groupOwner(request.resource.data.gid);
+    }
+    // Video darslarni ko'rish
+    match /progress/{uid} {
+      allow read: if signedIn() && (request.auth.uid == uid || isTeacher());
+      allow write: if signedIn() && request.auth.uid == uid && request.resource.data.keys().hasOnly(['v']);
     }
   }
 }

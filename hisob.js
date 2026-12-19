@@ -14,7 +14,7 @@
       var app = m[0].initializeApp(CFG), auth = m[1].getAuth(app), db = m[2].getFirestore(app), c = { A: m[1], F: m[2], auth: auth, db: db };
       m[1].onAuthStateChanged(auth, function (u) {
         if (!u) { if (ME) { saveMe(null); ST = null; emit(); } return; }
-        m[2].getDoc(m[2].doc(db, 'users', u.uid)).then(function (s) { var d = s.exists() ? s.data() : {}; saveMe({ cloud: u.uid, name: d.name || '', group: d.group || '', login: d.login || '', rol: d.rol || 'oquvchi' }); ST = null; emit(); });
+        m[2].getDoc(m[2].doc(db, 'users', u.uid)).then(function (s) { if (!s.exists()) return; var d = s.data(); saveMe({ cloud: u.uid, name: d.name || '', group: d.group || '', login: d.login || '', rol: d.rol || 'oquvchi' }); ST = null; emit(); });
       });
       return c;
     });
@@ -37,8 +37,61 @@
     requests: function () { return load().then(function (c) { return c.F.getDocs(c.F.query(c.F.collection(c.db, 'users'), c.F.where('rol', '==', 'oqituvchi'), c.F.limit(300))).then(function (s) { var o = []; s.forEach(function (d) { o.push({ uid: d.id, name: d.data().name, login: d.data().login, group: d.data().group }); }); return o; }); }); },
     teachers: function () { return load().then(function (c) { return c.F.getDocs(c.F.collection(c.db, 'teachers')).then(function (s) { var o = {}; s.forEach(function (d) { o[d.id] = d.data(); }); return o; }); }); },
     grant: function (uid, name) { return load().then(function (c) { return c.F.setDoc(c.F.doc(c.db, 'teachers', uid), { name: String(name || '').slice(0, 40), by: c.auth.currentUser.uid, at: c.F.serverTimestamp() }); }); },
-    revoke: function (uid) { return load().then(function (c) { return c.F.deleteDoc(c.F.doc(c.db, 'teachers', uid)); }); }
+    revoke: function (uid) { return load().then(function (c) { return c.F.deleteDoc(c.F.doc(c.db, 'teachers', uid)); }); },
+    /* ---------- ilova (app/): guruhlar, vazifalar, uy ishi, davomat, video ---------- */
+    myResults: function (n) { return load().then(function (c) { var u = c.auth.currentUser; if (!u) return [];
+      return c.F.getDocs(c.F.query(c.F.collection(c.db, 'results'), c.F.where('uid', '==', u.uid), c.F.limit(n || 500))).then(function (s) { return docs(s).map(resFix); }); }); },
+    createGroup: function (name) { return load().then(function (c) { var u = c.auth.currentUser;
+      function kod() { var a = 'ABCDEFGHJKLMNPQRSTUVWXYZ', k = ''; for (var i = 0; i < 6; i++) k += a[Math.floor(Math.random() * a.length)]; return k; }
+      function tr(n) { var k = kod(); return c.F.getDocs(c.F.query(c.F.collection(c.db, 'groups'), c.F.where('code', '==', k), c.F.limit(1))).then(function (s) { if (!s.empty && n < 5) return tr(n + 1);
+        return c.F.addDoc(c.F.collection(c.db, 'groups'), { name: String(name).slice(0, 40), code: k, teacher: u.uid, tname: ME ? ME.name : '', at: c.F.serverTimestamp() }).then(function (r) { return { id: r.id, code: k }; }); }); }
+      return tr(0); }); },
+    teacherGroups: function () { return load().then(function (c) { var u = c.auth.currentUser;
+      return c.F.getDocs(c.F.query(c.F.collection(c.db, 'groups'), c.F.where('teacher', '==', u.uid), c.F.limit(100))).then(docs); }); },
+    setLive: function (gid, live) { return load().then(function (c) { return c.F.updateDoc(c.F.doc(c.db, 'groups', gid), { live: live ? { code: String(live.code), topic: String(live.topic || ''), name: String(live.name || ''), at: Date.now() } : null }); }); },
+    deleteGroup: function (gid) { return load().then(function (c) { return c.F.deleteDoc(c.F.doc(c.db, 'groups', gid)); }); },
+    groupByCode: function (code) { return load().then(function (c) { return c.F.getDocs(c.F.query(c.F.collection(c.db, 'groups'), c.F.where('code', '==', String(code).toUpperCase()), c.F.limit(1))).then(function (s) { return docs(s)[0] || null; }); }); },
+    joinGroup: function (gid) { return load().then(function (c) { var u = c.auth.currentUser;
+      return c.F.setDoc(c.F.doc(c.db, 'groups', gid, 'members', u.uid), { name: ME.name, group: ME.group || '', at: c.F.serverTimestamp() })
+        .then(function () { return c.F.updateDoc(c.F.doc(c.db, 'users', u.uid), { gids: c.F.arrayUnion(gid) }); }); }); },
+    leaveGroup: function (gid) { return load().then(function (c) { var u = c.auth.currentUser;
+      return c.F.deleteDoc(c.F.doc(c.db, 'groups', gid, 'members', u.uid)).then(function () { return c.F.updateDoc(c.F.doc(c.db, 'users', u.uid), { gids: c.F.arrayRemove(gid) }); }); }); },
+    myGroups: function () { return load().then(function (c) { var u = c.auth.currentUser;
+      return c.F.getDoc(c.F.doc(c.db, 'users', u.uid)).then(function (s) { var g = (s.exists() && s.data().gids) || [];
+        return Promise.all(g.map(function (id) { return c.F.getDoc(c.F.doc(c.db, 'groups', id)).then(function (d) { return d.exists() ? Object.assign({ id: d.id }, d.data()) : null; }, function () { return null; }); })); })
+        .then(function (a) { return a.filter(Boolean); }); }); },
+    members: function (gid) { return load().then(function (c) { return c.F.getDocs(c.F.collection(c.db, 'groups', gid, 'members')).then(docs); }); },
+    removeMember: function (gid, uid) { return load().then(function (c) { return c.F.deleteDoc(c.F.doc(c.db, 'groups', gid, 'members', uid)); }); },
+    createAssignment: function (a) { return load().then(function (c) { var u = c.auth.currentUser;
+      var d = { gid: a.gid, type: a.type, mode: a.mode || '', topic: a.topic || '', bilet: a.bilet | 0, title: String(a.title || '').slice(0, 120), text: String(a.text || '').slice(0, 4000), due: Math.max(0, Math.round(+a.due || 0)), by: u.uid, at: c.F.serverTimestamp() };
+      return c.F.addDoc(c.F.collection(c.db, 'assignments'), d).then(function (r) { return r.id; }); }); },
+    deleteAssignment: function (aid) { return load().then(function (c) { return c.F.deleteDoc(c.F.doc(c.db, 'assignments', aid)); }); },
+    assignment: function (aid) { return load().then(function (c) { return c.F.getDoc(c.F.doc(c.db, 'assignments', aid)).then(function (s) { return s.exists() ? fixAt(Object.assign({ id: s.id }, s.data())) : null; }); }); },
+    assignmentsFor: function (gids) { return load().then(function (c) { if (!gids.length) return [];
+      var ch = []; for (var i = 0; i < gids.length; i += 30) ch.push(gids.slice(i, i + 30));
+      return Promise.all(ch.map(function (g) { return c.F.getDocs(c.F.query(c.F.collection(c.db, 'assignments'), c.F.where('gid', 'in', g), c.F.limit(500))).then(docs); }))
+        .then(function (r) { return [].concat.apply([], r).map(fixAt); }); }); },
+    resultsFor: function (aid) { return K.listResultsPrefix('a20v:' + aid + ':', 500); },
+    submit: function (a, text) { return load().then(function (c) { var u = c.auth.currentUser;
+      return c.F.setDoc(c.F.doc(c.db, 'submissions', a.id + '_' + u.uid), { aid: a.id, gid: a.gid, by: a.by, uid: u.uid, name: ME.name, text: String(text).slice(0, 4000), at: c.F.serverTimestamp() }); }); },
+    mySubmissions: function () { return load().then(function (c) { var u = c.auth.currentUser;
+      return c.F.getDocs(c.F.query(c.F.collection(c.db, 'submissions'), c.F.where('uid', '==', u.uid), c.F.limit(500))).then(function (s) { return docs(s).map(fixAt); }); }); },
+    submissionsFor: function (aid) { return load().then(function (c) { var u = c.auth.currentUser;
+      return c.F.getDocs(c.F.query(c.F.collection(c.db, 'submissions'), c.F.where('aid', '==', aid), c.F.where('by', '==', u.uid), c.F.limit(500))).then(function (s) { return docs(s).map(fixAt); }); }); },
+    grade: function (sid, g, note) { return load().then(function (c) { return c.F.updateDoc(c.F.doc(c.db, 'submissions', sid), { grade: g | 0, note: String(note || '').slice(0, 300) }); }); },
+    saveAttendance: function (gid, date, marks) { return load().then(function (c) { var u = c.auth.currentUser;
+      return c.F.setDoc(c.F.doc(c.db, 'attendance', gid + '_' + date), { gid: gid, date: date, marks: marks, by: u.uid, at: c.F.serverTimestamp() }); }); },
+    attendanceFor: function (gids) { return load().then(function (c) { if (!gids.length) return [];
+      var ch = []; for (var i = 0; i < gids.length; i += 30) ch.push(gids.slice(i, i + 30));
+      return Promise.all(ch.map(function (g) { return c.F.getDocs(c.F.query(c.F.collection(c.db, 'attendance'), c.F.where('gid', 'in', g), c.F.limit(1000))).then(docs); })).then(function (r) { return [].concat.apply([], r); }); }); },
+    markVideo: function (topic) { return load().then(function (c) { var u = c.auth.currentUser; if (!u) return; var o = {}; o[topic] = Date.now();
+      return c.F.setDoc(c.F.doc(c.db, 'progress', u.uid), { v: o }, { merge: true }); }); },
+    progress: function (uid) { return load().then(function (c) { var u = uid || (c.auth.currentUser && c.auth.currentUser.uid);
+      return c.F.getDoc(c.F.doc(c.db, 'progress', u)).then(function (s) { return s.exists() ? s.data() : { v: {} }; }); }); }
   };
+  function docs(s) { var o = []; s.forEach(function (d) { o.push(Object.assign({ id: d.id }, d.data())); }); return o; }
+  function fixAt(x) { if (x && x.at && x.at.toDate) x.at = x.at.toDate(); return x; }
+  function resFix(x) { return { id: x.id, name: x.name, group: x.group, topic: x.topic, correct: x.correct | 0, total: x.total | 0, at: x.at && x.at.toDate ? x.at.toDate() : null }; }
   function status(age) {
     if (!ME) return Promise.resolve(null);
     if (ST && Date.now() - stT < (age == null ? 3e5 : age)) return Promise.resolve(ST);
