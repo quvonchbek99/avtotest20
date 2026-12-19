@@ -65,7 +65,7 @@
 
   /* ---------- pastki menyu ---------- */
   function nav(cur) {
-    var items = isT() ? [['', '👥', 'Guruhlar'], ['vazifalar', '📝', 'Vazifalar'], ['jonli', '🎥', 'Jonli dars', 'c'], ['natijalar', '📊', 'Natijalar'], ['profil', '👤', 'Profil']]
+    var items = isT() ? [['', '👥', 'Guruhlar'], ['kurs', '📚', 'Kurs'], ['jonli', '🎥', 'Jonli dars', 'c'], ['vazifalar', '📝', 'Vazifalar'], ['profil', '👤', 'Profil']]
       : [['', '🏠', 'Bosh sahifa'], ['testlar', '✅', 'Testlar'], ['jonli', '🎥', 'Jonli dars', 'c'], ['uyvazifa', '📋', 'Uy vazifa'], ['profil', '👤', 'Profil']];
     NAV.innerHTML = items.map(function (x) { return '<a href="#/' + x[0] + '" class="' + (x[3] || '') + (x[0] === cur ? ' on' : '') + '"' + (x[0] === cur ? ' aria-current="page"' : '') + '><span class="i" aria-hidden="true">' + x[1] + '</span>' + x[2] + '</a>'; }).join('');
     NAV.hidden = false;
@@ -268,7 +268,7 @@
     nav('');
     var u = me(), h = '<div class="hi"><span class="av">' + E(initials(u.name)) + '</span><div><h1>Salom, ' + E(String(u.name).split(' ')[0]) + ' 👋</h1><p>Oʻqituvchi · ' + D.groups.length + ' ta guruh</p></div></div><h2>Guruhlarim</h2>';
     h += D.groups.length ? D.groups.map(function (g) { return '<a class="it" href="#/g/' + g.id + '"><span class="ico">👥</span><span class="tx"><b>' + E(g.name) + '</b><span>Kod: <b style="display:inline;letter-spacing:2px">' + E(g.code) + '</b> · <span data-mn="' + g.id + '">…</span></span></span><span class="ch">›</span></a>'; }).join('') : empty('👥', 'Hali guruh yoʻq. Birinchi guruhingizni oching.');
-    h += '<div class="card"><h3>Yangi guruh</h3><form id="gf" class="row"><input id="gn" maxlength="40" placeholder="Masalan: 03-25 YHQ" style="flex:1" required><button class="btn p">＋ Ochish</button></form><p class="mut sm">Guruh ochilgach 6 harfli kod chiqadi — oʻquvchilar shu kod yoki havola bilan qoʻshiladi.</p></div>';
+    h += '<a class="it" href="#/natijalar"><span class="ico g">📊</span><span class="tx"><b>Natijalar</b><span>Guruhlar boʻyicha davomat, test va uy vazifa jadvali</span></span><span class="ch">›</span></a><div class="card"><h3>Yangi guruh</h3><form id="gf" class="row"><input id="gn" maxlength="40" placeholder="Masalan: 03-25 YHQ" style="flex:1" required><button class="btn p">＋ Ochish</button></form><p class="mut sm">Guruh ochilgach 6 harfli kod chiqadi — oʻquvchilar shu kod yoki havola bilan qoʻshiladi.</p></div>';
     V.innerHTML = h;
     D.groups.forEach(function (g) { members(g.id).then(function (m) { var e = V.querySelector('[data-mn="' + g.id + '"]'); if (e) e.textContent = m.length + ' oʻquvchi'; }, function () {}); });
     document.getElementById('gf').onsubmit = function (e) { e.preventDefault(); var n = document.getElementById('gn').value.trim(); if (n.length < 2) return;
@@ -334,7 +334,7 @@
       : empty('📝', 'Hali vazifa berilmagan. «Yangi» tugmasini bosing.');
     V.innerHTML = h;
   }
-  function tNew() {
+  function tNew(pre) {
     nav('vazifalar');
     if (!D.groups.length) { V.innerHTML = '<a class="back" href="#/vazifalar">← Vazifalar</a>' + empty('👥', 'Avval guruh oching.'); return; }
     var dd = new Date(Date.now() + 7 * 864e5); dd.setHours(23, 59, 0, 0);
@@ -353,6 +353,7 @@
     $('vn').oninput = function () { this.dataset.ed = 1; };
     onSeg('ty', function (k) { type = k; Array.prototype.forEach.call($('ty').children, function (b) { b.className = b.getAttribute('data-k') === k ? 'on' : ''; }); $('tb').hidden = k !== 'test'; $('hb').hidden = k !== 'hw'; $('vn').dataset.ed = ''; auto(); if (k === 'hw') $('vn').placeholder = 'Masalan: 12-mavzu boʻyicha uy vazifa'; });
     $('vm').onchange = function () { $('vt').hidden = this.value !== 'topic'; $('vb').hidden = this.value !== 'bilet'; auto(); };
+    if (pre && M.topics.some(function (x) { return x.id === pre; })) $('vtp').value = pre;
     $('vtp').onchange = auto; $('vbn').onchange = auto; auto();
     $('vs').onclick = function () {
       var t = $('vn').value.trim(), due = $('vd').value ? +new Date($('vd').value) : 0, b = this;
@@ -387,6 +388,35 @@
       }
     }, function (x) { B.innerHTML = ''; err(x); });
   }
+  /* ---------- O'QITUVCHI: kurs (31 mavzu bo'yicha dars o'tish) ---------- */
+  function tCourse(open) {
+    nav('kurs');
+    var h = '<h1>Kurs: YHQ 2026</h1><p class="mut">31 mavzu. Har mavzu uchun: video dars, slaydlar (darsda ekranga chiqarish uchun), guruhga test berish va shu mavzuda jonli dars.</p>' +
+      '<div class="card"><label class="l" for="cq" style="margin-top:0">Mavzu qidirish</label><input id="cq" placeholder="masalan: chorraha, belgi, tezlik…" type="search"></div><div id="cl">';
+    M.topics.forEach(function (x) {
+      var on = open === x.id;
+      h += '<div class="card" data-tp="' + E(x.id) + '" data-q="' + E((x.no + ' ' + x.n).toLowerCase()) + '" style="padding:12px 14px"><button class="it" data-op="' + E(x.id) + '" style="box-shadow:none;margin:0;padding:4px 0;background:none" aria-expanded="' + on + '"><span class="ico">' + x.no + '</span><span class="tx"><b>' + E(x.n) + '</b><span>' + x.k + ' ta savol</span></span><span class="ch">' + (on ? '⌄' : '›') + '</span></button>' +
+        '<div class="row" style="margin-top:10px' + (on ? '' : ';display:none') + '" data-ac="' + E(x.id) + '">' +
+        '<a class="btn" href="../kurs/#/dars/' + encodeURIComponent(x.id) + '">🎬 Video dars</a>' +
+        '<a class="btn" href="../kurs/#/slayd/' + encodeURIComponent(x.id) + '/1">🖥️ Slaydlar</a>' +
+        '<a class="btn" href="#/yangi/' + encodeURIComponent(x.id) + '">📝 Test berish</a>' +
+        '<button class="btn p" data-lv="' + E(x.id) + '">🎥 Jonli dars</button></div></div>';
+    });
+    h += '</div>';
+    V.innerHTML = h;
+    var cl = document.getElementById('cl');
+    cl.onclick = function (e) {
+      var o = e.target.closest('[data-op]'), l = e.target.closest('[data-lv]');
+      if (o) { var id = o.getAttribute('data-op'), r = cl.querySelector('[data-ac="' + id + '"]'), sh = r.style.display === 'none'; r.style.display = sh ? '' : 'none'; o.setAttribute('aria-expanded', sh); o.querySelector('.ch').textContent = sh ? '⌄' : '›'; return; }
+      if (l) { var tp = M.topics.filter(function (x) { return x.id === l.getAttribute('data-lv'); })[0], nm = tp ? tp.no + '-mavzu. ' + tp.n : '';
+        if (!D.groups.length) { if (confirm('Guruhingiz yoʻq. Guruhsiz dars ochilsinmi?')) openDars('../dars/?t=' + encodeURIComponent(nm)); return; }
+        var g = D.groups.length === 1 ? D.groups[0] : null;
+        if (!g) { var s = prompt('Qaysi guruh uchun? Raqamini yozing:\n' + D.groups.map(function (x, i) { return (i + 1) + ') ' + x.name; }).join('\n'), '1'); if (s == null) return; g = D.groups[(+s || 1) - 1]; if (!g) { toast('Notoʻgʻri raqam'); return; } }
+        openDars('../dars/?g=' + encodeURIComponent(g.id) + '&t=' + encodeURIComponent(nm)); }
+    };
+    document.getElementById('cq').oninput = function () { var q = this.value.trim().toLowerCase(); Array.prototype.forEach.call(cl.children, function (c) { c.style.display = !q || c.getAttribute('data-q').indexOf(q) >= 0 ? '' : 'none'; }); };
+    if (open) { var c = cl.querySelector('[data-tp="' + open + '"]'); if (c) c.scrollIntoView({ block: 'center' }); }
+  }
   function tResults() {
     nav('natijalar');
     V.innerHTML = '<h1>Natijalar</h1><p class="mut">Guruhni tanlang — har oʻquvchining davomati, test va uy vazifa natijalari bitta jadvalda.</p>' +
@@ -406,7 +436,7 @@
       if (kod && !isT()) return join(kod);
       if (isT()) {
         if (p[0] === 'g' && p[1]) return tGroup(p[1], p[2] === 'nat' ? 'nat' : undefined);
-        if (p[0] === 'vazifalar') return tTasks(); if (p[0] === 'yangi') return tNew(); if (p[0] === 'v' && p[1]) return tTask(p[1]);
+        if (p[0] === 'vazifalar') return tTasks(); if (p[0] === 'yangi') return tNew(p[1]); if (p[0] === 'kurs') return tCourse(p[1]); if (p[0] === 'v' && p[1]) return tTask(p[1]);
         if (p[0] === 'natijalar') return tResults(); if (p[0] === 'jonli') return sLive(); if (p[0] === 'profil') return sProfile();
         return tGroups();
       }

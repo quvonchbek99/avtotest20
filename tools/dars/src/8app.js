@@ -6,3 +6,5 @@
  addEventListener('pagehide',()=>{if(me.role==='host')put(null)});
  let k=0;setInterval(()=>{if(me.role==='host'&&Net.code&&++k%20===0)put({code:Net.code,topic:String(state.topic||'').slice(0,120),name:me.name})},30000);
 })();
+/* ?t=<mavzu> — darsning mavzusini oldindan yozib qo'yish (ilovadagi «Kurs» bo'limidan) */
+(()=>{const t=new URLSearchParams(location.search).get('t');if(!t)return;let n=0;const f=()=>{const i=document.getElementById('tp');if(i&&!i.value){i.value=t.slice(0,120);i.dispatchEvent(new Event('input',{bubbles:true}));}else if(++n<40)setTimeout(f,150)};setTimeout(f,100)})();
