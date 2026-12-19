@@ -36,6 +36,51 @@ async function customToken(env, uid, claims) {
   const sig = await crypto.subtle.sign('RSASSA-PKCS1-v1_5', key, enc.encode(head + '.' + body));
   return head + '.' + body + '.' + b64u(sig);
 }
+
+/* ---------- Telegram bot: /start menyusi, buyruqlar, doimiy tugmalar ---------- */
+const SITE = 'https://quvonchbek99.github.io/avtotest20/';
+const APP = SITE + 'app/', KURS = SITE + 'kurs/';
+const wa = (text, url) => ({ text, web_app: { url } });
+async function secretOf(env) { return hex(await crypto.subtle.digest('SHA-256', enc.encode('avtotest20:' + env.BOT_TOKEN))).slice(0, 48); }
+async function tg(env, method, body) { const r = await fetch('https://api.telegram.org/bot' + env.BOT_TOKEN + '/' + method, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }); return r.json(); }
+const MENU = { inline_keyboard: [
+  [wa('🚗 Kursni boshlash', KURS), wa('🏠 Mening sahifam', APP)],
+  [wa('✅ Testlar', KURS + '#/testlar'), wa('🎫 Biletlar', KURS + '#/bilet')],
+  [wa('📝 Imtihon (20 savol)', KURS + '#/imtihon'), wa('📊 Natijalarim', KURS + '#/natijalar')],
+  [wa('🎥 Jonli dars', APP + '#/jonli'), wa('📋 Uy vazifa', APP + '#/uyvazifa')],
+  [wa('👤 Profil', APP + '#/profil'), { text: '❓ Yordam', callback_data: 'yordam' }]
+] };
+const KEYS = { keyboard: [[{ text: '📚 Kurs' }, { text: '✅ Testlar' }], [{ text: '🎥 Jonli dars' }, { text: '📊 Natijalarim' }], [{ text: '🏠 Menyu' }, { text: '❓ Yordam' }]], resize_keyboard: true, is_persistent: true, input_field_placeholder: 'Boʻlimni tanlang…' };
+const HELP = '<b>❓ Yordam</b>\n\n<b>1.</b> «🚗 Kursni boshlash» — 31 mavzu: video dars, slayd va mavzu testi.\n<b>2.</b> «✅ Testlar» va «🎫 Biletlar» — YHQ 2026 savollari boʻyicha mashq.\n<b>3.</b> «📝 Imtihon» — haqiqiy imtihondek 20 savol, 3 ta xato bilan yiqilasiz.\n<b>4.</b> «🎥 Jonli dars» — ustoz bergan 6 harfli kod bilan darsga qoʻshilasiz.\n<b>5.</b> Hisob: ilovada «Telegram orqali kirish» — bitta bosish bilan.\n\nUstozingiz guruh kodini bergan boʻlsa: «👤 Profil» → «Guruhga qoʻshilish».';
+function one(text, btn) { return { text, parse_mode: 'HTML', reply_markup: { inline_keyboard: [[btn]] } }; }
+async function onUpdate(env, u) {
+  if (u.callback_query) { const q = u.callback_query; await tg(env, 'answerCallbackQuery', { callback_query_id: q.id }); if (q.data === 'yordam') await tg(env, 'sendMessage', { chat_id: q.message.chat.id, text: HELP, parse_mode: 'HTML', reply_markup: MENU }); return; }
+  const m = u.message; if (!m || !m.chat || m.chat.type !== 'private') return;
+  const t = (m.text || '').trim(), id = m.chat.id, name = (m.from && m.from.first_name) || '';
+  if (/^\/start|^🏠|^\/menu/i.test(t)) {
+    const kod = (t.split(' ')[1] || '').toUpperCase();
+    if (/^[A-Z0-9]{4,8}$/.test(kod)) await tg(env, 'sendMessage', Object.assign({ chat_id: id }, one('🔑 Guruh kodi: <b>' + kod + '</b>\nQoʻshilish uchun tugmani bosing.', wa('➕ Guruhga qoʻshilish', APP + '#/kod/' + kod))));
+    await tg(env, 'sendPhoto', { chat_id: id, photo: SITE + 'dars/yol.jpg', caption: '👋 Assalomu alaykum' + (name ? ', <b>' + name.replace(/[<>&]/g, '') + '</b>' : '') + '!\n\n🚦 <b>avtotest20 — YHQ 2026 kursi</b>\nHaydovchilik guvohnomasiga tayyorlanish bitta joyda:\n\n📚 31 mavzu — video dars va slaydlar\n✅ Testlar, biletlar va imtihon\n🎥 Ustoz bilan jonli dars\n📊 Natijalaringiz va xatolaringiz tahlili\n\nPastdagi menyudan boʻlimni tanlang 👇', parse_mode: 'HTML', reply_markup: MENU });
+    await tg(env, 'sendMessage', { chat_id: id, text: 'Pastdagi tugmalar doim shu yerda turadi ⌨️', reply_markup: KEYS });
+    return;
+  }
+  const map = [[/^📚|^\/kurs/i, '📚 <b>Kurs</b> — 31 mavzu: video, slayd va mavzu testlari.', wa('📚 Kursni ochish', KURS)],
+    [/^✅|^\/test/i, '✅ <b>Testlar</b> — mavzu boʻyicha, bilet va imtihon rejimi.', wa('✅ Testlarni ochish', KURS + '#/testlar')],
+    [/^🎥|^\/jonli/i, '🎥 <b>Jonli dars</b> — ustoz kodini kiriting va darsga qoʻshiling.', wa('🎥 Jonli darsga kirish', APP + '#/jonli')],
+    [/^📊|^\/natija/i, '📊 <b>Natijalarim</b> — testlar tarixi va xatolar tahlili.', wa('📊 Natijalarni koʻrish', KURS + '#/natijalar')]];
+  for (const [re, txt, btn] of map) if (re.test(t)) return tg(env, 'sendMessage', Object.assign({ chat_id: id }, one(txt, btn)));
+  if (/^❓|^\/yordam|^\/help/i.test(t)) return tg(env, 'sendMessage', { chat_id: id, text: HELP, parse_mode: 'HTML', reply_markup: MENU });
+  return tg(env, 'sendMessage', { chat_id: id, text: 'Quyidagi menyudan tanlang 👇', reply_markup: MENU });
+}
+async function setup(env, origin) {
+  const sec = await secretOf(env), out = {};
+  out.webhook = await tg(env, 'setWebhook', { url: origin + '/bot', secret_token: sec, allowed_updates: ['message', 'callback_query'], drop_pending_updates: true });
+  out.commands = await tg(env, 'setMyCommands', { commands: [{ command: 'start', description: 'Bosh menyu' }, { command: 'kurs', description: '31 mavzu: video va slaydlar' }, { command: 'test', description: 'Testlar, biletlar, imtihon' }, { command: 'jonli', description: 'Jonli darsga kirish' }, { command: 'natija', description: 'Natijalarim' }, { command: 'yordam', description: 'Yordam' }] });
+  out.menu = await tg(env, 'setChatMenuButton', { menu_button: { type: 'web_app', text: 'Ochish', web_app: { url: APP } } });
+  out.desc = await tg(env, 'setMyShortDescription', { short_description: 'YHQ 2026: 31 mavzu, video darslar, testlar, biletlar, imtihon va jonli dars.' });
+  return out;
+}
+
 export default {
   async fetch(req, env) {
     const origin = req.headers.get('Origin') || '', allow = (env.ORIGINS || '').split(',').map(s => s.trim()).filter(Boolean);
@@ -44,6 +89,8 @@ export default {
     if (req.method === 'OPTIONS') return new Response(null, { headers: cors });
     const url = new URL(req.url);
     if (url.pathname === '/' && req.method === 'GET') return json({ ok: true, service: 'avtotest20 tg-kirish' });
+    if (url.pathname === '/bot' && req.method === 'POST') { if (!env.BOT_TOKEN || req.headers.get('X-Telegram-Bot-Api-Secret-Token') !== await secretOf(env)) return new Response('no', { status: 403 }); try { await onUpdate(env, await req.json()); } catch (e) {} return new Response('ok'); }
+    if (url.pathname === '/setup' && req.method === 'GET') { if (!env.BOT_TOKEN) return json({ error: 'server sozlanmagan' }, 500); return json(await setup(env, url.origin)); }
     if (url.pathname !== '/tg' || req.method !== 'POST') return json({ error: 'topilmadi' }, 404);
     if (!ok) return json({ error: 'ruxsat yoʻq' }, 403);
     if (!env.BOT_TOKEN || !env.SA_EMAIL || !env.SA_KEY) return json({ error: 'server sozlanmagan' }, 500);
