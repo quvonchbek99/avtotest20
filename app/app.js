@@ -77,10 +77,12 @@
     V.innerHTML = '<div style="text-align:center;padding:40px 6px 10px"><img src="../logo.svg" width="96" height="96" alt=""><h1>avtotest20</h1><p class="mut">Yoʻl harakati qoidalari 2026: video darslar, testlar, uy vazifa, davomat va jonli dars — bitta ilovada.</p></div>' +
       (cfgYoq ? '<div class="card"><b>Sayt sozlanmoqda.</b><p class="mut">Hisoblar tez orada ishlay boshlaydi.</p></div>' :
       '<div class="card"><button class="btn p w" id="in">Kirish</button><div style="height:10px"></div><button class="btn w" id="reg">Roʻyxatdan oʻtish</button><p class="mut sm" style="text-align:center">Oʻqituvchilar ham shu yerda roʻyxatdan oʻtadi — administrator tasdiqlagach oʻqituvchi menyusi ochiladi.</p></div>') +
+      '<div class="card"><h3>🎥 Jonli darsga loginsiz kirish</h3><p class="mut sm">Ustoz bergan 6 harfli xona kodini yozing — ismingizni kiritasiz, ustoz ruxsat bergach darsga qoʻshilasiz.</p><form id="gk" class="row"><input id="gkc" maxlength="6" placeholder="ABCDEF" autocapitalize="characters" style="flex:1;text-transform:uppercase;letter-spacing:3px"><button class="btn p">Kirish</button></form></div>' +
       '<a class="it" href="../kurs/"><span class="ico">🚗</span><span class="tx"><b>Kursni koʻrish</b><span>31 mavzu, video darslar va slaydlar</span></span><span class="ch">›</span></a>';
     var a = document.getElementById('in'), b = document.getElementById('reg');
     if (a) a.onclick = function () { window.kaAccount.open('in'); };
     if (b) b.onclick = function () { window.kaAccount.open('reg'); };
+    var gk = document.getElementById('gk'); if (gk) gk.onsubmit = function (e) { e.preventDefault(); var c = document.getElementById('gkc').value.trim().toUpperCase(); if (!/^[A-Z]{6}$/.test(c)) { toast('Kod 6 ta harf boʻladi'); return; } openDars('../dars/#' + c); };
   }
 
   /* ---------- O'QUVCHI: bosh sahifa ---------- */
