@@ -88,12 +88,12 @@
       h += '<h2>' + H(BOLIM[s]) + '</h2><div class="list">';
       LS.filter(function (l) { return l.s === s; }).forEach(function (l) {
         var b = best('m', l.id), p = b ? pct(b.c, b.t) : null, k = p == null ? '' : p >= OTISH ? ' ok' : ' try';
-        h += '<a class="ls' + k + '" href="#/dars/' + l.id + '"><span class="n">' + (p != null && p >= OTISH ? '✓' : l.no) + '</span><span class="t"><b>' + H(l.n) + '</b><small>' + H(l.ids.length + ' ta savol') + (VID[l.id] ? ' · 🎬' : '') + '</small></span><span class="pc">' + (p == null ? '' : p + '%') + '</span></a>';
+        h += '<a class="ls' + k + '" href="#/dars/' + l.id + '"><span class="im"><img loading="lazy" alt="" src="img/s/' + l.id + '.jpg" onerror="this.parentNode.classList.add(\'no\');this.remove()"></span><span class="n">' + (p != null && p >= OTISH ? '✓' : l.no) + '</span><span class="t"><b>' + H(l.n) + '</b><small>' + H(l.ids.length + ' ta savol') + '</small></span><span class="pc">' + (p == null ? '' : p + '%') + '</span></a>';
       });
       h += '</div>';
     });
     h += '<h2>' + H('Imtihon biletlari') + '</h2><p class="mut">' + H('Har biletda ' + B.exam.n + ' ta savol. Koʻpi bilan ' + B.exam.err + ' ta xato qilish mumkin.') + '</p><div class="tk">';
-    B.tickets.forEach(function (t, i) { var b = best('b', i + 1), k = !b ? '' : (b.t - b.c) <= B.exam.err ? ' class="ok"' : ' class="try"'; h += '<a' + k + ' href="#/bilet/' + (i + 1) + '">' + (i + 1) + '</a>'; });
+    B.tickets.forEach(function (t, i) { var b = best('b', i + 1), k = !b ? '' : (b.t - b.c) <= B.exam.err ? ' class="ok"' : ' class="try"'; h += '<a' + k + ' href="#/bilet/' + (i + 1) + '"><small>' + H('Bilet') + '</small><b>' + (i + 1) + '</b><i>' + (!b ? H('20 savol') : (b.c + '/' + b.t)) + '</i></a>'; });
     h += '</div><h2>' + H('Yakuniy imtihon') + '</h2><div class="card"><p style="margin-top:0">' + H(B.exam.n + ' ta savol, ' + B.exam.min + ' daqiqa. ' + (B.exam.err + 1) + '-xatoda imtihon toʻxtaydi — haqiqiy imtihondagidek.') + '</p><a class="btn p" href="#/imtihon">' + H('Imtihonni boshlash') + '</a>' + (ex ? ' <span class="mut">' + H('Eng yaxshi natija: ' + ex.c + ' / ' + ex.t) + '</span>' : '') + '</div>';
     V.innerHTML = h;
     var gk = document.getElementById('gk'); if (gk) gk.onsubmit = function (e) { e.preventDefault(); location.hash = '#/guruh/' + document.getElementById('gki').value.toUpperCase().replace(/[^A-Z]/g, ''); };
@@ -158,7 +158,7 @@
     var h = '<p><a href="#/">← ' + H('Mavzular') + '</a></p><h1>' + H(l.no + '-mavzu. ' + l.n) + '</h1>' +
       '<div class="row"><a class="btn a" href="#/slayd/' + id + '">🖥️ ' + H('Slaydlar') + '</a><a class="btn p" href="#/test/' + id + '">📝 ' + H('Mavzu testi (' + Math.min(20, l.ids.length) + ' savol)') + '</a>' + (l.ids.length > 20 ? '<a class="btn" href="#/test/' + id + '/hammasi">' + H('Barcha ' + l.ids.length + ' savol') + '</a>' : '') +
       (b ? '<span class="mut">' + H('Eng yaxshi natija: ' + b.c + ' / ' + b.t + ' (' + pct(b.c, b.t) + '%)') + '</span>' : '') + '</div>';
-    if (VID[id]) h += '<div class="card"><h3>🎬 ' + H('Video dars') + '</h3>' + video(VID[id]) + '</div>';
+    h = '<p><a href="#/">← ' + H('Mavzular') + '</a></p><div class="lhero"><img src="img/' + id + '.jpg" alt="" onerror="this.parentNode.classList.add(\'no\');this.remove()"><div class="lhx"><span>' + H(l.no + '-mavzu · ' + BOLIM[l.s]) + '</span><h1>' + H(l.n) + '</h1></div></div>' + h.replace(/^<p>.*?<\/p><h1>.*?<\/h1>/, '');
     h += '<div class="card">' + theory(l) + '</div><div class="row">' + (pr ? '<a class="btn" href="#/dars/' + pr.id + '">← ' + H(pr.no + '-mavzu') + '</a>' : '') + '<a class="btn p" href="#/test/' + id + '">📝 ' + H('Testni boshlash') + '</a>' + (nx ? '<a class="btn" href="#/dars/' + nx.id + '">' + H(nx.no + '-mavzu') + ' →</a>' : '') + '</div>';
     V.innerHTML = h; scrollTo(0, 0);
     clearTimeout(lesson.t); if (VID[id] && me()) lesson.t = setTimeout(function () { if (location.hash === '#/dars/' + id && window.kaAccount.cloud) window.kaAccount.cloud().then(function (K) { return K && K.markVideo && K.markVideo(id); }).catch(function () {}); }, 45000);

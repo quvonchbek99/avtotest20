@@ -73,3 +73,30 @@ td.g{color:var(--ok);font-weight:750}td.r{color:var(--no);font-weight:750}select
 @media(orientation:portrait) and (max-width:640px){.sl-stage{width:100%}}
 @media(prefers-reduced-motion:reduce){.sl-bar i{transition:none}}
 @media (orientation:portrait){.sl-view{padding:4px 8px}.sl-stage{--u:1.85cqw;width:100%;height:100%;aspect-ratio:auto;max-height:100%}.sl-in{overflow-y:auto;justify-content:flex-start;padding:calc(5*var(--u)) calc(4*var(--u))}.sl-two,.sl-two.q{grid-template-columns:1fr}.sl-sgl{grid-template-columns:repeat(2,1fr)}.sl-mk{grid-template-columns:repeat(2,1fr)}.sl-op.im{grid-template-columns:repeat(2,1fr)}.sl-emo{font-size:calc(9*var(--u))}}
+/* ===== 2026-12 dizayn: katta rasmli mavzular, rasmli dars sarlavhasi, biletlar ===== */
+.list{grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.ls{position:relative;display:block;padding:0;min-height:0;overflow:hidden;border:0;border-radius:18px;box-shadow:0 6px 22px #0f2a5a1f;transition:transform .18s,box-shadow .18s;background:#0f2a5a}
+.ls:hover{transform:translateY(-3px);box-shadow:0 14px 34px #0f2a5a38}
+.ls .im{display:block;aspect-ratio:16/9;background:linear-gradient(135deg,#143a7a,#2a6bd1 60%,#f5b400);overflow:hidden}
+.ls .im img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.ls:hover .im img{transform:scale(1.05)}
+.ls .im::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 35%,#06102ae6 100%)}
+.ls .n{position:absolute;top:12px;left:12px;width:44px;height:44px;border-radius:12px;background:#fff;color:#143a7a;font-size:18px;box-shadow:0 4px 12px #0004;z-index:2}
+.ls .t{position:absolute;left:0;right:0;bottom:0;padding:14px 16px;color:#fff;z-index:2}.ls .t b{font-size:19px;line-height:1.2;text-shadow:0 2px 8px #0008}.ls .t small{color:#dbe6ff}
+.ls .pc{position:absolute;top:14px;right:14px;z-index:2;background:#fff;border-radius:20px;padding:3px 10px;color:#143a7a}.ls .pc:empty{display:none}
+.ls.ok .pc{background:#1f9d55;color:#fff}.ls.ok .n{background:#1f9d55;color:#fff}.ls.try .pc{background:#f5b400;color:#3b2a00}
+.lhero{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:16/7;min-height:220px;background:linear-gradient(135deg,#143a7a,#2a6bd1 60%,#f5b400);margin:6px 0 16px;box-shadow:0 10px 34px #0f2a5a33}
+.lhero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.lhero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 30%,#06102af0 100%)}
+.lhx{position:absolute;left:0;right:0;bottom:0;padding:22px 26px;color:#fff;z-index:2}.lhx span{display:inline-block;background:#f5b400;color:#2b1f00;font-weight:800;border-radius:20px;padding:4px 12px;font-size:14px}
+.lhx h1{margin:10px 0 0;font-size:clamp(26px,4vw,44px);line-height:1.1;text-shadow:0 3px 14px #0009;color:#fff}
+.tk{grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:12px}
+.tk a{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;padding:14px 6px 12px;border:0;border-radius:16px;background:linear-gradient(160deg,#143a7a,#2a5fc0);color:#fff;box-shadow:0 6px 16px #0f2a5a2e;overflow:hidden;transition:transform .15s}
+.tk a::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:repeating-linear-gradient(90deg,#f5b400 0 14px,#1d1d1d 14px 28px)}
+.tk a:hover{transform:translateY(-2px)}.tk a small{opacity:.8;font-size:12px;letter-spacing:.06em;text-transform:uppercase}.tk a b{font-size:30px;line-height:1}.tk a i{font-style:normal;font-size:12px;opacity:.85}
+.tk a.ok{background:linear-gradient(160deg,#137a44,#1f9d55)}.tk a.try{background:linear-gradient(160deg,#a86a00,#e09a00)}
+.sl-photo{background-size:cover;background-position:center}.sl-photo h1,.sl-photo .sl-kick,.sl-photo p{color:#fff}
+@media (max-width:560px){.lhero{aspect-ratio:4/3}.ls .t b{font-size:17px}}
+.sl-photo .sl-two>div:nth-child(2),.sl-photo .sl-e{display:none}.sl-photo .sl-two{grid-template-columns:1fr!important}
+.sl-photo .sl-in{max-width:62%}.sl-photo h1{text-shadow:0 4px 18px #000a}.sl-photo .sl-kick{color:#f5b400!important}
+.sl-photo .sl-chips span{background:#ffffff22!important;color:#fff!important;border:1px solid #ffffff55;backdrop-filter:blur(4px)}
+@media (max-width:700px){.sl-photo .sl-in{max-width:100%}}

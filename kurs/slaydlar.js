@@ -37,7 +37,7 @@
     var pic = qs.filter(function (q) { return q.sc; })[0] || qs.filter(function (q) { return q.img && q.k === 'mc'; })[0];
     var sg = GRP[id] ? topSigns(id, 6) : [];
     var vis = sg.length ? '<div class="sl-sg">' + sg.map(signImg).join('') + '</div>' : pic ? '<div class="sl-fig">' + qimg(pic) + '</div>' : '<div class="sl-emo">' + (m.e || '🚗') + '</div>';
-    S.push({ c: 'tit', h: '<div class="sl-two"><div><div class="sl-kick">' + H(t.no + '-mavzu') + '</div><h1>' + (m.e ? m.e + ' ' : '') + H(t.n) + '</h1><p class="sl-chips"><span>' + H(qs.length + ' ta savol bazada') + '</span><span>' + H(t.s === 'b' ? 'Yoʻl belgilari va chiziqlari' : t.s === 'x' ? 'Qoʻshimcha mavzu' : 'Yoʻl harakati qoidalari') + '</span></p></div>' + vis + '</div>' });
+    S.push({ c: 'tit', bg: 'img/' + id + '.jpg', h: '<div class="sl-two"><div><div class="sl-kick">' + H(t.no + '-mavzu') + '</div><h1>' + (m.e ? '<span class="sl-e">' + m.e + ' </span>' : '') + H(t.n) + '</h1><p class="sl-chips"><span>' + H(qs.length + ' ta savol bazada') + '</span><span>' + H(t.s === 'b' ? 'Yoʻl belgilari va chiziqlari' : t.s === 'x' ? 'Qoʻshimcha mavzu' : 'Yoʻl harakati qoidalari') + '</span></p></div>' + vis + '</div>' });
     if (m.h) { var hp = m.h.split('|'); S.push({ c: 'hook', h: '<div class="sl-kick">🤔 ' + H('Hayotdan vaziyat') + '</div><h2>' + H(hp[0].trim()) + '</h2><div class="sl-ans" hidden><b>' + H('Javob:') + '</b> ' + H((hp[1] || '').trim()) + '</div><p class="sl-hint">' + H('Oʻylab koʻring, keyin bosing') + ' ▶</p>', rev: 1 }); }
     if (t.s === 'q') topBands(id, 3).forEach(function (n, i) {
       var b = BAND[n], sub = b.sub.slice(0, 6);
@@ -62,7 +62,7 @@
   function close() { if (!el) return; if (document.fullscreenElement) document.exitFullscreen().catch(function () {}); el.remove(); el = null; document.documentElement.style.overflow = ''; removeEventListener('keydown', key); }
   function draw() {
     var s = S[i], st = el.querySelector('.sl-stage');
-    st.className = 'sl-stage sl-' + s.c; st.innerHTML = '<div class="sl-in">' + s.h + '</div>';
+    st.className = 'sl-stage sl-' + s.c; st.innerHTML = '<div class="sl-in">' + s.h + '</div>'; st.style.backgroundImage = ''; if (s.bg) { var bi = new Image(); bi.onload = function () { st.style.backgroundImage = 'linear-gradient(90deg,rgba(6,16,40,.92) 0%,rgba(6,16,40,.72) 45%,rgba(6,16,40,.15) 100%),url(' + s.bg + ')'; st.classList.add('sl-photo'); }; bi.src = s.bg; }
     el.querySelector('.sl-no').textContent = (i + 1) + ' / ' + S.length; el.querySelector('.sl-bar i').style.width = ((i + 1) / S.length * 100) + '%';
     el.querySelector('.sl-prev').disabled = i === 0; el.querySelector('.sl-next').disabled = i === S.length - 1;
     if (s.c === 'quiz') st.querySelectorAll('.sl-op button').forEach(function (b) { b.onclick = function (e) { e.stopPropagation(); if (st.querySelector('.sl-op.done')) return; var k = +b.dataset.k; st.querySelector('.sl-op').classList.add('done'); st.querySelectorAll('.sl-op button').forEach(function (x) { var kk = +x.dataset.k; if (kk === s.q.a) x.classList.add('ok'); else if (kk === k) x.classList.add('no'); }); st.querySelector('.sl-ex').hidden = false; }; });
