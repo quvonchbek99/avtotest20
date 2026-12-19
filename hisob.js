@@ -72,7 +72,7 @@
     approveMember: function (gid, uid) { return load().then(function (c) { return c.F.updateDoc(c.F.doc(c.db, 'groups', gid, 'members', uid), { ok: true }); }); },
     removeMember: function (gid, uid) { return load().then(function (c) { return c.F.deleteDoc(c.F.doc(c.db, 'groups', gid, 'members', uid)); }); },
     createAssignment: function (a) { return load().then(function (c) { var u = c.auth.currentUser;
-      var d = { gid: a.gid, type: a.type, mode: a.mode || '', topic: a.topic || '', bilet: a.bilet | 0, title: String(a.title || '').slice(0, 120), text: String(a.text || '').slice(0, 4000), due: Math.max(0, Math.round(+a.due || 0)), by: u.uid, at: c.F.serverTimestamp() };
+      var d = { gid: a.gid, type: a.type, mode: a.mode || '', ids: (a.ids || []).slice(0, 100).map(String), to: (a.to || []).slice(0, 200).map(String), topic: a.topic || '', bilet: a.bilet | 0, title: String(a.title || '').slice(0, 120), text: String(a.text || '').slice(0, 4000), due: Math.max(0, Math.round(+a.due || 0)), by: u.uid, at: c.F.serverTimestamp() };
       return c.F.addDoc(c.F.collection(c.db, 'assignments'), d).then(function (r) { return r.id; }); }); },
     deleteAssignment: function (aid) { return load().then(function (c) { return c.F.deleteDoc(c.F.doc(c.db, 'assignments', aid)); }); },
     assignment: function (aid) { return load().then(function (c) { return c.F.getDoc(c.F.doc(c.db, 'assignments', aid)).then(function (s) { return s.exists() ? fixAt(Object.assign({ id: s.id }, s.data())) : null; }); }); },

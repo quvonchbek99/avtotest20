@@ -17,6 +17,11 @@
   function toast(t) { var e = document.getElementById('toast'); e.textContent = T(t); e.className = 'on'; clearTimeout(toast.t); toast.t = setTimeout(function () { e.className = ''; }, 2600); }
   function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), x = a[i]; a[i] = a[j]; a[j] = x; } return a; }
   function pick(a, n) { return shuffle(a).slice(0, n); }
+  function seeded(seed, fn) { // bir xil vazifa — hamma o'quvchiga bir xil savollar
+    var h = 2166136261; String(seed).split('').forEach(function (c) { h = Math.imul(h ^ c.charCodeAt(0), 16777619); });
+    var r = Math.random; Math.random = function () { h += 0x6D2B79F5; var t = h; t = Math.imul(t ^ t >>> 15, t | 1); t ^= t + Math.imul(t ^ t >>> 7, t | 61); return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+    try { return fn(); } finally { Math.random = r; }
+  }
   function pct(c, t) { return t ? Math.round(c * 100 / t) : 0; }
   function when(d) { if (!d) return ''; var p = function (n) { return (n < 10 ? '0' : '') + n; }; return p(d.getDate()) + '.' + p(d.getMonth() + 1) + ' ' + p(d.getHours()) + ':' + p(d.getMinutes()); }
 
@@ -166,9 +171,11 @@
       if (!a || a.type !== 'test') { V.innerHTML = '<div class="card c"><h3>' + H('Vazifa topilmadi') + '</h3><a class="btn" href="../app/">' + H('Ilovaga qaytish') + '</a></div>'; return; }
       if (a.due && Date.now() > a.due) { V.innerHTML = '<div class="card c"><h3>' + H('Vazifa muddati tugagan') + '</h3><a class="btn" href="../app/#/testlar">' + H('Ilovaga qaytish') + '</a></div>'; return; }
       var nomi = 'a20v:' + a.id + ': ' + a.title, o;
-      if (a.mode === 'bilet' && B.tickets[a.bilet - 1]) o = { ids: B.tickets[a.bilet - 1].filter(function (id) { return QID[id]; }), err: B.exam.err, min: B.exam.min };
-      else if (a.mode === 'imtihon') o = { ids: examIds(), err: B.exam.err, stop: true, min: B.exam.min };
-      else { var l = LID[a.topic]; if (!l) { V.innerHTML = '<p>' + H('Mavzu topilmadi') + '</p>'; return; } o = { ids: pick(l.ids, 20) }; }
+      if (a.ids && a.ids.length) o = { ids: a.ids.filter(function (id) { return QID[id]; }), err: a.mode === 'imtihon' ? B.exam.err : undefined };
+      else if (a.mode === 'bilet' && B.tickets[a.bilet - 1]) o = { ids: B.tickets[a.bilet - 1].filter(function (id) { return QID[id]; }), err: B.exam.err, min: B.exam.min };
+      else if (a.mode === 'imtihon') o = { ids: seeded(a.id, examIds), err: B.exam.err, stop: true, min: B.exam.min };
+      else { var l = LID[a.topic]; if (!l) { V.innerHTML = '<p>' + H('Mavzu topilmadi') + '</p>'; return; } o = { ids: seeded(a.id, function () { return pick(l.ids, 20); }) }; }
+      if (!o.ids.length) { V.innerHTML = '<div class="card c"><h3>' + H('Vazifadagi savollar topilmadi') + '</h3></div>'; return; }
       o.title = a.title; o.kind = 'v'; o.key = a.id; o.nomi = nomi; o.back = '../app/#/testlar';
       start(o);
     }, function () { V.innerHTML = '<div class="card c"><h3>' + H('Internet yoʻq yoki sekin') + '</h3><button class="btn p" onclick="location.reload()">' + H('Qayta urinish') + '</button></div>'; });

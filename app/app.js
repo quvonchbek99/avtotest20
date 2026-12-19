@@ -51,6 +51,7 @@
         var groups = all.filter(function (g) { return !g.pending; }), pend = all.filter(function (g) { return g.pending; });
         var gids = groups.map(function (g) { return g.id; });
         return Promise.all([k.assignmentsFor(gids), k.attendanceFor(gids), isT() ? [] : k.myResults(), isT() ? [] : k.mySubmissions(), isT() ? { v: {} } : k.progress()]).then(function (r) {
+          var myU = (me() || {}).cloud; if (!isT()) r[0] = r[0].filter(function (a) { return !a.to || !a.to.length || a.to.indexOf(myU) >= 0 || a.to.indexOf(ST && ST.uid) >= 0; });
           D = { uid: (me() || {}).cloud, st: ST, groups: groups, pend: pend, gids: gids, as: r[0].sort(function (a, b) { return (b.at || 0) - (a.at || 0); }), att: r[1], res: r[2], subs: r[3], prog: r[4] || { v: {} }, t: Date.now() };
           return D;
         });
@@ -349,28 +350,52 @@
     var dd = new Date(Date.now() + 7 * 864e5); dd.setHours(23, 59, 0, 0);
     var h = '<a class="back" href="#/vazifalar">← Vazifalar</a><h1>Yangi vazifa</h1><div class="card">' + seg('ty', [['test', '📝 Test'], ['hw', '📋 Uy vazifa']], 'test') +
       '<label class="l" for="vg">Guruh</label><select id="vg">' + D.groups.map(function (g) { return '<option value="' + g.id + '">' + E(g.name) + '</option>'; }).join('') + '</select>' +
-      '<div id="tb"><label class="l" for="vm">Test turi</label><select id="vm"><option value="topic">Mavzu testi (20 savol)</option><option value="bilet">Bilet (' + M.exam.n + ' savol, ' + M.exam.min + ' daqiqa)</option><option value="imtihon">Yakuniy imtihon (aralash)</option></select>' +
+      '<div id="tb"><label class="l" for="vm">Test turi</label><select id="vm"><option value="topic">Mavzu testi (20 savol)</option><option value="bilet">Bilet (' + M.exam.n + ' savol, ' + M.exam.min + ' daqiqa)</option><option value="imtihon">Yakuniy imtihon (aralash)</option><option value="tanla">✋ Savollarni oʻzim tanlayman</option></select>' +
+      '<div id="vq" hidden><div class="row" style="margin-top:8px"><select id="vqt" style="flex:1"><option value="">Mavzu tanlang…</option>' + M.topics.map(function (t) { return '<option value="' + t.id + '">' + E(t.no + '. ' + t.n) + '</option>'; }).join('') + '</select><input id="vqs" placeholder="Qidirish…" style="flex:1"></div>' +
+      '<p class="sm"><b id="vqn">0</b> ta savol tanlandi · <a href="#" id="vqc">tozalash</a> · <a href="../tahlil/">Tahlil sahifasidan tanlash →</a></p><div id="vql" style="max-height:46vh;overflow:auto;border:1px solid #dfe5f0;border-radius:12px;padding:4px 8px"></div></div>' +
       '<div id="vt"><label class="l" for="vtp">Mavzu</label><select id="vtp">' + M.topics.map(function (t) { return '<option value="' + t.id + '">' + E(t.no + '. ' + t.n) + ' (' + t.k + ' savol)</option>'; }).join('') + '</select></div>' +
       '<div id="vb" hidden><label class="l" for="vbn">Bilet raqami</label><select id="vbn">' + Array.apply(null, Array(M.tickets)).map(function (_, i) { return '<option>' + (i + 1) + '</option>'; }).join('') + '</select></div></div>' +
       '<label class="l" for="vn">Sarlavha</label><input id="vn" maxlength="120">' +
+      '<label class="l" for="vw">Kimga</label><select id="vw"><option value="all">Butun guruhga (hammaga bir xil savollar)</option><option value="sel">Tanlangan oʻquvchilarga</option></select><div id="vwl" hidden style="margin-top:6px"></div>' +
       '<div id="hb" hidden><label class="l" for="vx">Topshiriq matni</label><textarea id="vx" maxlength="4000" placeholder="Masalan: 12-mavzuni oʻqing va 3 ta savolga javob yozing…"></textarea></div>' +
       '<label class="l" for="vd">Muddat</label><input type="datetime-local" id="vd" value="' + iso(dd) + 'T23:59">' +
       '<button class="btn p w" id="vs" style="margin-top:14px">Guruhga yuborish</button></div>';
     V.innerHTML = h;
     var type = 'test', $ = function (i) { return document.getElementById(i); };
-    function auto() { if ($('vn').dataset.ed) return; var m = $('vm').value; $('vn').value = type === 'hw' ? '' : m === 'topic' ? tname($('vtp').value) : m === 'bilet' ? $('vbn').value + '-bilet' : 'Yakuniy imtihon'; }
+    function auto() { if ($('vn').dataset.ed) return; var m = $('vm').value; $('vn').value = type === 'hw' ? '' : m === 'topic' ? tname($('vtp').value) : m === 'bilet' ? $('vbn').value + '-bilet' : m === 'tanla' ? 'Tanlangan savollar testi' : 'Yakuniy imtihon'; }
     $('vn').oninput = function () { this.dataset.ed = 1; };
     onSeg('ty', function (k) { type = k; Array.prototype.forEach.call($('ty').children, function (b) { b.className = b.getAttribute('data-k') === k ? 'on' : ''; }); $('tb').hidden = k !== 'test'; $('hb').hidden = k !== 'hw'; $('vn').dataset.ed = ''; auto(); if (k === 'hw') $('vn').placeholder = 'Masalan: 12-mavzu boʻyicha uy vazifa'; });
-    $('vm').onchange = function () { $('vt').hidden = this.value !== 'topic'; $('vb').hidden = this.value !== 'bilet'; auto(); };
+    var SEL = []; try { SEL = JSON.parse(localStorage.getItem('at20.sel') || '[]'); } catch (e) {}
+    function selSave() { localStorage.setItem('at20.sel', JSON.stringify(SEL)); $('vqn').textContent = SEL.length; }
+    function bank() { if (window.BANK) return Promise.resolve(window.BANK); return new Promise(function (ok, no) { var sc = document.createElement('script'); sc.src = 'https://texnikum1son.uz/avtotest/data/bank.js'; sc.onload = function () { ok(window.BANK); }; sc.onerror = no; document.head.appendChild(sc); }); }
+    function qlist() {
+      var L = $('vql'); L.innerHTML = '<p class="mut">Savollar yuklanmoqda…</p>';
+      bank().then(function (B) {
+        var t = $('vqt').value, f = $('vqs').value.trim().toLowerCase(), Q = B.q.filter(function (q) { return (!t || q.t === t) && (!f || q.q.toLowerCase().indexOf(f) >= 0); });
+        if (!t && !f) Q = SEL.map(function (id) { return B.q.filter(function (q) { return q.id === id; })[0]; }).filter(Boolean);
+        L.innerHTML = Q.length ? Q.slice(0, 300).map(function (q) { return '<label style="display:flex;gap:8px;padding:7px 0;border-bottom:1px solid #e6ebf3;align-items:flex-start"><input type="checkbox" data-q="' + q.id + '"' + (SEL.indexOf(q.id) >= 0 ? ' checked' : '') + ' style="margin-top:4px"><span>' + E(q.q) + (q.img || q.sc ? ' 🖼️' : '') + '</span></label>'; }).join('') : '<p class="mut">' + (t || f ? 'Savol topilmadi' : 'Mavzu tanlang yoki qidiring. Tanlanganlar shu yerda koʻrinadi.') + '</p>';
+        Array.prototype.forEach.call(L.querySelectorAll('[data-q]'), function (c) { c.onchange = function () { var id = c.getAttribute('data-q'), i = SEL.indexOf(id); if (c.checked && i < 0) { if (SEL.length >= 100) { c.checked = false; toast('Koʻpi bilan 100 ta savol'); return; } SEL.push(id); } if (!c.checked && i >= 0) SEL.splice(i, 1); selSave(); }; });
+      }, function () { L.innerHTML = '<p class="mut">Savollar bazasi yuklanmadi. Internetni tekshiring.</p>'; });
+    }
+    $('vqt').onchange = qlist; $('vqs').oninput = function () { clearTimeout(qlist.t); qlist.t = setTimeout(qlist, 300); };
+    $('vqc').onclick = function (e) { e.preventDefault(); SEL = []; selSave(); qlist(); };
+    $('vm').onchange = function () { $('vt').hidden = this.value !== 'topic'; $('vb').hidden = this.value !== 'bilet'; $('vq').hidden = this.value !== 'tanla'; if (this.value === 'tanla') { selSave(); qlist(); } auto(); };
+    function who() { var W = $('vwl'); W.hidden = $('vw').value !== 'sel'; if (W.hidden) return; W.innerHTML = '<p class="mut sm">Yuklanmoqda…</p>';
+      members($('vg').value).then(function (m) { m = m.filter(function (x) { return x.ok !== false; }); W.innerHTML = m.length ? m.map(function (x) { return '<label style="display:flex;gap:8px;padding:4px 0"><input type="checkbox" data-u="' + x.id + '" checked> ' + E(x.name) + '</label>'; }).join('') : '<p class="mut sm">Guruhda oʻquvchi yoʻq</p>'; }, function () { W.innerHTML = ''; }); }
+    $('vw').onchange = who; $('vg').onchange = who;
     if (pre && M.topics.some(function (x) { return x.id === pre; })) $('vtp').value = pre;
+    if (pre === 'tanla') { $('vm').value = 'tanla'; $('vm').onchange(); }
     $('vtp').onchange = auto; $('vbn').onchange = auto; auto();
     $('vs').onclick = function () {
       var t = $('vn').value.trim(), due = $('vd').value ? +new Date($('vd').value) : 0, b = this;
       if (t.length < 2) { toast('Sarlavhani yozing'); return; }
       if (type === 'hw' && $('vx').value.trim().length < 3) { toast('Topshiriq matnini yozing'); return; }
+      var md = type === 'test' ? $('vm').value : '', to = [];
+      if (md === 'tanla' && !SEL.length) { toast('Kamida 1 ta savol tanlang'); return; }
+      if ($('vw').value === 'sel') { to = Array.prototype.filter.call($('vwl').querySelectorAll('[data-u]'), function (c) { return c.checked; }).map(function (c) { return c.getAttribute('data-u'); }); if (!to.length) { toast('Kamida 1 ta oʻquvchini belgilang'); return; } }
       b.disabled = true;
-      K.createAssignment({ gid: $('vg').value, type: type, mode: type === 'test' ? $('vm').value : '', topic: $('vtp').value, bilet: +$('vbn').value, title: t, text: $('vx').value.trim(), due: due })
-        .then(function () { toast('Vazifa yuborildi ✓'); return loadAll(true); }).then(function () { location.hash = '#/vazifalar'; }, function (x) { b.disabled = false; err(x); });
+      K.createAssignment({ gid: $('vg').value, type: type, mode: md, ids: md === 'tanla' ? SEL : [], to: to, topic: $('vtp').value, bilet: +$('vbn').value, title: t, text: $('vx').value.trim(), due: due })
+        .then(function () { if (md === 'tanla') { SEL = []; localStorage.removeItem('at20.sel'); } toast('Vazifa yuborildi ✓'); return loadAll(true); }).then(function () { location.hash = '#/vazifalar'; }, function (x) { b.disabled = false; err(x); });
     };
   }
   function tTask(aid) {
@@ -381,7 +406,7 @@
     V.innerHTML = h;
     document.getElementById('td').onclick = function () { if (!confirm('Vazifa oʻchirilsinmi?')) return; K.deleteAssignment(aid).then(function () { return loadAll(true); }).then(function () { location.hash = '#/vazifalar'; }, err); };
     var B = document.getElementById('tr');
-    Promise.all([members(a.gid).then(function (m) { return m.filter(function (x) { return x.ok !== false; }); }), a.type === 'hw' ? K.submissionsFor(aid) : K.resultsFor(aid)]).then(function (r) {
+    Promise.all([members(a.gid).then(function (m) { return m.filter(function (x) { return x.ok !== false && (!a.to || !a.to.length || a.to.indexOf(x.id) >= 0); }); }), a.type === 'hw' ? K.submissionsFor(aid) : K.resultsFor(aid)]).then(function (r) {
       var m = r[0], L = r[1];
       if (a.type === 'test') {
         var best = {}; L.forEach(function (x) { if (/\(xatolar\)$/.test(x.topic)) return; var p = pct(x.correct, x.total); if (!best[x.name] || p > best[x.name].p) best[x.name] = { p: p, c: x.correct, t: x.total, at: x.at }; });

@@ -60,6 +60,9 @@ button,select,input{font:inherit}
 .vo{font-size:13px;color:#cfe0ff}
 #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#14213d;color:#fff;padding:10px 16px;border-radius:12px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
 #toast.on{opacity:1}
+.nums button.sel{box-shadow:inset 0 -4px 0 #ffb300}
+.pick{display:flex;align-items:center;gap:6px;font-weight:700;background:#f3f6fb;border:1.5px solid #dfe5f0;border-radius:10px;padding:5px 10px;cursor:pointer}
+.pick.on{background:#fff4cc;border-color:#ffb300}
 .speaking{outline:3px solid #ffd24d;outline-offset:4px;border-radius:10px}
 </style>
 </head><body>
@@ -69,6 +72,7 @@ button,select,input{font:inherit}
   <select id="src" aria-label="Savollar to'plami"></select>
   <span class="sp"></span>
   <span class="vo" id="vo"></span>
+  <button class="tb" id="share" title="Tanlangan savollarni guruhga test qilib yuborish">📤 Test ulashish</button>
   <button class="tb" id="tts" title="Savol va izohni ovoz chiqarib o'qish (O tugmasi)">🔊 Oʻqib berish</button>
   <button class="tb" id="hide" title="Izohni javobgacha yashirish">🙈 Izohni yashirish</button>
   <button class="tb" id="fs" title="To'liq ekran">⛶</button>
@@ -82,7 +86,7 @@ button,select,input{font:inherit}
 <script src="https://texnikum1son.uz/avtotest/data/bank.js"></script>
 <script src="https://texnikum1son.uz/avtotest/js/scene.js"></script>
 <script src="../sozlama.js?v=3"></script>
-<script src="../hisob.js?v=7"></script>
+<script src="../hisob.js?v=8"></script>
 <script>
 (function () {
   'use strict';
@@ -119,6 +123,14 @@ button,select,input{font:inherit}
   sel.innerHTML = '<optgroup label="Biletlar (20 savol)">' + SETS.filter(function (s) { return s.id[0] === 'b'; }).map(function (s) { return '<option value="' + s.id + '">' + H(s.n) + '</option>'; }).join('') + '</optgroup><optgroup label="Mavzular">' +
     SETS.filter(function (s) { return s.id[0] === 't'; }).map(function (s) { return '<option value="' + s.id + '">' + H(s.n) + ' (' + s.ids.length + ')</option>'; }).join('') + '</optgroup>';
 
+  var SEL = []; try { SEL = JSON.parse(localStorage.getItem('at20.sel') || '[]'); } catch (e) {}
+  function selSave() { localStorage.setItem('at20.sel', JSON.stringify(SEL)); var b = document.getElementById('share'); b.textContent = '📤 Test ulashish' + (SEL.length ? ' (' + SEL.length + ')' : ''); }
+  document.getElementById('share').onclick = function () {
+    if (!st.set) return;
+    if (!SEL.length) { if (!confirm('Savol belgilanmagan. «' + st.set.n + '» dagi ' + st.set.ids.length + ' ta savolning hammasi yuborilsinmi?')) return; SEL = st.set.ids.slice(0, 100); }
+    selSave(); location.href = '../app/#/yangi/tanla';
+  };
+  selSave();
   var st = { set: null, i: 0, ans: {}, hide: localStorage.getItem('at20.th.hide') !== '0' };
   try { var sv = JSON.parse(localStorage.getItem('at20.th.pos') || 'null'); if (sv) { st.setId = sv.s; st.i = sv.i | 0; } } catch (e) {}
   function setSet(id, i) { st.set = SETS.filter(function (s) { return s.id === id; })[0] || SETS.filter(function (s) { return s.id[0] === 'b'; })[0] || SETS[0]; sel.value = st.set.id; st.i = Math.min(Math.max(0, i | 0), st.set.ids.length - 1); st.ans = {}; draw(); }
@@ -133,8 +145,9 @@ button,select,input{font:inherit}
     stopTTS();
     var s = st.set, q = QID[s.ids[st.i]], a = st.ans[st.i], im = q.k === 'img4', sg = signsOf(q), hid = st.hide && a == null;
     localStorage.setItem('at20.th.pos', JSON.stringify({ s: s.id, i: st.i }));
-    var L = '<div class="bar"><span class="cnt">' + (st.i + 1) + ' / ' + s.ids.length + '</span><span class="mut">' + H(s.n) + '</span></div>' +
-      '<div class="nums" id="nums">' + s.ids.map(function (id, k) { var x = st.ans[k], c = k === st.i ? 'on' : ''; if (x != null) c += x === QID[id].a ? ' ok' : ' no'; return '<button data-n="' + k + '" class="' + c + '">' + (k + 1) + '</button>'; }).join('') + '</div>' +
+    var on = SEL.indexOf(q.id) >= 0;
+    var L = '<div class="bar"><span class="cnt">' + (st.i + 1) + ' / ' + s.ids.length + '</span><span class="mut">' + H(s.n) + '</span><span class="sp"></span><label class="pick' + (on ? ' on' : '') + '"><input type="checkbox" id="pk"' + (on ? ' checked' : '') + '> Testga qoʻshish</label></div>' +
+      '<div class="nums" id="nums">' + s.ids.map(function (id, k) { var x = st.ans[k], c = k === st.i ? 'on' : ''; if (x != null) c += x === QID[id].a ? ' ok' : ' no'; return '<button data-n="' + k + '" class="' + c + (SEL.indexOf(id) >= 0 ? ' sel' : '') + '">' + (k + 1) + '</button>'; }).join('') + '</div>' +
       '<p class="q" id="qq">' + H(q.q) + '</p>' + fig(q) +
       '<div class="op' + (im ? ' im' : '') + '">' + q.o.map(function (o, k) {
         var c = a == null ? '' : k === q.a ? ' class="ok"' : k === a ? ' class="no"' : '';
@@ -152,6 +165,7 @@ button,select,input{font:inherit}
     var on = document.querySelector('#nums .on'); if (on) on.scrollIntoView({ block: 'nearest', inline: 'center' });
     Array.prototype.forEach.call(R.querySelectorAll('#nums button'), function (b) { b.onclick = function () { st.i = +b.getAttribute('data-n'); draw(); }; });
     Array.prototype.forEach.call(R.querySelectorAll('.op button'), function (b) { b.onclick = function () { pick(+b.getAttribute('data-k')); }; });
+    document.getElementById('pk').onchange = function () { var i = SEL.indexOf(q.id); if (this.checked && i < 0) { if (SEL.length >= 100) { this.checked = false; return toast('Koʻpi bilan 100 ta savol'); } SEL.push(q.id); } if (!this.checked && i >= 0) SEL.splice(i, 1); selSave(); draw(); };
     document.getElementById('pv').onclick = prev; document.getElementById('nx').onclick = next;
     document.getElementById('sh').onclick = function () { pick(q.a, true); };
   }
