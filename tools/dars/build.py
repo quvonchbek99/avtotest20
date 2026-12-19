@@ -1,7 +1,7 @@
 import re,json,pathlib
 # Yig'ish: cd tools/dars && npm i --no-save peerjs jszip@3.10.1 lucide-static && python3 build.py  -> dars/index.html
 r=pathlib.Path(__file__).resolve().parent;s=r/'src'
-app='\n'.join((s/f).read_text() for f in['1core.js','2scene.js','3office.js','4room.js','5big.js','6login.js','7nazorat.js','8app.js','9guest.js','9audio.js'])+'\nlobby();'
+app='\n'.join((s/f).read_text() for f in['1core.js','2scene.js','3office.js','4room.js','5big.js','6login.js','7nazorat.js','8app.js','9guest.js','9audio.js','9sifat.js'])+'\nlobby();'
 names={p.stem for p in (r/'node_modules/lucide-static/icons').glob('*.svg')}
 used=sorted({m for m in re.findall(r"'([a-z][a-z0-9-]+)'",app) if m in names}|{'align-left','align-center','align-right'})
 ic={}
