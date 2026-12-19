@@ -230,7 +230,7 @@
   function sProfile() {
     nav('profil');
     var u = me(), th = localStorage.getItem('at20.theme') || 'system';
-    var h = '<div class="card" style="text-align:center"><div class="av" style="width:84px;height:84px;font-size:36px;margin:0 auto 8px">' + E(initials(u.name)) + '</div><h2 style="margin:0">' + E(u.name) + '</h2><p class="mut">Login: ' + E(u.login) + ' · ' + (isT() ? ((ST || D.st).admin ? 'Administrator' : 'Oʻqituvchi') : u.rol === 'oqituvchi' ? 'Oʻqituvchi (tasdiq kutilmoqda)' : 'Oʻquvchi') + '</p></div>';
+    var h = '<div class="card" style="text-align:center"><div class="av" style="width:84px;height:84px;font-size:36px;margin:0 auto 8px">' + E(initials(u.name)) + '</div><h2 style="margin:0">' + E(u.name) + ' <button class="btn" id="ed" style="min-height:34px;padding:4px 10px;font-size:14px" aria-label="Ismni oʻzgartirish">✏️</button></h2><p class="mut">Login: ' + E(u.login) + ' · ' + (isT() ? ((ST || D.st).admin ? 'Administrator' : 'Oʻqituvchi') : u.rol === 'oqituvchi' ? 'Oʻqituvchi (tasdiq kutilmoqda)' : 'Oʻquvchi') + '</p></div>';
     if (!isT()) {
       h += '<h2>Guruhlarim</h2>' + (D.groups.length ? D.groups.map(function (g) { return '<div class="it"><span class="ico">👥</span><span class="tx"><b>' + E(g.name) + '</b><span>Ustoz: ' + E(g.tname || '—') + '</span></span><button class="btn bad" data-lv="' + g.id + '">Chiqish</button></div>'; }).join('') : '<p class="mut">Hali guruhga qoʻshilmagansiz.</p>');
       h += '<div class="card"><h3>Guruhga qoʻshilish</h3><form id="jf" class="row"><input id="jc" maxlength="6" placeholder="Kod: ABCDEF" autocapitalize="characters" style="flex:1;text-transform:uppercase;letter-spacing:3px"><button class="btn p">Qoʻshilish</button></form></div>';
@@ -240,6 +240,12 @@
     h += '<button class="btn bad w" id="out">Hisobdan chiqish</button><p class="mut sm" style="text-align:center;margin-top:16px">avtotest20 · ' + (TG ? 'Telegram ilovasi' : 'sayt') + '</p>';
     V.innerHTML = h;
     onSeg('th', function (k) { localStorage.setItem('at20.theme', k); theme(); sProfile(); });
+    document.getElementById('ed').onclick = function () {
+      var n = prompt('Ism va familiya (oʻquvchilar va ustoz shu ismni koʻradi):', u.name); if (n == null) return; n = n.trim().replace(/\s+/g, ' ');
+      if (n.length < 3) { toast('Ism kamida 3 harf'); return; }
+      var g = isT() ? (u.group || '') : prompt('Guruh (ixtiyoriy):', u.group || ''); if (g == null) g = u.group || '';
+      K.updateProfile(n, g.trim()).then(function () { toast('Saqlandi ✓'); D = null; route(); }, err);
+    };
     document.getElementById('out').onclick = function () { if (!confirm('Hisobdan chiqasizmi?')) return; window.kaAccount.logout().then(function () { D = null; ST = null; location.hash = '#/'; route(); }); };
     Array.prototype.forEach.call(V.querySelectorAll('[data-lv]'), function (b) { b.onclick = function () { if (!confirm('Guruhdan chiqasizmi?')) return; K.leaveGroup(b.getAttribute('data-lv')).then(function () { return loadAll(true); }).then(sProfile, err); }; });
     var jf = document.getElementById('jf'); if (jf) jf.onsubmit = function (e) { e.preventDefault(); join(document.getElementById('jc').value); };
