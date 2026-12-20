@@ -113,3 +113,39 @@ h1,h2,h3,.brand b,.tk b,.res{font-family:var(--hd)}h1{font-size:30px;font-weight
 .chip{background:var(--am);color:var(--b)}
 .btn.p{background:var(--b2)}.btn:focus-visible,a:focus-visible{outline:3px solid var(--am);outline-offset:2px}
 .hero{background:var(--b)}
+
+/* ===== Eslab qolish rejimi ===== */
+mark.n{background:#ffc20e55;color:inherit;border-radius:4px;padding:0 3px;font-weight:700}mark.k{background:none;color:#b3261e;font-weight:800;text-decoration:underline 2px #d7262e66;text-underline-offset:3px}
+.ymap h2,.card>h2{margin-top:0}
+.road{list-style:none;margin:12px 0 0;padding:0 0 0 0;position:relative}
+.road::before{content:"";position:absolute;left:21px;top:8px;bottom:8px;width:14px;background:var(--b);border-radius:7px}
+.road::after{content:"";position:absolute;left:27px;top:14px;bottom:14px;width:2px;background:repeating-linear-gradient(180deg,var(--am) 0 12px,transparent 12px 22px)}
+.road li{position:relative;z-index:1}.road a{display:flex;align-items:center;gap:12px;padding:6px 0;text-decoration:none;color:inherit}
+.road .st{width:56px;height:44px;display:grid;place-items:center;font-size:22px;flex:none}.road .st{background:#fff;border:3px solid var(--b);border-radius:50%;width:44px;margin-left:6px}
+.road .sn{font:700 13px var(--hd);color:var(--mut);min-width:18px}.road .sl{font-weight:700}.road a:hover .sl{color:var(--b2);text-decoration:underline}
+.road li:last-child .st{border-color:var(--ok)}
+.goya{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}.goya div{background:#f6f8fa;border-left:5px solid var(--am);border-radius:12px;padding:12px}.goya span{font-size:24px}.goya b{display:block;font:700 19px/1.2 var(--hd);margin:4px 0}.goya p{margin:0;color:var(--mut);font-size:15px}
+.bh{display:flex;align-items:center;gap:10px;font:700 20px var(--hd);margin:18px 0 6px}.bh span{background:var(--b);color:var(--am);border-radius:8px;min-width:34px;height:34px;display:grid;place-items:center;padding:0 6px}
+.tms{display:grid;gap:10px}.tm{border:1px solid var(--line);border-left:5px solid var(--b2);border-radius:12px;padding:12px 14px;background:#fff;scroll-margin-top:80px}
+.tw{display:block;font:700 22px/1.15 var(--hd);letter-spacing:.02em;color:var(--b)}.gist{display:block;margin:6px 0 4px;background:#fff5d6;border-radius:8px;padding:6px 10px;font-size:15px}
+.tm p{margin:6px 0 0;font-size:15.5px}.tm p.sub{color:#3a4656;border-top:1px dashed var(--line);padding-top:6px}
+section[id^="y-"]{scroll-margin-top:70px}
+.zina{display:grid;gap:8px;margin:12px 0}.zina div{display:grid;grid-template-columns:40px 1fr auto;grid-template-rows:auto auto;align-items:center;gap:0 10px;background:linear-gradient(90deg,#e3edfb calc(18% + var(--i)*14%),#fff 0);border:1px solid var(--line);border-radius:12px;padding:8px 12px}
+.zina span{font-size:26px;grid-row:1/3}.zina b{font:700 18px var(--hd)}.zina small{color:var(--mut)}.zina em{grid-row:1/3;grid-column:3;font-style:normal;font-weight:800;background:var(--b);color:var(--am);border-radius:8px;padding:4px 8px;white-space:nowrap}
+.rq{width:100%;border-collapse:collapse}.rq th{font:700 20px var(--hd);color:var(--b);text-align:left;padding:8px 12px 8px 0;white-space:nowrap;vertical-align:top}.rq td{padding:8px 0;border-bottom:1px solid var(--line)}
+.jf{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:stretch;margin:12px 0;padding-bottom:12px;border-bottom:1px solid var(--line)}.jf>div{background:#f6f8fa;border-radius:10px;padding:10px}.jf b{display:block;font:700 18px var(--hd);color:var(--b)}.jf span{font-size:14px;color:var(--mut)}.jf i{align-self:center;font:700 26px var(--hd);color:var(--no);font-style:normal}.jf p{grid-column:1/-1;margin:0;font-size:15.5px}
+.usul{padding-left:22px}.usul li{margin:6px 0}.hik{background:#fff5d6;border-radius:12px;padding:12px 14px;margin-top:12px}.hik p{margin:6px 0 0;line-height:1.7}
+.kh{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 6px}.kp{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin-bottom:10px}.kp i{display:block;height:100%;background:var(--ok)}
+.kc{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;width:100%;min-height:190px;border:0;border-radius:16px;background:var(--b);color:#fff;padding:20px;text-align:center;font:inherit;box-shadow:0 6px 18px #1e273333;border-bottom:5px solid var(--am)}
+.kc .mut{color:#c3ccd8}.kc .kt{font:700 28px/1.1 var(--hd);letter-spacing:.02em}.kc.back,.kc.q{background:#fff;color:var(--ink);border:2px solid var(--b);border-bottom-width:5px}.kc.back .mut,.kc.q .mut{color:var(--mut)}.kc .kd{font-size:15.5px;text-align:left}.kc.back .kt{color:var(--b);font-size:22px}
+.kc.done{background:#e2f4ea;color:var(--ink);border-bottom-color:var(--ok)}
+.kb{justify-content:center;margin-top:10px}.kb .btn{min-width:140px}
+.ko{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.ko .btn{font:700 16px var(--hd);min-height:56px;white-space:normal}.ko .btn.ok{background:var(--ok);color:#fff}.ko .btn.bad{background:var(--no);color:#fff}
+.kx{margin-top:10px;border-radius:12px;padding:12px 14px}.kx.g{background:#e2f4ea}.kx.r{background:#fde7e7}.kx p{margin:6px 0}
+@media(max-width:560px){.ko{grid-template-columns:1fr}.jf{grid-template-columns:1fr}.jf i{justify-self:center}.tw{font-size:20px}}
+.seg{display:flex;background:#e6eaef;border-radius:14px;padding:4px;gap:4px;margin:8px 0}.seg button{flex:1;border:0;background:none;border-radius:10px;padding:10px 6px;font-weight:700;color:var(--mut);min-height:44px}.seg button.on{background:#fff;color:var(--ink);box-shadow:inset 0 -3px 0 var(--am),0 1px 3px #0002}
+.pill{display:inline-block;border-radius:20px;padding:3px 11px;font-size:13.5px;font-weight:700;background:#e6eaef}.pill.g{background:#e2f4ea;color:var(--ok)}.pill.y{background:#fff5d6;color:#8a5d00}
+.kb .btn{border:0}.btn.ok{background:var(--ok);color:#fff;border-color:var(--ok)}.btn.bad{background:var(--no);color:#fff;border-color:var(--no)}
+.ko .btn{border:2px solid var(--line);background:#fff;color:var(--b)}.ko .btn:disabled{opacity:1}.ko .btn:disabled:not(.ok):not(.bad){color:#9aa5b4}.ko .btn.ok{border-color:var(--ok);color:#fff}.ko .btn.bad{border-color:var(--no);color:#fff}
+
+.kf{text-align:center;color:var(--mut);font-size:13.5px;padding:0 16px 90px}

@@ -274,7 +274,7 @@
     h += '<div class="card"><h3>Yordam</h3>' + FAQ.map(function (q) { return '<details class="faq"><summary>' + E(q[0]) + '</summary><p class="mut">' + E(q[1]) + '</p></details>'; }).join('') + '</div>';
     h += '<div class="card"><h3>Koʻrinish</h3>' + seg('th', [['light', '☀️ Yorugʻ'], ['dark', '🌙 Qorongʻi'], ['system', '💻 Tizim']], th) + '</div>';
     h += '<a class="it" href="../kurs/"><span class="ico g">🚗</span><span class="tx"><b>Kurs</b><span>Mavzular, slaydlar, biletlar</span></span><span class="ch">›</span></a>';
-    h += '<button class="btn bad w" id="out">Hisobdan chiqish</button><p class="mut sm" style="text-align:center;margin-top:16px">avtotest20 · ' + (TG ? 'Telegram ilovasi' : 'sayt') + '</p>';
+    h += '<button class="btn bad w" id="out">Hisobdan chiqish</button><p class="mut sm" style="text-align:center;margin-top:16px">avtotest20 · ' + (TG ? 'Telegram ilovasi' : 'sayt') + '<br>Yaratuvchi: <b>MIIRUZ</b></p>';
     V.innerHTML = h;
     onSeg('th', function (k) { localStorage.setItem('at20.theme', k); theme(); sProfile(); });
     onSeg('al', function (k) { localStorage.setItem('ato.cyr', k === 'cyr' ? '1' : '0'); toast(k === 'cyr' ? 'Kurs kirill yozuvida ochiladi' : 'Kurs lotin yozuvida ochiladi'); sProfile(); });
