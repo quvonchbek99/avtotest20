@@ -2,35 +2,55 @@
 <html lang="uz"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>avtotest20 — YHQ kursi va onlayn dars</title>
-<meta name="description" content="Yo'l harakati qoidalari 2026 kursi: video darslar, slaydlar, testlar va jonli onlayn dars xonasi.">
-<meta name="theme-color" content="#0f2f6b">
+<meta name="description" content="Yo'l harakati qoidalari 2026: 31 mavzu, slaydlar, testlar, 40 ta imtihon bileti va jonli onlayn dars.">
+<meta name="theme-color" content="#1e2733">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="canonical" href="https://quvonchbek99.github.io/avtotest20/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&display=swap">
 <style>
-*{box-sizing:border-box}body{margin:0;font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#16213a;background:#f3f6fb}
-.top{background:#0f2f6b;color:#fff;display:flex;align-items:center;gap:12px;padding:12px max(16px,env(safe-area-inset-left))}
-.top img{width:40px;height:40px}.top b{font-size:20px}.sp{flex:1}
-main{max-width:980px;margin:0 auto;padding:28px 16px 48px}
-h1{font-size:clamp(26px,5vw,38px);line-height:1.2;margin:8px 0 6px}.lead{color:#4a5675;margin:0 0 26px;max-width:60ch}
-.g{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
-.c{display:block;background:#fff;border:1.5px solid #dfe5f0;border-radius:18px;padding:22px;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s}
-.c:hover,.c:focus-visible{transform:translateY(-2px);box-shadow:0 10px 26px #0f2f6b22}
-.c .i{font-size:38px}.c h2{margin:6px 0 4px;font-size:23px}.c p{margin:0;color:#4a5675}.c span.go{display:inline-block;margin-top:14px;font-weight:800;color:#0f2f6b}
-.n{margin-top:28px;background:#fff7e0;border:1.5px solid #ffd77a;border-radius:14px;padding:14px 16px;font-size:15.5px}
-footer{text-align:center;color:#6a7590;font-size:14px;padding:0 16px 30px}
+:root{--asf:#1e2733;--blu:#0b5ed7;--ylw:#ffc20e;--red:#d7262e;--grn:#169b4f;--bg:#edf0f3;--mut:#4f5b6b;--hd:'Barlow Semi Condensed',system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--asf);background:var(--bg)}
+a:focus-visible{outline:3px solid var(--ylw);outline-offset:3px}
+.hero{position:relative;color:#fff;background:var(--asf) url(kurs/img/chorraha.jpg) center/cover;min-height:min(78vh,620px);display:flex;flex-direction:column}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#1e2733cc 0%,#1e273366 40%,#1e2733f2 100%)}
+.hero>*{position:relative}
+.top{display:flex;align-items:center;gap:10px;padding:max(14px,env(safe-area-inset-top)) 18px 0;max-width:1040px;width:100%;margin:0 auto}
+.top img{width:38px;height:38px}.top b{font:700 22px var(--hd)}
+.in{margin:auto auto 0;max-width:1040px;width:100%;padding:0 18px 54px}
+h1{font:700 clamp(38px,8vw,68px)/1.02 var(--hd);margin:0 0 14px;max-width:14ch}
+.lead{font-size:18px;color:#dfe5ec;margin:0 0 24px;max-width:46ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.b{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:14px;font-weight:800;text-decoration:none;font-size:17px}
+.b.y{background:var(--ylw);color:var(--asf)}.b.w{background:#ffffff1f;color:#fff;box-shadow:inset 0 0 0 2px #ffffff55}
+.lane{height:8px;background:var(--asf) repeating-linear-gradient(90deg,var(--ylw) 0 46px,transparent 46px 78px) center/100% 4px no-repeat}
+main{max-width:1040px;margin:0 auto;padding:30px 18px 40px}
+.g{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.c{display:flex;gap:16px;align-items:flex-start;background:#fff;border-radius:16px;padding:20px;text-decoration:none;color:inherit;border-left:6px solid var(--blu)}
+.c:nth-child(2){border-left-color:var(--grn)}.c:nth-child(3){border-left-color:var(--red)}
+.c .s{flex:none;width:52px;height:52px;display:grid;place-items:center;font-size:26px;border-radius:50%;background:#e3edfb}
+.c:nth-child(2) .s{background:#e2f4ea}.c:nth-child(3) .s{background:#fde7e7}
+.c h2{font:700 24px/1.1 var(--hd);margin:2px 0 6px}.c p{margin:0;color:var(--mut);font-size:15.5px}
+.n{margin-top:22px;background:#fff5d6;border-left:6px solid var(--ylw);border-radius:12px;padding:14px 16px;font-size:15.5px}
+footer{text-align:center;color:var(--mut);font-size:14px;padding:0 16px 30px}footer a{color:var(--blu)}
 </style></head><body>
-<header class="top"><img src="logo.svg" alt=""><b>avtotest20</b><span class="sp"></span></header>
+<section class="hero">
+<header class="top"><img src="logo.svg" alt=""><b>avtotest20</b></header>
+<div class="in">
+<h1>Haydovchilik guvohnomasiga tayyorlaning</h1>
+<p class="lead">YHQ 2026 boʻyicha 31 mavzu, slaydlar, mavzu testlari va 40 ta imtihon bileti. Ustoz jonli dars oʻtkazadi, natijangizni koʻrib boradi.</p>
+<div class="cta"><a class="b y" href="app/">Ilovani ochish</a><a class="b w" href="kurs/">Kursni koʻrish</a></div>
+</div>
+</section>
+<div class="lane" aria-hidden="true"></div>
 <main>
-<h1>Haydovchilik guvohnomasiga tayyorgarlik</h1>
-<p class="lead">YHQ 2026 boʻyicha 31 mavzu: video dars, slaydlar, testlar va imtihon biletlari. Ustoz jonli dars ham oʻtkaza oladi.</p>
 <div class="g">
-<a class="c" href="app/" style="grid-column:1/-1;border-color:#1a6fd6"><div class="i">📱</div><h2>Ilova: oʻquvchi va oʻqituvchi</h2><p>Testlar, uy vazifa, davomat, natijalar va jonli dars. Telegram bot orqali ham ochiladi.</p><span class="go">Ilovani ochish →</span></a>
-<a class="c" href="kurs/"><div class="i">🚗</div><h2>Avtotest kursi</h2><p>Mavzular, video darslar, slaydlar, mavzu testlari, biletlar va yakuniy imtihon.</p><span class="go">Kursni ochish →</span></a>
-<a class="c" href="dars/"><div class="i">🎥</div><h2>Onlayn dars</h2><p>Jonli video, elektron doska, slaydlar va test — ustoz dars ochadi, oʻquvchi kod bilan kiradi.</p><span class="go">Dars xonasi →</span></a>
+<a class="c" href="app/"><span class="s">📱</span><span><h2>Ilova</h2><p>Oʻquvchi va oʻqituvchi uchun: testlar, uy vazifa, davomat, natijalar va jonli dars. Telegram bot orqali ham ochiladi.</p></span></a>
+<a class="c" href="kurs/"><span class="s">🚗</span><span><h2>Kurs va biletlar</h2><p>31 mavzu rasmli dars va slaydlar bilan, mavzu testlari, imtihon biletlari va yakuniy imtihon.</p></span></a>
+<a class="c" href="dars/"><span class="s">🎥</span><span><h2>Onlayn dars</h2><p>Jonli video, elektron doska, slaydlar va test. Ustoz dars ochadi, oʻquvchi kod bilan kiradi.</p></span></a>
 </div>
 <p class="n">🔐 Bu sayt alohida hisob bilan ishlaydi: login va parolni shu yerda ochasiz. Boshqa saytlardagi hisob bu yerda ishlamaydi.</p>
 </main>
 <footer>Toshkent tuman 1-son texnikumi · <a href="https://texnikum1son.uz/">texnikum1son.uz</a></footer>
 <script src="sozlama.js?v=4"></script>
-<script src="hisob.js?v=8"></script>
+<script src="hisob.js?v=9"></script>
 </body></html>

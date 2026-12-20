@@ -114,7 +114,7 @@
     return o;
   }
   function ring(o) {
-    var C = [['#1a6fd6', '#cfe0f7', o.att], ['#f29a0b', '#fde6bf', o.hw], ['#1f9d55', '#c9ecd6', o.test], ['#64b5f6', '#d9ecfc', o.vid]], R = 80, cx = 100, cy = 100, s = '';
+    var C = [['#0b5ed7', '#cfe0f7', o.att], ['#ffc20e', '#fde6bf', o.hw], ['#1f9d55', '#c9ecd6', o.test], ['#64b5f6', '#d9ecfc', o.vid]], R = 80, cx = 100, cy = 100, s = '';
     function pt(a) { var r = (a - 90) * Math.PI / 180; return [cx + R * Math.cos(r), cy + R * Math.sin(r)]; }
     function arc(a0, a1, col, w) { if (a1 - a0 < 0.5) return ''; var p = pt(a0), q = pt(a1); return '<path d="M' + p[0].toFixed(1) + ' ' + p[1].toFixed(1) + 'A' + R + ' ' + R + ' 0 ' + (a1 - a0 > 180 ? 1 : 0) + ' 1 ' + q[0].toFixed(1) + ' ' + q[1].toFixed(1) + '" fill="none" stroke="' + col + '" stroke-width="' + w + '" stroke-linecap="round"/>'; }
     C.forEach(function (c, i) { var a0 = i * 90 + 8, a1 = i * 90 + 82; s += arc(a0, a1, c[1], 12); if (c[2]) s += arc(a0, a0 + (a1 - a0) * Math.min(100, c[2]) / 100, c[0], 18); });
@@ -137,7 +137,7 @@
     var r = (D.res || []).filter(function (x) { return x.at && !/\(xatolar\)$/.test(x.topic); }).sort(function (a, b) { return a.at - b.at; }).slice(-10);
     if (!r.length) return '<p class="mut sm">Hali test ishlanmagan.</p>';
     var w = 320, h = 130, bw = Math.min(28, (w - 20) / r.length - 6), s = '';
-    r.forEach(function (x, i) { var p = pct(x.correct, x.total), bh = Math.max(3, p / 100 * (h - 24)), xx = 10 + i * ((w - 20) / r.length) + ((w - 20) / r.length - bw) / 2, col = p >= 80 ? '#1f9d55' : p >= 60 ? '#f29a0b' : '#d63a3a';
+    r.forEach(function (x, i) { var p = pct(x.correct, x.total), bh = Math.max(3, p / 100 * (h - 24)), xx = 10 + i * ((w - 20) / r.length) + ((w - 20) / r.length - bw) / 2, col = p >= 80 ? '#1f9d55' : p >= 60 ? '#ffc20e' : '#d63a3a';
       var nm = String(x.topic).replace(/^a20v:[^:]+: /, '').replace(/^avtotestonline: ([A-Z]{6}: )?/, '');
       s += '<g><title>' + E(nm + ' — ' + p + '% · ' + dtstr(x.at)) + '</title><rect x="' + xx.toFixed(1) + '" y="' + (h - 14 - bh).toFixed(1) + '" width="' + bw.toFixed(1) + '" height="' + bh.toFixed(1) + '" rx="5" fill="' + col + '"/><text x="' + (xx + bw / 2).toFixed(1) + '" y="' + (h - 18 - bh).toFixed(1) + '" font-size="10" text-anchor="middle" fill="currentColor">' + p + '</text></g>'; });
     var f = pct(r[r.length - 1].correct, r[r.length - 1].total) - pct(r[0].correct, r[0].total);
@@ -179,7 +179,7 @@
     if (nx) h += '<a class="nxt" href="../kurs/#/dars/' + encodeURIComponent(nx.id) + '" style="background-image:linear-gradient(180deg,#0000 35%,#06102ae6),url(../kurs/img/s/' + encodeURIComponent(nx.id) + '.jpg)"><span class="b">' + (Object.keys(rd).length ? 'Davom etish' : 'Boshlash') + ' · ' + nx.no + '-mavzu</span><b>' + E(nx.n) + '</b><small>' + Object.keys(rd).length + ' / ' + M.topics.length + ' mavzu oʻqildi · ' + nx.k + ' ta savol ▶</small></a>';
     else h += '<a class="it" href="../kurs/#/imtihon"><span class="ico g">🏁</span><span class="tx"><b>Hamma mavzular oʻqildi!</b><span>Endi yakuniy imtihonni topshiring</span></span><span class="ch">›</span></a>';
     h += '<div class="card"><h2>Mening natijam</h2>' + seg('per', [['7', '7 kun'], ['30', '30 kun'], ['all', 'Hammasi']], period) + '<div class="prog" style="margin-top:12px">' + ring(o) + '<div class="tiles">' +
-      tile('#1a6fd6', o.att, 'Davomat') + tile('#f29a0b', o.hw, 'Uy vazifa') + tile('#1f9d55', o.test, 'Testlar') + tile('#64b5f6', o.vid, 'Oʻqilgan mavzular') + '</div></div><p class="mut sm" style="margin:10px 0 0">Umumiy foiz — davomat, uy vazifa, testlar va oʻqilgan mavzularning oʻrtachasi.</p>' + goal(o) + '</div>' + weak() + badges();
+      tile('#0b5ed7', o.att, 'Davomat') + tile('#ffc20e', o.hw, 'Uy vazifa') + tile('#1f9d55', o.test, 'Testlar') + tile('#64b5f6', o.vid, 'Oʻqilgan mavzular') + '</div></div><p class="mut sm" style="margin:10px 0 0">Umumiy foiz — davomat, uy vazifa, testlar va oʻqilgan mavzularning oʻrtachasi.</p>' + goal(o) + '</div>' + weak() + badges();
     h += '<div class="card"><h2>Natijalar</h2>' + chart() + '</div>';
     var ms = missed(); if (ms) h += '<h2>Bajarilmagan</h2>' + ms;
     h += '<div class="card"><h2>Faollik</h2><div id="calw">' + calendar() + '</div></div>';
