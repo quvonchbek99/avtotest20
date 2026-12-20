@@ -87,7 +87,7 @@
       return c.F.getDocs(c.F.query(c.F.collection(c.db, 'submissions'), c.F.where('uid', '==', u.uid), c.F.limit(500))).then(function (s) { return docs(s).map(fixAt); }); }); },
     submissionsFor: function (aid) { return load().then(function (c) { var u = c.auth.currentUser;
       return c.F.getDocs(c.F.query(c.F.collection(c.db, 'submissions'), c.F.where('aid', '==', aid), c.F.where('by', '==', u.uid), c.F.limit(500))).then(function (s) { return docs(s).map(fixAt); }); }); },
-    grade: function (sid, g, note) { return load().then(function (c) { return c.F.updateDoc(c.F.doc(c.db, 'submissions', sid), { grade: g | 0, note: String(note || '').slice(0, 300) }); }); },
+    grade: function (sid, g, note, voice) { return load().then(function (c) { var d = { grade: g | 0, note: String(note || '').slice(0, 300) }; if (voice && /^data:audio\//.test(voice)) d.voice = voice; return c.F.updateDoc(c.F.doc(c.db, 'submissions', sid), d); }); },
     saveAttendance: function (gid, date, marks) { return load().then(function (c) { var u = c.auth.currentUser;
       return c.F.setDoc(c.F.doc(c.db, 'attendance', gid + '_' + date), { gid: gid, date: date, marks: marks, by: u.uid, at: c.F.serverTimestamp() }); }); },
     attendanceFor: function (gids) { return load().then(function (c) { if (!gids.length) return [];

@@ -82,7 +82,8 @@ service cloud.firestore {
         && request.resource.data.by == get(/databases/$(database)/documents/assignments/$(request.resource.data.aid)).data.by
         && str(request.resource.data.text, 4000);
       allow update: if signedIn() && resource.data.by == request.auth.uid
-        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['grade','note'])
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['grade','note','voice'])
+        && (!('voice' in request.resource.data) || (request.resource.data.voice is string && request.resource.data.voice.size() < 400000 && request.resource.data.voice.matches('^data:audio/.*')))
         && request.resource.data.grade is int && request.resource.data.grade >= 0 && request.resource.data.grade <= 100;
     }
     // Davomat: guruh egasi yozadi, guruh a'zolari o'qiydi
