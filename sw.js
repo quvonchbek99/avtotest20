@@ -1,5 +1,5 @@
 /* avtotest20 — oflayn rejim: ochilgan sahifa, rasm va savollar telefonda saqlanadi */
-var V = 'at20-v1', IMG = 'at20-img-v1';
+var V = 'at20-v2', IMG = 'at20-img-v1';
 self.addEventListener('install', function (e) { self.skipWaiting(); });
 self.addEventListener('activate', function (e) {
   e.waitUntil(caches.keys().then(function (ks) { return Promise.all(ks.filter(function (k) { return k !== V && k !== IMG; }).map(function (k) { return caches.delete(k); })); }).then(function () { return self.clients.claim(); }));
@@ -18,6 +18,7 @@ self.addEventListener('fetch', function (e) {
   var same = u.origin === self.location.origin;
   if (same && u.pathname.indexOf('/avtotest20/') !== 0) return;
   if (!same && !/texnikum1son\.uz$/.test(u.hostname)) return;
+  if (/\.(apk|mp4|json)$/i.test(u.pathname)) return;
   if (/\.(jpg|jpeg|png|webp|gif|svg)$/i.test(u.pathname)) return e.respondWith(cacheFirst(req));
   e.respondWith(netFirst(req));
 });

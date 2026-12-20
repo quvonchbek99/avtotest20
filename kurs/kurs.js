@@ -85,7 +85,8 @@
     }
     h += '</div>';
     ['q', 'b', 'x'].forEach(function (s) {
-      h += '<h2>' + H(BOLIM[s]) + '</h2><div class="list">';
+      h += '<div class="kvid"><video controls playsinline preload="none" poster="video/poster.jpg" src="video/avtotest20-kurs.mp4"></video><p class="mut">' + H('🎬 Kurs bilan tanishuv — 1 daqiqa') + '</p></div>';
+    h += '<h2>' + H(BOLIM[s]) + '</h2><div class="list">';
       LS.filter(function (l) { return l.s === s; }).forEach(function (l) {
         var b = best('m', l.id), p = b ? pct(b.c, b.t) : null, k = p == null ? '' : p >= OTISH ? ' ok' : ' try';
         h += '<a class="ls' + k + '" href="#/dars/' + l.id + '"><span class="im"><img loading="lazy" alt="" src="img/s/' + l.id + '.jpg" onerror="this.parentNode.classList.add(\'no\');this.remove()"></span><span class="n">' + (p != null && p >= OTISH ? '✓' : l.no) + '</span><span class="t"><b>' + H(l.n) + '</b><small>' + H(l.ids.length + ' ta savol') + '</small></span><span class="pc">' + (p == null ? '' : p + '%') + '</span></a>';

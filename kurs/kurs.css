@@ -149,3 +149,5 @@ section[id^="y-"]{scroll-margin-top:70px}
 .ko .btn{border:2px solid var(--line);background:#fff;color:var(--b)}.ko .btn:disabled{opacity:1}.ko .btn:disabled:not(.ok):not(.bad){color:#9aa5b4}.ko .btn.ok{border-color:var(--ok);color:#fff}.ko .btn.bad{border-color:var(--no);color:#fff}
 
 .kf{text-align:center;color:var(--mut);font-size:13.5px;padding:0 16px 90px}
+
+.kvid{margin:14px 0}.kvid video{width:100%;aspect-ratio:16/9;border-radius:16px;background:#1e2733;display:block;border-bottom:5px solid var(--am)}.kvid p{margin:6px 2px 0;font-size:14px}
