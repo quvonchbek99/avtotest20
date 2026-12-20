@@ -1,7 +1,7 @@
-:root{--bg:#eef2f8;--card:#fff;--ink:#16213a;--mut:#64708a;--line:#e2e8f2;--pri:#1a6fd6;--pri2:#e6f0fc;--ok:#1f9d55;--okb:#e3f6ea;--warn:#f29a0b;--warnb:#fff3dd;--bad:#d63a3a;--badb:#fde8e8;--soft:#e9eef6;--r:20px}
+:root{--bg:#eef2f8;--card:#fff;--ink:#16213a;--mut:#4f5b73;--line:#e2e8f2;--pri:#1a6fd6;--pri2:#e6f0fc;--ok:#1f9d55;--okb:#e3f6ea;--warn:#f29a0b;--warnb:#fff3dd;--bad:#d63a3a;--badb:#fde8e8;--soft:#e9eef6;--r:20px}
 :root[data-theme=dark]{--bg:#0f1522;--card:#182132;--ink:#e8edf6;--mut:#9aa6bd;--line:#263248;--pri:#4b97f0;--pri2:#1c2c45;--okb:#173326;--warnb:#3a2c12;--badb:#3d1c1c;--soft:#202b3f}
 *{box-sizing:border-box}html,body{margin:0}body{font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);-webkit-tap-highlight-color:transparent}
-main{max-width:760px;margin:0 auto;padding:calc(14px + env(safe-area-inset-top)) 14px calc(110px + env(safe-area-inset-bottom))}
+main{max-width:760px;margin:0 auto;padding:calc(14px + env(safe-area-inset-top)) 14px calc(138px + env(safe-area-inset-bottom))}
 h1{font-size:28px;line-height:1.15;margin:6px 0 14px}h2{font-size:20px;margin:0 0 10px}h3{font-size:17px;margin:0 0 6px}
 p{margin:6px 0}a{color:var(--pri)}.mut{color:var(--mut)}.sm{font-size:14px}
 .card{background:var(--card);border-radius:var(--r);padding:16px;margin:0 0 14px;box-shadow:0 1px 2px #0000000d}
@@ -38,3 +38,9 @@ nav#nav a.c .i{width:60px;height:60px;border-radius:50%;background:var(--pri);co
 .it .ico.th{width:72px;height:48px;border-radius:12px;background-size:cover;background-position:center;position:relative}.it .ico.th b{position:absolute;left:4px;top:4px;background:#fff;color:#143a7a;border-radius:8px;font-size:13px;padding:1px 6px;line-height:1.4}
 @media (max-width:380px){.qa{grid-template-columns:repeat(2,1fr)}}
 .nxt{display:flex;flex-direction:column;justify-content:flex-end;gap:2px;aspect-ratio:16/8;border-radius:20px;padding:16px 18px;margin:0 0 14px;background-size:cover;background-position:center;background-color:#143a7a;color:#fff;text-decoration:none;box-shadow:0 8px 26px #0f2a5a33}.nxt .b{align-self:flex-start;background:#f5b400;color:#2b1f00;font-weight:800;border-radius:20px;padding:3px 10px;font-size:13px}.nxt b{font-size:22px;line-height:1.15;text-shadow:0 2px 10px #0009}.nxt small{opacity:.9}
+
+/* 2026-12 4-AI tahlili */
+.qa.big{grid-template-columns:1fr 1fr}.qa.big a{display:grid;grid-template-columns:auto 1fr;align-items:center;text-align:left;gap:0 10px;padding:14px 12px;min-height:76px}.qa.big a span{font-size:28px;grid-row:1/3}.qa.big a b{display:block;font-size:15px;line-height:1.2}.qa.big a small{display:block;font-weight:500;color:var(--mut);font-size:12px;line-height:1.3}
+.dz{margin-top:26px;background:var(--card);border-radius:16px;padding:4px 14px}.dz summary{cursor:pointer;font-weight:700;color:var(--mut);padding:12px 0;list-style:none}.dz summary::-webkit-details-marker{display:none}.dz[open]{padding-bottom:14px}
+.tw table td:first-child,.tw table th:first-child{position:sticky;left:0;background:var(--card);z-index:1}
+@media(max-width:600px){table.rt,table.rt tbody{display:block}table.rt tr:first-child{display:none}table.rt tr{display:grid;grid-template-columns:28px 1fr 1fr;gap:2px 10px;padding:10px 0;border-bottom:1px solid var(--line)}table.rt td{border:0;padding:2px 0;position:static;background:none}table.rt td.nn{grid-row:1/5;color:var(--mut);font-weight:700;min-width:22px}table.rt td.nm{grid-column:2/4}table.rt td:last-child{grid-column:2/4}table.rt td[data-l]::before{content:attr(data-l) ': ';color:var(--mut);font-size:12px}}

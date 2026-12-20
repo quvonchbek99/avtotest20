@@ -111,6 +111,7 @@
     C.forEach(function (c, i) { var a0 = i * 90 + 8, a1 = i * 90 + 82; s += arc(a0, a1, c[1], 12); if (c[2]) s += arc(a0, a0 + (a1 - a0) * Math.min(100, c[2]) / 100, c[0], 18); });
     return '<div class="ring"><svg viewBox="0 0 200 200" role="img" aria-label="Umumiy natija ' + o.all + ' foiz">' + s + '</svg><b><span>' + o.all + '<span style="font-size:20px">%</span><small>umumiy</small></span></b></div>';
   }
+  function xatoN() { try { var n = JSON.parse(localStorage.getItem('ato.xato') || '[]').length; return n ? n + ' ta savolni qayta yechish' : 'Xato qilingan savollar'; } catch (e) { return 'Xato qilingan savollar'; } }
   function tile(col, v, t) { return '<div class="tile"><b><i style="background:' + col + '"></i>' + (v == null ? '—' : v + '%') + '</b><span>' + t + '</span></div>'; }
   function chart() {
     var r = (D.res || []).filter(function (x) { return x.at && !/\(xatolar\)$/.test(x.topic); }).sort(function (a, b) { return a.at - b.at; }).slice(-10);
@@ -158,7 +159,7 @@
     if (nx) h += '<a class="nxt" href="../kurs/#/dars/' + encodeURIComponent(nx.id) + '" style="background-image:linear-gradient(180deg,#0000 35%,#06102ae6),url(../kurs/img/s/' + encodeURIComponent(nx.id) + '.jpg)"><span class="b">' + (Object.keys(rd).length ? 'Davom etish' : 'Boshlash') + ' · ' + nx.no + '-mavzu</span><b>' + E(nx.n) + '</b><small>' + Object.keys(rd).length + ' / ' + M.topics.length + ' mavzu oʻqildi · ' + nx.k + ' ta savol ▶</small></a>';
     else h += '<a class="it" href="../kurs/#/imtihon"><span class="ico g">🏁</span><span class="tx"><b>Hamma mavzular oʻqildi!</b><span>Endi yakuniy imtihonni topshiring</span></span><span class="ch">›</span></a>';
     h += '<div class="card"><h2>Mening natijam</h2>' + seg('per', [['7', '7 kun'], ['30', '30 kun'], ['all', 'Hammasi']], period) + '<div class="prog" style="margin-top:12px">' + ring(o) + '<div class="tiles">' +
-      tile('#1a6fd6', o.att, 'Davomat') + tile('#f29a0b', o.hw, 'Uy vazifa') + tile('#1f9d55', o.test, 'Testlar') + tile('#64b5f6', o.vid, 'Oʻqilgan mavzular') + '</div></div></div>';
+      tile('#1a6fd6', o.att, 'Davomat') + tile('#f29a0b', o.hw, 'Uy vazifa') + tile('#1f9d55', o.test, 'Testlar') + tile('#64b5f6', o.vid, 'Oʻqilgan mavzular') + '</div></div><p class="mut sm" style="margin:10px 0 0">Umumiy foiz — davomat, uy vazifa, testlar va oʻqilgan mavzularning oʻrtachasi.</p></div>';
     h += '<div class="card"><h2>Natijalar</h2>' + chart() + '</div>';
     var ms = missed(); if (ms) h += '<h2>Bajarilmagan</h2>' + ms;
     h += '<div class="card"><h2>Faollik</h2><div id="calw">' + calendar() + '</div></div>';
@@ -182,7 +183,7 @@
     h += cur.length ? cur.map(function (a) { var b = bestFor(a.id);
       return '<a class="it" href="../kurs/#/vazifa/' + a.id + '"><span class="ico ' + (b ? (b.p >= 80 ? 'g' : 'y') : a.due && a.due < now ? 'r' : '') + '">📝</span><span class="tx"><b>' + E(a.title) + '</b><span>' + E(gname(a.gid)) + (a.due ? ' · ' + (a.due < now ? 'muddati oʻtdi' : 'muddat: ' + dtstr(a.due)) : '') + '</span></span>' + (b ? '<span class="pill ' + (b.p >= 80 ? 'g' : b.p >= 60 ? 'y' : 'r') + '">' + b.p + '%</span>' : a.due && a.due < now ? '<span class="pill r">0%</span>' : '<span class="ch">›</span>') + '</a>'; }).join('')
       : empty('🗂️', tab.t === 'faol' ? 'Hozircha faol test yoʻq. Mustaqil mashq qilish uchun mavzularni oching.' : 'Tarix boʻsh.');
-    h += '<h2>Mustaqil mashq</h2><div class="qa"><a href="../kurs/#/bilet/' + (1 + Math.floor(Math.random() * (M.tickets || 40))) + '"><span>🎫</span>Tasodifiy bilet</a><a href="../kurs/#/imtihon"><span>🏁</span>Yakuniy imtihon</a><a href="../kurs/"><span>📚</span>31 mavzu</a><a href="../kurs/#/natijalar"><span>📈</span>Natijalarim</a></div>';
+    h += '<h2>Mustaqil mashq</h2><div class="qa big"><a href="../kurs/#/bilet/' + (1 + Math.floor(Math.random() * (M.tickets || 40))) + '"><span>🎫</span><b>Tasodifiy bilet</b><small>20 savol, haqiqiy imtihondek</small></a><a href="../kurs/#/imtihon"><span>🏁</span><b>Yakuniy imtihon</b><small>Xatolar chegarasi bilan</small></a><a href="../kurs/#/xatolar"><span>❗</span><b>Xatolarim</b><small>' + xatoN() + '</small></a><a href="../kurs/"><span>📚</span><b>31 mavzu</b><small>Darslar va biletlar</small></a></div>';
     V.innerHTML = h; onSeg('tt', function (k) { tab.t = k; sTests(); });
   }
   function sHw() {
@@ -297,10 +298,10 @@
     nav(''); if (t) gtab = t;
     var g = D.groups.filter(function (x) { return x.id === gid; })[0]; if (!g) { V.innerHTML = empty('❓', 'Guruh topilmadi'); return; }
     var h = '<a class="back" href="#/">← Guruhlar</a><h1>' + E(g.name) + '</h1><div class="card"><div class="row"><span class="mut">Qoʻshilish kodi</span><span class="sp"></span><span class="code">' + E(g.code) + '</span></div><div class="row" style="margin-top:10px"><button class="btn" id="cl">🔗 Havola</button><a class="btn" target="_blank" rel="noopener" href="https://t.me/share/url?url=' + encodeURIComponent(invite(g)) + '&text=' + encodeURIComponent('«' + g.name + '» guruhiga qoʻshiling. Kod: ' + g.code) + '">✈️ Telegram</a></div></div>' +
-      seg('gt', [['azo', 'Aʼzolar'], ['dav', 'Davomat'], ['nat', 'Natijalar']], gtab) + '<div id="gb" style="margin-top:12px"><p class="mut">Yuklanmoqda…</p></div><button class="btn bad w" id="gd" style="margin-top:22px">🗑 Guruhni oʻchirish</button>';
+      seg('gt', [['azo', 'Aʼzolar'], ['dav', 'Davomat'], ['nat', 'Natijalar']], gtab) + '<div id="gb" style="margin-top:12px"><p class="mut">Yuklanmoqda…</p></div><details class="dz"><summary>⚙️ Guruh sozlamalari</summary><p class="mut sm">Guruh oʻchirilsa, oʻquvchilar undan chiqariladi. Vazifalar va natijalar saqlanib qoladi.</p><button class="btn bad w" id="gd">🗑 Guruhni oʻchirish</button></details>';
     V.innerHTML = h;
     document.getElementById('cl').onclick = function () { copy(invite(g)); };
-    document.getElementById('gd').onclick = function () { if (!confirm('«' + g.name + '» guruhi oʻchirilsinmi? Vazifalar va natijalar qoladi.')) return; K.deleteGroup(gid).then(function () { return loadAll(true); }).then(function () { location.hash = '#/'; }, err); };
+    document.getElementById('gd').onclick = function () { var nm = prompt('Tasdiqlash uchun guruh nomini yozing: ' + g.name); if (nm == null) return; if (nm.trim().toLowerCase() !== String(g.name).trim().toLowerCase()) return toast('Nom mos kelmadi — guruh oʻchirilmadi'); K.deleteGroup(gid).then(function () { return loadAll(true); }).then(function () { location.hash = '#/'; }, err); };
     onSeg('gt', function (k) { tGroup(gid, k); });
     var B = document.getElementById('gb');
     members(gid, true).then(function (all) {
@@ -482,8 +483,8 @@
       var h = '<a class="back" href="#/kurs">← Kurs</a><h1>Kursdagi oʻquvchilar</h1>' +
         '<div class="tiles" style="grid-template-columns:repeat(3,1fr);margin-bottom:12px"><div class="tile"><b>' + rows.length + '</b><span>roʻyxatdan oʻtgan</span></div><div class="tile"><b>' + act + '</b><span>oxirgi 7 kunda faol</span></div><div class="tile"><b>' + rows.filter(function (x) { return x.n; }).length + '</b><span>test ishlagan</span></div></div>' +
         '<div class="card"><input id="sq" type="search" placeholder="Ism yoki guruh boʻyicha qidirish" style="margin-bottom:10px">' + seg('ss', [['name', 'Ism'], ['avg', 'Natija'], ['last', 'Faollik'], ['vid', 'Mavzu']], stSort) + '</div>';
-      h += rows.length ? '<div class="card tw"><table id="stt"><tr><th>#</th><th>Oʻquvchi</th><th>Guruh</th><th title="Ishlangan testlar">Test</th><th title="Oʻrtacha foiz">Oʻrt.</th><th title="Oʻqilgan mavzular (31 tadan)">Mavzu</th><th>Oxirgi faollik</th></tr>' +
-        rows.map(function (x, i) { return '<tr data-q="' + E((x.u.name + ' ' + (x.u.group || '') + ' ' + (x.u.login || '')).toLowerCase()) + '"><td>' + (i + 1) + '</td><td><b>' + E(x.u.name) + '</b>' + (x.u.login ? '<br><span class="mut sm">' + E(x.u.login) + '</span>' : '') + '</td><td>' + E(x.u.group || '—') + '</td><td>' + x.n + (x.top ? '<br><span class="mut sm">' + x.top + ' xil</span>' : '') + '</td><td>' + (x.avg == null ? '—' : '<span class="pill ' + (x.avg >= 80 ? 'g' : x.avg >= 60 ? 'y' : 'r') + '">' + x.avg + '%</span>') + '</td><td>' + x.vid + '/31</td><td class="sm">' + (x.last ? dtstr(x.last) : '<span class="mut">—</span>') + '</td></tr>'; }).join('') + '</table></div>'
+      h += rows.length ? '<div class="card tw"><table id="stt" class="rt"><tr><th>#</th><th>Oʻquvchi</th><th>Guruh</th><th title="Ishlangan testlar">Test</th><th title="Oʻrtacha foiz">Oʻrt.</th><th title="Oʻqilgan mavzular (31 tadan)">Mavzu</th><th>Oxirgi faollik</th></tr>' +
+        rows.map(function (x, i) { return '<tr data-q="' + E((x.u.name + ' ' + (x.u.group || '') + ' ' + (x.u.login || '')).toLowerCase()) + '"><td class="nn">' + (i + 1) + '</td><td class="nm"><b>' + E(x.u.name) + '</b>' + (x.u.login ? ' <span class="mut sm">' + E(x.u.login) + '</span>' : '') + '</td><td data-l="Guruh">' + E(x.u.group || '—') + '</td><td data-l="Test">' + x.n + (x.top ? ' <span class="mut sm">(' + x.top + ' xil)</span>' : '') + '</td><td data-l="Oʻrtacha">' + (x.avg == null ? '—' : '<span class="pill ' + (x.avg >= 80 ? 'g' : x.avg >= 60 ? 'y' : 'r') + '">' + x.avg + '%</span>') + '</td><td data-l="Mavzu">' + x.vid + '/31</td><td class="sm" data-l="Faollik">' + (x.last ? dtstr(x.last) : '<span class="mut">—</span>') + '</td></tr>'; }).join('') + '</table></div>'
         : empty('🙋', 'Hali hech kim roʻyxatdan oʻtmagan.');
       V.innerHTML = h;
       onSeg('ss', function (k) { stSort = k; tStudents(); });

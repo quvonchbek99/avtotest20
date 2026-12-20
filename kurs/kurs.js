@@ -92,6 +92,7 @@
       });
       h += '</div>';
     });
+    var xn = xatolar().length; if (xn) h += '<a class="card xcard" href="#/xatolar"><b>❗ ' + H('Xatolarim') + ' — ' + xn + ' ' + H('ta savol') + '</b><span class="mut">' + H('Avval xato qilgan savollaringizni qayta yeching. Toʻgʻri javob bersangiz, roʻyxatdan oʻchadi.') + '</span></a>';
     h += '<h2>' + H('Imtihon biletlari') + '</h2><p class="mut">' + H('Har biletda ' + B.exam.n + ' ta savol. Koʻpi bilan ' + B.exam.err + ' ta xato qilish mumkin.') + '</p><div class="tk">';
     B.tickets.forEach(function (t, i) { var b = best('b', i + 1), k = !b ? '' : (b.t - b.c) <= B.exam.err ? ' class="ok"' : ' class="try"'; h += '<a' + k + ' href="#/bilet/' + (i + 1) + '"><small>' + H('Bilet') + '</small><b>' + (i + 1) + '</b><i>' + (!b ? H('20 savol') : (b.c + '/' + b.t)) + '</i></a>'; });
     h += '</div><h2>' + H('Yakuniy imtihon') + '</h2><div class="card"><p style="margin-top:0">' + H(B.exam.n + ' ta savol, ' + B.exam.min + ' daqiqa. ' + (B.exam.err + 1) + '-xatoda imtihon toʻxtaydi — haqiqiy imtihondagidek.') + '</p><a class="btn p" href="#/imtihon">' + H('Imtihonni boshlash') + '</a>' + (ex ? ' <span class="mut">' + H('Eng yaxshi natija: ' + ex.c + ' / ' + ex.t) + '</span>' : '') + '</div>';
@@ -230,6 +231,7 @@
     var t = run.ids.length, c = run.ok, p = pct(c, t), ok = run.err != null ? (t - c) <= run.err && run.ans.length === t : p >= OTISH;
     record(run.kind, run.key, c, t, run.nomi);
     var wrong = run.ids.filter(function (id, i) { return run.ans[i] != null && run.ans[i] !== QID[id].a; });
+    try { var XS = JSON.parse(localStorage.getItem('ato.xato') || '[]'); run.ids.forEach(function (id, i) { if (run.ans[i] == null) return; var j = XS.indexOf(id); if (run.ans[i] !== QID[id].a) { if (j < 0) XS.push(id); } else if (j >= 0) XS.splice(j, 1); }); localStorage.setItem('ato.xato', JSON.stringify(XS.slice(-400))); } catch (e) {}
     var h = '<div class="card c"><h3>' + H(run.title) + '</h3><div class="res ' + (ok ? 'ok' : 'no') + '">' + c + ' / ' + t + '</div><p><b>' + H(ok ? 'Oʻtdingiz! Barakalla.' : run.err != null ? 'Oʻtmadingiz — ' + B.exam.err + ' tadan koʻp xato.' : 'Hali oʻtmadingiz — ' + OTISH + '% kerak. Darsni qayta oʻqib, yana urinib koʻring.') + '</b></p>' +
       '<p class="mut">' + H(me() && me().cloud ? 'Natijangiz saqlandi va ustozga yuborildi.' : 'Natija shu qurilmada saqlandi.') + '</p><div class="row" style="justify-content:center">' +
       (wrong.length ? '<button class="btn a" id="xt">' + H('Xatolar ustida ishlash (' + wrong.length + ')') + '</button>' : '') + '<button class="btn" id="qy">' + H('Qayta ishlash') + '</button>' + (run.back ? '<a class="btn" href="' + run.back + '">' + H('Darsga qaytish') + '</a>' : '') + '<a class="btn p" href="#/">' + H('Mavzular') + '</a></div></div>';
@@ -294,6 +296,7 @@
 
   /* ---------- yo'nalish ---------- */
   function need() { if (me()) return true; V.innerHTML = '<div class="card c"><h3>' + H('Avval hisobingizga kiring') + '</h3><p class="mut">' + H('Darslar va testlar hisobga kirgandan keyin ochiladi.') + '</p><button class="btn p" id="kir">' + H('Kirish yoki hisob ochish') + '</button> <a class="btn" href="#/">' + H('Mavzular') + '</a></div>'; document.getElementById('kir').onclick = function () { window.kaAccount ? window.kaAccount.open() : toast('Hisob tizimi yuklanmadi'); }; return false; }
+  function xatolar() { try { return JSON.parse(localStorage.getItem('ato.xato') || '[]').filter(function (id) { return QID[id]; }); } catch (e) { return []; } }
   function route() {
     if (run && !run.done) return quest();
     var p = (location.hash || '#/').slice(2).split('/'), l;
@@ -301,6 +304,7 @@
     if (p[0] === 'dars') return need() && lesson(p[1]);
     if (p[0] === 'test' && (l = LID[p[1]])) { if (!need()) return; var all = p[2] === 'hammasi'; return start({ title: l.no + '-mavzu. ' + l.n, ids: all ? shuffle(l.ids) : pick(l.ids, 20), kind: all ? 'h' : 'm', key: l.id, nomi: l.no + '-mavzu. ' + l.n + (all ? ' (barcha savollar)' : ''), back: '#/dars/' + l.id }); }
     if (p[0] === 'bilet' && B.tickets[+p[1] - 1]) { if (!need()) return; return start({ title: p[1] + '-bilet', ids: B.tickets[+p[1] - 1].filter(function (id) { return QID[id]; }), kind: 'b', key: +p[1], nomi: 'Bilet ' + p[1], err: B.exam.err, min: B.exam.min }); }
+    if (p[0] === 'xatolar') { if (!need()) return; var xs = xatolar(); if (!xs.length) { V.innerHTML = '<div class="card c"><h3>' + H('Xato qilingan savollar yoʻq 🎉') + '</h3><p class="mut">' + H('Test yoki bilet ishlaganingizda xato javob bergan savollaringiz shu yerga yigʻiladi. Toʻgʻri javob bersangiz, roʻyxatdan oʻchadi.') + '</p><a class="btn p" href="#/">' + H('Mavzular') + '</a></div>'; return; } return start({ title: 'Xatolarim (' + xs.length + ' ta savol)', ids: pick(xs, 20), kind: 'x', key: 'xatolar', nomi: 'Xatolarim (xatolar)' }); }
     if (p[0] === 'imtihon') { if (!need()) return; return start({ title: 'Yakuniy imtihon', ids: examIds(), kind: 'i', key: 'yakuniy', nomi: 'Yakuniy imtihon', err: B.exam.err, stop: true, min: B.exam.min }); }
     if (p[0] === 'vazifa' && p[1]) return need() && vazifa(p[1]);
     if (p[0] === 'natijalar') return need() && status().then(natijalar);

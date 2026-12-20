@@ -105,3 +105,5 @@ html,body{padding:0!important;margin:0!important}
 .sets h3{margin:16px 0 4px;font-size:16px}.sw2{align-items:flex-start;gap:10px;margin:10px 0;flex-wrap:nowrap}.sw2 input{width:22px;height:22px;flex:none;margin-top:2px}.sw2 small{display:block;color:var(--mut);font-size:14px}
 #bar .nzb .dot{position:absolute;top:6px;right:16px;width:10px;height:10px;border-radius:50%;border:2px solid var(--vd)}
 @media(min-width:821px){#qbar{flex-wrap:nowrap;width:max-content}}.mt td:nth-child(4){font-size:13px}
+/* 4-AI tahlili: o'quvchi telefonida aloqa so'rovi pastdan chiqadigan ixcham oyna */
+@media(max-width:600px){.ov:has(.qf){place-items:end stretch;padding:0;background:#0f1a3355}.ov:has(.qf) .dlg{width:100%;border-radius:20px 20px 0 0;max-height:70vh;padding:16px 16px calc(14px + env(safe-area-inset-bottom))}.ov:has(.qf) .dlg h2{font-size:17px;margin:0 0 6px}.qf .qopts{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.qf .qo{flex-direction:column;text-align:center;font-size:13px;padding:8px 4px}}
