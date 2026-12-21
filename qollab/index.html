@@ -56,13 +56,13 @@ footer{text-align:center;color:var(--mut);font-size:14px;margin-top:30px}
 (function () {
   var D = window.AT20_DONAT || {}, S = window.AT20_IJTIMOIY || {};
   var e = function (s) { return String(s || '').replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
-  var ok = function (u) { return /^https:\/\//.test(u || ''); };
+  var ok = function (u) { return /^https:\/\//.test(u || ''); }, TG = /avtotest20-app\//.test(navigator.userAgent) ? '' : ' target="_blank" rel="noopener"';
   function toast(m) { var t = document.getElementById('t'); t.textContent = m; t.classList.add('on'); clearTimeout(toast.k); toast.k = setTimeout(function () { t.classList.remove('on'); }, 1800); }
   document.getElementById('back').onclick = function (ev) { ev.preventDefault(); if (history.length > 1) history.back(); else location.href = '../app/'; };
   document.getElementById('iz').textContent = D.izoh || '';
   var h = '', links = '';
-  if (ok(D.click)) links += '<a class="cl" href="' + e(D.click) + '" target="_blank" rel="noopener">Click orqali</a>';
-  if (ok(D.payme)) links += '<a class="pm" href="' + e(D.payme) + '" target="_blank" rel="noopener">Payme orqali</a>';
+  if (ok(D.click)) links += '<a class="cl" href="' + e(D.click) + '"' + TG + '>Click orqali</a>';
+  if (ok(D.payme)) links += '<a class="pm" href="' + e(D.payme) + '"' + TG + '>Payme orqali</a>';
   if (links) h += '<div class="card"><h2 style="margin-top:0">Ilova orqali toʻlash</h2><div class="pay">' + links + '</div><p class="mut" style="margin-bottom:0">Miqdorni oʻzingiz tanlaysiz.</p></div>';
   var ks = (D.kartalar || []).filter(function (k) { return k && String(k.raqam || '').replace(/\D/g, '').length >= 16; });
   if (ks.length) h += '<div class="card"><h2 style="margin-top:0">Kartaga oʻtkazish</h2>' + ks.map(function (k, i) {
@@ -75,7 +75,7 @@ footer{text-align:center;color:var(--mut);font-size:14px;margin-top:30px}
     if (navigator.clipboard) navigator.clipboard.writeText(r).then(done, function () { prompt('Karta raqami:', r); }); else prompt('Karta raqami:', r);
   }; });
   var SO = [['telegram', '✈️', 'Telegram'], ['kanal', '📢', 'Telegram kanal'], ['bot', '🤖', 'Telegram bot'], ['instagram', '📸', 'Instagram'], ['youtube', '▶️', 'YouTube'], ['tiktok', '🎵', 'TikTok']];
-  document.getElementById('soc').innerHTML = SO.filter(function (x) { return ok(S[x[0]]); }).map(function (x) { return '<a href="' + e(S[x[0]]) + '" target="_blank" rel="noopener"><span aria-hidden="true">' + x[1] + '</span>' + x[2] + '</a>'; }).join('') || '<p class="mut">Havolalar tez orada qoʻshiladi.</p>';
+  document.getElementById('soc').innerHTML = SO.filter(function (x) { return ok(S[x[0]]); }).map(function (x) { return '<a href="' + e(S[x[0]]) + '"' + TG + '><span aria-hidden="true">' + x[1] + '</span>' + x[2] + '</a>'; }).join('') || '<p class="mut">Havolalar tez orada qoʻshiladi.</p>';
   function dj() {
     var A = window.AT20_DARAJA; if (!A) return;
     var u = null; try { u = window.kaAccount && window.kaAccount.me(); } catch (x) {}

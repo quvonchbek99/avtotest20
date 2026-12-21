@@ -1,11 +1,13 @@
 {
-  "version": "1.0.0",
-  "build": 1,
-  "date": "2026-12-20",
+  "version": "1.1.0",
+  "build": 2,
+  "date": "2026-12-21",
   "apk": "https://quvonchbek99.github.io/avtotest20/ilova/avtotest20.apk",
   "notes": [
-    "Birinchi versiya: kurs, kartochkalar, testlar, jonli dars",
-    "Yangilanish va «Ilova haqida» boʻlimlari",
-    "Yaratuvchi: MIIRUZ"
+    "31 mavzuning hammasiga video",
+    "Roʻyxatdan oʻtmasdan (mehmon) kirish",
+    "Login va parolni pochta orqali tiklash",
+    "Ballar va 9 ta daraja",
+    "Qoʻllab-quvvatlash: Click, Payme, karta va ijtimoiy tarmoqlar"
   ]
 }
