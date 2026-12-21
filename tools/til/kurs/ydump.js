@@ -1,0 +1,7 @@
+const fs=require('fs'),vm=require('vm');const c={};c.window=c;vm.createContext(c);for(const f of['slayd-matn','yodla','yodla2'])vm.runInContext(fs.readFileSync('/home/claude/avtotest20/kurs/'+f+'.js','utf8'),c);
+const out=JSON.parse(fs.readFileSync('ru-all.json'));const nk=s=>s.replace(/[ʻʼ‘’`']/g,"'").replace(/\s+/g,' ').trim();const D={};{const w={};w.window=w;vm.createContext(w);vm.runInContext(fs.readFileSync('/home/claude/avtotest20/til/ru.js','utf8'),w);for(const k in w.AT20_D)D[nk(k)]=1}
+const idx=[],seen={},L=[];const add=x=>{const k=nk(x);if(!k||out[k]||D[k]||seen[k]||!/[a-z]{2}/i.test(k))return;if(/^[a-z_]+$/.test(k)&&k.length<14&&!/ /.test(k)&&process.env.S)return;seen[k]=1;idx.push(k);L.push((idx.length-1)+' '+k)};
+(function w(o,p){if(typeof o=='string')add(o);else if(Array.isArray(o))o.forEach(v=>w(v,p));else if(o&&typeof o=='object')for(const k in o){if(k=='id'||k=='b'&&Array.isArray(o[k])||k=='t'&&Array.isArray(o[k]))continue;w(o[k],k)}});
+const W=(o)=>{if(typeof o=='string')add(o);else if(Array.isArray(o))o.forEach(W);else if(o&&typeof o=='object')for(const k in o){if(k=='id'||((k=='b'||k=='t')&&Array.isArray(o[k])))continue;W(o[k])}};
+for(const t in c.YODLA){L.push('## '+t);W(c.YODLA[t])}for(const t in c.ATO_SLAYD_MATN){L.push('## S '+t);W(c.ATO_SLAYD_MATN[t])}
+fs.writeFileSync('yidx.json',JSON.stringify(idx));fs.writeFileSync('ydump.txt',L.join('\n'));console.log(idx.length,L.join('\n').length);
