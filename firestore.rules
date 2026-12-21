@@ -19,6 +19,16 @@ service cloud.firestore {
         && str(request.resource.data.group, 20) && str(request.resource.data.login, 30)
         && request.resource.data.rol in ['oquvchi','oqituvchi'];
     }
+    // Login → pochta belgisi (yashirilgan pochta, parolni tiklash uchun). Faqat aniq login bilan oʻqiladi.
+    match /logins/{lg} {
+      allow get: if true;
+      allow create, update: if signedIn() && lg.matches('^[a-z0-9_.]{3,30}$')
+        && request.resource.data.uid == request.auth.uid
+        && (resource == null || resource.data.uid == request.auth.uid)
+        && request.resource.data.keys().hasOnly(['uid','m'])
+        && request.resource.data.m is string && request.resource.data.m.size() <= 80;
+      allow delete: if signedIn() && resource.data.uid == request.auth.uid;
+    }
     // Tasdiqlangan o'qituvchilar — faqat admin yozadi
     match /teachers/{uid} {
       allow read: if signedIn();

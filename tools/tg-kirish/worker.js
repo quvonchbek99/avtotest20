@@ -37,6 +37,45 @@ async function customToken(env, uid, claims) {
   return head + '.' + body + '.' + b64u(sig);
 }
 
+/* ---------- Telegram'ni mavjud hisobga bog'lash ---------- */
+const PROJ = env => env.PROJECT_ID || (env.SA_EMAIL.split('@')[1] || '').split('.')[0];
+async function saKey(env) {
+  const pem = env.SA_KEY.replace(/\\n/g, '\n').replace(/-----[^-]+-----/g, '').replace(/\s+/g, '');
+  return crypto.subtle.importKey('pkcs8', Uint8Array.from(atob(pem), c => c.charCodeAt(0)), { name: 'RSASSA-PKCS1-v1_5', hash: 'SHA-256' }, false, ['sign']);
+}
+let AT = null;
+async function accessToken(env) { /* Firestore REST uchun service account tokeni */
+  if (AT && AT.exp > Date.now() + 60000) return AT.t;
+  const now = Math.floor(Date.now() / 1000), head = b64u(JSON.stringify({ alg: 'RS256', typ: 'JWT' }));
+  const body = b64u(JSON.stringify({ iss: env.SA_EMAIL, scope: 'https://www.googleapis.com/auth/datastore', aud: 'https://oauth2.googleapis.com/token', iat: now, exp: now + 3600 }));
+  const sig = await crypto.subtle.sign('RSASSA-PKCS1-v1_5', await saKey(env), enc.encode(head + '.' + body));
+  const r = await fetch('https://oauth2.googleapis.com/token', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: 'grant_type=urn%3Aietf%3Aparams%3Aoauth%3Agrant-type%3Ajwt-bearer&assertion=' + head + '.' + body + '.' + b64u(sig) });
+  const j = await r.json(); if (!j.access_token) throw new Error('token');
+  AT = { t: j.access_token, exp: Date.now() + (j.expires_in || 3600) * 1000 }; return AT.t;
+}
+const docUrl = (env, path) => 'https://firestore.googleapis.com/v1/projects/' + PROJ(env) + '/databases/(default)/documents/' + path;
+async function linkedUid(env, tgId) {
+  const r = await fetch(docUrl(env, 'tglink/' + tgId), { headers: { Authorization: 'Bearer ' + await accessToken(env) } });
+  if (!r.ok) return null; const j = await r.json(); return (j.fields && j.fields.uid && j.fields.uid.stringValue) || null;
+}
+async function saveLink(env, tgId, uid) {
+  const r = await fetch(docUrl(env, 'tglink/' + tgId), { method: 'PATCH', headers: { Authorization: 'Bearer ' + await accessToken(env), 'Content-Type': 'application/json' },
+    body: JSON.stringify({ fields: { uid: { stringValue: uid }, at: { timestampValue: new Date().toISOString() } } }) });
+  if (!r.ok) throw new Error('saqlanmadi ' + r.status);
+}
+let JWKS = null;
+async function verifyIdToken(env, tok) { /* Firebase ID tokenini Google kalitlari bilan tekshirish */
+  const [h, b, sg] = String(tok || '').split('.'); if (!sg) return null;
+  const dec = x => JSON.parse(atob(x.replace(/-/g, '+').replace(/_/g, '/')));
+  const head = dec(h), body = dec(b), now = Date.now() / 1000, pid = PROJ(env);
+  if (head.alg !== 'RS256' || body.aud !== pid || body.iss !== 'https://securetoken.google.com/' + pid || body.exp < now || body.iat > now + 300 || !body.sub) return null;
+  if (!JWKS || JWKS.exp < Date.now()) { const r = await fetch('https://www.googleapis.com/service_accounts/v1/jwk/securetoken@system.gserviceaccount.com'); JWKS = { keys: (await r.json()).keys, exp: Date.now() + 3600000 }; }
+  const jwk = JWKS.keys.find(k => k.kid === head.kid); if (!jwk) return null;
+  const key = await crypto.subtle.importKey('jwk', jwk, { name: 'RSASSA-PKCS1-v1_5', hash: 'SHA-256' }, false, ['verify']);
+  const sig = Uint8Array.from(atob(sg.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
+  return (await crypto.subtle.verify('RSASSA-PKCS1-v1_5', key, sig, enc.encode(h + '.' + b))) ? body.sub : null;
+}
+
 /* ---------- Telegram bot: /start menyusi, buyruqlar, doimiy tugmalar ---------- */
 const SITE = 'https://quvonchbek99.github.io/avtotest20/';
 const APP = SITE + 'app/', KURS = SITE + 'kurs/';
@@ -91,6 +130,18 @@ export default {
     if (url.pathname === '/' && req.method === 'GET') return json({ ok: true, service: 'avtotest20 tg-kirish' });
     if (url.pathname === '/bot' && req.method === 'POST') { if (!env.BOT_TOKEN || req.headers.get('X-Telegram-Bot-Api-Secret-Token') !== await secretOf(env)) return new Response('no', { status: 403 }); try { await onUpdate(env, await req.json()); } catch (e) {} return new Response('ok'); }
     if (url.pathname === '/setup' && req.method === 'GET') { if (!env.BOT_TOKEN) return json({ error: 'server sozlanmagan' }, 500); return json(await setup(env, url.origin)); }
+    if (url.pathname === '/link' && req.method === 'POST') {
+      if (!ok) return json({ error: 'ruxsat yoʻq' }, 403);
+      if (!env.BOT_TOKEN || !env.SA_EMAIL || !env.SA_KEY) return json({ error: 'server sozlanmagan' }, 500);
+      let d; try { d = await req.json(); } catch { return json({ error: 'notoʻgʻri soʻrov' }, 400); }
+      const uid = await verifyIdToken(env, d.idToken).catch(() => null);
+      if (!uid) return json({ error: 'Hisobga qayta kiring' }, 401);
+      if (/^tg\d+$/.test(uid)) return json({ error: 'Bu hisob allaqachon Telegram hisobi' }, 400);
+      const u = d.initData ? await checkWebApp(String(d.initData).slice(0, 4096), env.BOT_TOKEN) : await checkWidget(d.widget, env.BOT_TOKEN);
+      if (!u || !u.id) return json({ error: 'Telegram imzosi tasdiqlanmadi' }, 401);
+      try { await saveLink(env, String(u.id), uid); } catch (e) { return json({ error: 'Saqlab boʻlmadi' }, 500); }
+      return json({ ok: true });
+    }
     if (url.pathname !== '/tg' || req.method !== 'POST') return json({ error: 'topilmadi' }, 404);
     if (!ok) return json({ error: 'ruxsat yoʻq' }, 403);
     if (!env.BOT_TOKEN || !env.SA_EMAIL || !env.SA_KEY) return json({ error: 'server sozlanmagan' }, 500);
@@ -98,7 +149,8 @@ export default {
     const u = d.initData ? await checkWebApp(String(d.initData).slice(0, 4096), env.BOT_TOKEN) : await checkWidget(d.widget, env.BOT_TOKEN);
     if (!u || !u.id) return json({ error: 'Telegram imzosi tasdiqlanmadi' }, 401);
     const name = [u.first_name, u.last_name].filter(Boolean).join(' ').slice(0, 40);
-    const token = await customToken(env, 'tg' + u.id, { tg: Number(u.id) });
+    const linked = await linkedUid(env, String(u.id)).catch(() => null);
+    const token = await customToken(env, linked || 'tg' + u.id, { tg: Number(u.id) });
     return json({ token, name, username: u.username || '' });
   }
 };

@@ -87,13 +87,32 @@
     NAV.hidden = true;
     V.innerHTML = '<div style="text-align:center;padding:40px 6px 10px"><img src="../logo.svg" width="96" height="96" alt=""><h1>avtotest20</h1><p class="mut">Yoʻl harakati qoidalari 2026: rasmli darslar, testlar, uy vazifa, davomat va jonli dars — bitta ilovada.</p></div>' +
       (cfgYoq ? '<div class="card"><b>Sayt sozlanmoqda.</b><p class="mut">Hisoblar tez orada ishlay boshlaydi.</p></div>' :
-      '<div class="card"><button class="btn p w" id="in">Kirish</button><div style="height:10px"></div><button class="btn w" id="reg">Roʻyxatdan oʻtish</button><p class="mut sm" style="text-align:center">Oʻqituvchilar ham shu yerda roʻyxatdan oʻtadi — administrator tasdiqlagach oʻqituvchi menyusi ochiladi.</p></div>') +
+      '<div class="card"><button class="btn p w" id="in">Kirish</button><div style="height:10px"></div><button class="btn w" id="reg">Roʻyxatdan oʻtish</button><div style="height:10px"></div><button class="btn w" id="meh">👀 Roʻyxatdan oʻtmasdan kirish</button><p class="mut sm" style="text-align:center">Oʻqituvchilar ham shu yerda roʻyxatdan oʻtadi — administrator tasdiqlagach oʻqituvchi menyusi ochiladi.</p></div>') +
       '<div class="card"><h3>🎥 Jonli darsga loginsiz kirish</h3><p class="mut sm">Ustoz bergan 6 harfli xona kodini yozing — ismingizni kiritasiz, ustoz ruxsat bergach darsga qoʻshilasiz.</p><form id="gk" class="row"><input id="gkc" maxlength="6" placeholder="ABCDEF" autocapitalize="characters" style="flex:1;text-transform:uppercase;letter-spacing:3px"><button class="btn p">Kirish</button></form></div>' +
       '<a class="it" href="../kurs/"><span class="ico">🚗</span><span class="tx"><b>Kursni koʻrish</b><span>31 mavzu, rasmli darslar va slaydlar</span></span><span class="ch">›</span></a>';
     var a = document.getElementById('in'), b = document.getElementById('reg');
     if (a) a.onclick = function () { window.kaAccount.open('in'); };
     if (b) b.onclick = function () { window.kaAccount.open('reg'); };
+    var mh = document.getElementById('meh'); if (mh) mh.onclick = function () { try { localStorage.setItem('at20.mehmon', '1'); } catch (e) {} guest(); };
     var gk = document.getElementById('gk'); if (gk) gk.onsubmit = function (e) { e.preventDefault(); var c = document.getElementById('gkc').value.trim().toUpperCase(); if (!/^[A-Z]{6}$/.test(c)) { toast('Kod 6 ta harf boʻladi'); return; } openDars('../dars/#' + c); };
+  }
+
+  /* ---------- MEHMON (hisobsiz) ---------- */
+  function guest() {
+    NAV.hidden = true;
+    var L = window.AT20_DARAJA ? window.AT20_DARAJA.of(null) : null;
+    V.innerHTML = '<div class="hi"><span class="av">👀</span><div><h1>Mehmon rejimi</h1><p>Natijalar faqat shu telefonda saqlanadi</p></div></div>' +
+      (L ? '<div class="card">' + window.AT20_DARAJA.card(L) + '</div>' : '') +
+      '<a class="it" href="../kurs/"><span class="ico">🚗</span><span class="tx"><b>Kurs — 31 mavzu</b><span>Video, kitob matni, kartochkalar va mavzu testlari</span></span><span class="ch">›</span></a>' +
+      '<a class="it" href="../kurs/#/imtihon"><span class="ico">📝</span><span class="tx"><b>Imtihon (20 savol)</b><span>Haqiqiy imtihondek: 3-xatoda toʻxtaydi</span></span><span class="ch">›</span></a>' +
+      '<a class="it" href="../kurs/#/xatolar"><span class="ico">❗</span><span class="tx"><b>Xatolarim</b><span>Xato qilgan savollarni qayta yechish</span></span><span class="ch">›</span></a>' +
+      '<div class="card"><h3>🎥 Jonli darsga kod bilan kirish</h3><form id="gk" class="row"><input id="gkc" maxlength="6" placeholder="ABCDEF" autocapitalize="characters" style="flex:1;text-transform:uppercase;letter-spacing:3px"><button class="btn p">Kirish</button></form></div>' +
+      '<a class="it" href="../qollab/"><span class="ico">❤️</span><span class="tx"><b>Qoʻllab-quvvatlash</b><span>Click, Payme, karta · ijtimoiy tarmoqlar</span></span><span class="ch">›</span></a>' +
+      '<div class="card"><h3>Hisob ochsangiz</h3><p class="mut sm">Natijalaringiz hamma qurilmada saqlanadi, ustozga boradi, guruhga qoʻshilasiz va uy vazifa olasiz.</p><button class="btn p w" id="reg">Roʻyxatdan oʻtish</button><div style="height:8px"></div><button class="btn w" id="in">Kirish</button><div style="height:8px"></div><button class="btn w" id="out">Mehmon rejimidan chiqish</button></div>';
+    document.getElementById('in').onclick = function () { window.kaAccount.open('in'); };
+    document.getElementById('reg').onclick = function () { window.kaAccount.open('reg'); };
+    document.getElementById('out').onclick = function () { try { localStorage.removeItem('at20.mehmon'); } catch (e) {} welcome(false); };
+    document.getElementById('gk').onsubmit = function (e) { e.preventDefault(); var c = document.getElementById('gkc').value.trim().toUpperCase(); if (!/^[A-Z]{6}$/.test(c)) { toast('Kod 6 ta harf boʻladi'); return; } openDars('../dars/#' + c); };
   }
 
   /* ---------- O'QUVCHI: bosh sahifa ---------- */
@@ -171,7 +190,7 @@
   function sHome() {
     nav('');
     var u = me(), o = stats(), g = D.groups.map(function (x) { return x.name; }).join(', ');
-    var h = '<div class="hi"><span class="av">' + E(initials(u.name)) + '</span><div><h1>Salom, ' + E(String(u.name).split(' ')[0]) + ' 👋</h1><p>' + E(g || 'Guruhga qoʻshilmagansiz') + '</p></div></div>' + liveBanner();
+    var h = '<div class="hi"><span class="av">' + E(initials(u.name)) + '</span><div><h1>Salom, ' + E(String(u.name).split(' ')[0]) + ' 👋</h1><p>' + E(g || 'Guruhga qoʻshilmagansiz') + '</p></div></div>' + liveBanner() + (window.AT20_DARAJA ? '<a class="card" href="../qollab/" style="display:block;text-decoration:none;color:inherit">' + window.AT20_DARAJA.card(window.AT20_DARAJA.of(u)) + '</a>' : '');
     if (D.pend && D.pend.length) h += '<a class="it" href="#/profil"><span class="ico y">⏳</span><span class="tx"><b>Ustoz tasdiqlashini kuting</b><span>' + E(D.pend.map(function (g) { return g.name; }).join(', ')) + ' — ustoz qabul qilgach vazifalar ochiladi</span></span><span class="ch">›</span></a>';
     if (!D.groups.length && !(D.pend && D.pend.length)) h += '<a class="it" href="#/profil"><span class="ico y">🔑</span><span class="tx"><b>Guruhga qoʻshiling</b><span>Ustozingiz bergan 6 harfli kodni kiriting</span></span><span class="ch">›</span></a>';
     var s0 = ST || D.st; if (s0 && s0.rol === 'oqituvchi' && !isT()) h += '<div class="card"><b>Oʻqituvchi soʻrovingiz tasdiq kutmoqda.</b><p class="mut sm">Administrator tasdiqlagach, oʻqituvchi menyusi ochiladi.</p></div>';
@@ -267,6 +286,8 @@
       h += '<div class="card"><h3>Guruhga qoʻshilish</h3><form id="jf" class="row"><input id="jc" maxlength="6" placeholder="Kod: ABCDEF" autocapitalize="characters" style="flex:1;text-transform:uppercase;letter-spacing:3px"><button class="btn p">Qoʻshilish</button></form></div>';
     } else { h += '<div class="qa"><a href="#/oquvchilar"><span>🎓</span>Oʻquvchilar</a><a href="#/natijalar"><span>📊</span>Natijalar</a><a href="#/vazifalar"><span>📝</span>Vazifalar</a><a href="../tahlil/"><span>🧑‍🏫</span>Tahlil</a></div>'; }
     if (isT() && (ST || D.st || {}).admin) h += '<a class="it" href="../admin.html"><span class="ico y">🛡️</span><span class="tx"><b>Oʻqituvchilarni tasdiqlash</b><span>Administrator sahifasi</span></span><span class="ch">›</span></a>';
+    h += '<a class="it" href="#" id="sec"><span class="ico">🔐</span><span class="tx"><b>Hisob xavfsizligi</b><span>Pochta va Telegram bogʻlash — login yoki parolni unutsangiz tiklash uchun</span></span><span class="ch">›</span></a>';
+    h += '<a class="it" href="../qollab/"><span class="ico">❤️</span><span class="tx"><b>Qoʻllab-quvvatlash</b><span>Click, Payme, karta · ijtimoiy tarmoqlar · darajalar</span></span><span class="ch">›</span></a>';
     var cy = localStorage.getItem('ato.cyr') === '1';
     h += '<div class="card"><h3>Kurs yozuvi</h3><p class="mut sm">Darslar, slaydlar va testlar qaysi alifboda chiqsin.</p>' + seg('al', [['lat', 'Lotin'], ['cyr', 'Кирилл']], cy ? 'cyr' : 'lat') + '</div>';
     var FAQ = isT() ? [['Oʻquvchilarni qanday qoʻshaman?', 'Guruh oching → 6 harfli kodni yoki «Havola»ni oʻquvchilarga yuboring. Kirgan oʻquvchi «Qoʻshilish soʻrovlari»da chiqadi — «✓ Qabul»ni bosing.'], ['Test yoki uy vazifa qanday beriladi?', 'Vazifalar → «＋ Yangi». Test turi, mavzu va muddatni tanlab «Guruhga yuborish»ni bosing.'], ['Jonli darsni qanday boshlayman?', 'Pastdagi katta «Jonli dars» tugmasi → guruh yonidagi «Boshlash». Guruh oʻquvchilarida «Jonli dars boshlandi» chiqadi.'], ['Uy vazifaga ovozli izoh', 'Vazifani oching → oʻquvchi javobi ostidagi 🎙 tugmasini bosib 60 soniyagacha gapiring, keyin «Saqlash».']]
@@ -281,6 +302,7 @@
     V.innerHTML = h;
     onSeg('th', function (k) { localStorage.setItem('at20.theme', k); theme(); sProfile(); });
     onSeg('al', function (k) { localStorage.setItem('ato.cyr', k === 'cyr' ? '1' : '0'); toast(k === 'cyr' ? 'Kurs kirill yozuvida ochiladi' : 'Kurs lotin yozuvida ochiladi'); sProfile(); });
+    var sec = document.getElementById('sec'); if (sec) sec.onclick = function (e) { e.preventDefault(); window.kaAccount.open(); };
     document.getElementById('ed').onclick = function () {
       var n = prompt('Ism va familiya (oʻquvchilar va ustoz shu ismni koʻradi):', u.name); if (n == null) return; n = n.trim().replace(/\s+/g, ' ');
       if (n.length < 3) { toast('Ism kamida 3 harf'); return; }
@@ -560,7 +582,7 @@
     if (TG) { if (p[0]) TG.BackButton.show(); else TG.BackButton.hide(); }
     if (!window.kaAccount) { V.innerHTML = empty('⚠️', 'Sahifa toʻliq yuklanmadi. Qayta oching.'); return; }
     if (!window.AT20_FIREBASE) return welcome(true);
-    if (!me()) { if (p[0] === 'kod' && p[1]) try { sessionStorage.setItem('at20.kod', p[1]); } catch (e) {} return welcome(false); }
+    if (!me()) { if (p[0] === 'kod' && p[1]) try { sessionStorage.setItem('at20.kod', p[1]); } catch (e) {} return localStorage.getItem('at20.mehmon') === '1' ? guest() : welcome(false); }
     if (!D) busy();
     loadAll(!!(D && Date.now() - D.t > 20000)).then(function () {
       var kod = p[0] === 'kod' ? p[1] : (function () { try { var k = sessionStorage.getItem('at20.kod'); sessionStorage.removeItem('at20.kod'); return k; } catch (e) { return null; } })();

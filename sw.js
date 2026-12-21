@@ -1,5 +1,5 @@
 /* avtotest20 — oflayn rejim: ochilgan sahifa, rasm va savollar telefonda saqlanadi */
-var V = 'at20-v2', IMG = 'at20-img-v1';
+var V = 'at20-v3', IMG = 'at20-img-v1';
 self.addEventListener('install', function (e) { self.skipWaiting(); });
 self.addEventListener('activate', function (e) {
   e.waitUntil(caches.keys().then(function (ks) { return Promise.all(ks.filter(function (k) { return k !== V && k !== IMG; }).map(function (k) { return caches.delete(k); })); }).then(function () { return self.clients.claim(); }));

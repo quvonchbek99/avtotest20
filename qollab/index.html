@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Qoʻllab-quvvatlash · avtotest20</title>
+<meta name="theme-color" content="#1E2733">
+<link rel="icon" href="../logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--as:#1E2733;--bl:#0B5ED7;--am:#FFC20E;--rd:#D7262E;--gr:#169B4F;--bg:#EDF0F3;--ln:#d5dbe3;--mut:#5b6675}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--as);font:16px/1.5 Inter,system-ui,sans-serif}
+header{background:var(--as);color:#fff;padding:14px 16px 0;border-bottom:5px dashed var(--am)}
+header a{color:#cfe0ff;text-decoration:none;font-weight:600}
+.wrap{max-width:720px;margin:0 auto;padding:0 14px 40px}
+h1,h2{font-family:"Barlow Semi Condensed",sans-serif;letter-spacing:.01em}
+h1{font-size:34px;margin:10px 0 4px}header p{margin:0 0 18px;color:#d8e1ee}
+h2{font-size:24px;margin:26px 0 10px}
+.card{background:#fff;border:1px solid var(--ln);border-radius:16px;padding:16px;margin:12px 0}
+.pay{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pay a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;border-radius:14px;font-weight:800;font-size:19px;text-decoration:none;color:#fff}
+.pay .cl{background:#0a7ee6}.pay .pm{background:#11b3b0}
+.kt{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--ln)}.kt:first-child{border-top:0}
+.kt .tp{min-width:96px;font-weight:800;font-family:"Barlow Semi Condensed",sans-serif;font-size:18px}
+.kt .nm{flex:1}.kt code{font:700 18px/1.2 ui-monospace,Menlo,monospace;letter-spacing:.02em;display:block;white-space:nowrap}.kt small{color:var(--mut)}
+button{font:inherit;cursor:pointer;border:0;border-radius:11px;background:var(--bl);color:#fff;font-weight:700;padding:10px 14px;min-height:44px}
+button:focus-visible,a:focus-visible{outline:3px solid var(--am);outline-offset:2px}
+.soc{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.soc a{display:flex;gap:10px;align-items:center;background:#fff;border:1px solid var(--ln);border-radius:14px;padding:12px;text-decoration:none;color:var(--as);font-weight:700}
+.soc a span{font-size:24px}
+.mut{color:var(--mut)}.empty{border:2px dashed var(--ln);background:#f8fafc}
+.dj{display:flex;gap:12px;align-items:center}.dj-i{font-size:38px}.dj-t{flex:1;display:flex;flex-direction:column;gap:4px}.dj-t small{color:var(--mut)}
+.dj-b{display:block;height:9px;background:#e4e9ef;border-radius:9px;overflow:hidden}.dj-b i{display:block;height:100%;background:var(--am)}
+table{width:100%;border-collapse:collapse}td{padding:8px 6px;border-top:1px solid var(--ln)}td:last-child{text-align:right;font-weight:700;white-space:nowrap}tr.on td{background:#fff6d6}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--as);color:#fff;padding:10px 16px;border-radius:12px;opacity:0;transition:opacity .2s;pointer-events:none}.toast.on{opacity:1}
+footer{text-align:center;color:var(--mut);font-size:14px;margin-top:30px}
+@media(max-width:480px){.pay{grid-template-columns:1fr}.kt .tp{min-width:64px}.kt code{font-size:16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a href="#" id="back">← Orqaga</a><h1>❤️ Qoʻllab-quvvatlash</h1><p id="iz"></p></div></header>
+<main class="wrap">
+  <section id="pul"></section>
+  <h2>🏅 Ballar va darajalar</h2>
+  <div class="card" id="dj"></div>
+  <h2>📣 Biz ijtimoiy tarmoqlarda</h2>
+  <div class="soc" id="soc"></div>
+  <footer>avtotest20 · Yaratuvchi: <b>MIIRUZ</b></footer>
+</main>
+<div class="toast" id="t" role="status" aria-live="polite"></div>
+<script src="../sozlama.js?v=5"></script>
+<script src="../hisob.js?v=10"></script>
+<script src="../daraja.js?v=1"></script>
+<script>
+(function () {
+  var D = window.AT20_DONAT || {}, S = window.AT20_IJTIMOIY || {};
+  var e = function (s) { return String(s || '').replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  var ok = function (u) { return /^https:\/\//.test(u || ''); };
+  function toast(m) { var t = document.getElementById('t'); t.textContent = m; t.classList.add('on'); clearTimeout(toast.k); toast.k = setTimeout(function () { t.classList.remove('on'); }, 1800); }
+  document.getElementById('back').onclick = function (ev) { ev.preventDefault(); if (history.length > 1) history.back(); else location.href = '../app/'; };
+  document.getElementById('iz').textContent = D.izoh || '';
+  var h = '', links = '';
+  if (ok(D.click)) links += '<a class="cl" href="' + e(D.click) + '" target="_blank" rel="noopener">Click orqali</a>';
+  if (ok(D.payme)) links += '<a class="pm" href="' + e(D.payme) + '" target="_blank" rel="noopener">Payme orqali</a>';
+  if (links) h += '<div class="card"><h2 style="margin-top:0">Ilova orqali toʻlash</h2><div class="pay">' + links + '</div><p class="mut" style="margin-bottom:0">Miqdorni oʻzingiz tanlaysiz.</p></div>';
+  var ks = (D.kartalar || []).filter(function (k) { return k && String(k.raqam || '').replace(/\D/g, '').length >= 16; });
+  if (ks.length) h += '<div class="card"><h2 style="margin-top:0">Kartaga oʻtkazish</h2>' + ks.map(function (k, i) {
+    return '<div class="kt"><span class="tp">' + e(k.tur) + '</span><span class="nm"><code>' + e(k.raqam) + '</code>' + (k.egasi ? '<small>' + e(k.egasi) + '</small>' : '') + '</span><button data-k="' + i + '">Nusxalash</button></div>'; }).join('') + '</div>';
+  if (!h) h = '<div class="card empty"><b>Toʻlov maʼlumotlari tez orada qoʻshiladi.</b><p class="mut" style="margin-bottom:0">Click, Payme va karta raqamlari shu yerda paydo boʻladi.</p></div>';
+  var P = document.getElementById('pul'); P.innerHTML = h;
+  Array.prototype.forEach.call(P.querySelectorAll('[data-k]'), function (b) { b.onclick = function () {
+    var r = ks[+b.getAttribute('data-k')].raqam.replace(/\s/g, '');
+    var done = function () { b.textContent = 'Nusxalandi ✓'; toast('Karta raqami nusxalandi'); setTimeout(function () { b.textContent = 'Nusxalash'; }, 2000); };
+    if (navigator.clipboard) navigator.clipboard.writeText(r).then(done, function () { prompt('Karta raqami:', r); }); else prompt('Karta raqami:', r);
+  }; });
+  var SO = [['telegram', '✈️', 'Telegram'], ['kanal', '📢', 'Telegram kanal'], ['bot', '🤖', 'Telegram bot'], ['instagram', '📸', 'Instagram'], ['youtube', '▶️', 'YouTube'], ['tiktok', '🎵', 'TikTok']];
+  document.getElementById('soc').innerHTML = SO.filter(function (x) { return ok(S[x[0]]); }).map(function (x) { return '<a href="' + e(S[x[0]]) + '" target="_blank" rel="noopener"><span aria-hidden="true">' + x[1] + '</span>' + x[2] + '</a>'; }).join('') || '<p class="mut">Havolalar tez orada qoʻshiladi.</p>';
+  function dj() {
+    var A = window.AT20_DARAJA; if (!A) return;
+    var u = null; try { u = window.kaAccount && window.kaAccount.me(); } catch (x) {}
+    var L = A.of(u);
+    document.getElementById('dj').innerHTML = A.card(L) + '<p class="mut">Ball qanday yigʻiladi: har toʻgʻri javob — 10 ball, har yechilgan test — 5 ball, yodlangan kartochka — 3 ball, 90% dan yuqori oʻzlashtirilgan mavzu — 50 ball.</p><table>' +
+      A.list.map(function (x, i) { return '<tr' + (i + 1 === L.n ? ' class="on"' : '') + '><td>' + x[1] + ' ' + (i + 1) + '-daraja: ' + e(x[2]) + '</td><td>' + x[0] + ' ball</td></tr>'; }).join('') + '</table>';
+  }
+  dj(); addEventListener('ka-acc', dj);
+})();
+</script>
+</body>
+</html>

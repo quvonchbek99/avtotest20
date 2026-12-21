@@ -67,11 +67,12 @@
 
   /* ---------- bosh sahifa ---------- */
   function home() {
-    var u = me(), done = 0, tried = 0;
+    var u = me(), g = !u && mehmon(), done = 0, tried = 0;
     LS.forEach(function (l) { var b = best('m', l.id); if (b) { tried++; if (pct(b.c, b.t) >= OTISH) done++; } });
     var ex = best('i', 'yakuniy'), h = '';
     h += '<div class="card hero"><h1>' + H('Avtotest online') + '</h1><p>' + H('Yoʻl harakati qoidalari 2026 boʻyicha toʻliq kurs: ' + LS.length + ' ta mavzu, ' + B.q.length + ' ta savol, ' + B.tickets.length + ' ta bilet va yakuniy imtihon. Ustoz: ' + USTOZ + '.') + '</p>';
-    if (u) {
+    if (u || g) {
+      if (window.AT20_DARAJA) h += window.AT20_DARAJA.card(window.AT20_DARAJA.of(u), T);
       h += '<div class="bar"><i style="width:' + pct(done, LS.length) + '%"></i></div><div class="stats"><div><b>' + done + ' / ' + LS.length + '</b>' + H('mavzu oʻzlashtirildi') + '</div><div><b>' + tried + '</b>' + H('mavzu boshlangan') + '</div><div><b>' + (ex ? pct(ex.c, ex.t) + '%' : '—') + '</b>' + H('yakuniy imtihon') + '</div></div>';
       var nx = LS.filter(function (l) { var b = best('m', l.id); return !b || pct(b.c, b.t) < OTISH; })[0];
       h += '<div class="row">' + (nx ? '<a class="btn a" href="#/dars/' + nx.id + '">' + H((tried ? 'Davom etish: ' : 'Boshlash: ') + nx.no + '-mavzu') + ' ▶</a>' : '<a class="btn a" href="#/imtihon">' + H('Yakuniy imtihon') + ' ▶</a>') +
@@ -79,13 +80,14 @@
       var sg = load();
       h += sg.kod ? '<p style="font-size:14px">👥 ' + H('Guruhingiz: ' + (sg.kodNom || sg.kod) + ' (kod ' + sg.kod + ')') + ' · <a href="#" id="gch" style="color:#fff">' + H('guruhdan chiqish') + '</a></p>'
         : (isUstoz() ? '' : '<form id="gk" class="row" style="margin-top:12px"><input id="gki" maxlength="6" placeholder="' + esc(T('Ustoz bergan kod')) + '" style="text-transform:uppercase;width:170px" autocomplete="off"><button class="btn s">' + H('Guruhga qoʻshilish') + '</button></form>');
-      if (!u.cloud) h += '<p style="font-size:14px">' + H('Diqqat: hisobingiz faqat shu qurilmada. Natijalaringiz ustozga borishi uchun parolli hisob bilan kiring.') + '</p>';
+      if (g) h += '<p style="font-size:14px">👀 ' + H('Mehmon rejimi: natijalar faqat shu qurilmada saqlanadi.') + ' <a href="#" id="kir" style="color:#fff">' + H('Hisob ochish') + '</a></p>';
+      else if (!u.cloud) h += '<p style="font-size:14px">' + H('Diqqat: hisobingiz faqat shu qurilmada. Natijalaringiz ustozga borishi uchun parolli hisob bilan kiring.') + '</p>';
     } else {
-      h += '<div class="row"><button class="btn a" id="kir">' + H('Kirish yoki hisob ochish') + '</button></div><p style="font-size:14px">' + H('Kurs bepul. Darslar va testlar hisobga kirgandan keyin ochiladi — natijalaringiz saqlanadi va ustoz ularni koʻrib boradi.') + '</p>';
+      h += '<div class="row"><button class="btn a" id="kir">' + H('Kirish yoki hisob ochish') + '</button><button class="btn s" id="meh">👀 ' + H('Roʻyxatdan oʻtmasdan boshlash') + '</button></div><p style="font-size:14px">' + H('Kurs bepul. Hisob ochsangiz natijalaringiz saqlanadi va ustoz ularni koʻrib boradi; hisobsiz ham oʻqish mumkin.') + '</p>';
     }
     h += '</div>';
+    h += '<div class="kvid"><video controls playsinline preload="none" poster="video/poster.jpg" src="video/avtotest20-kurs.mp4"></video><p class="mut">' + H('🎬 Kurs bilan tanishuv — 1 daqiqa') + '</p></div>';
     ['q', 'b', 'x'].forEach(function (s) {
-      h += '<div class="kvid"><video controls playsinline preload="none" poster="video/poster.jpg" src="video/avtotest20-kurs.mp4"></video><p class="mut">' + H('🎬 Kurs bilan tanishuv — 1 daqiqa') + '</p></div>';
     h += '<h2>' + H(BOLIM[s]) + '</h2><div class="list">';
       LS.filter(function (l) { return l.s === s; }).forEach(function (l) {
         var b = best('m', l.id), p = b ? pct(b.c, b.t) : null, k = p == null ? '' : p >= OTISH ? ' ok' : ' try';
@@ -101,6 +103,7 @@
     var gk = document.getElementById('gk'); if (gk) gk.onsubmit = function (e) { e.preventDefault(); location.hash = '#/guruh/' + document.getElementById('gki').value.toUpperCase().replace(/[^A-Z]/g, ''); };
     var gch = document.getElementById('gch'); if (gch) gch.onclick = function (e) { e.preventDefault(); var s = load(); delete s.kod; delete s.kodNom; save(s); toast('Guruhdan chiqdingiz'); home(); };
     var k = document.getElementById('kir'); if (k) k.onclick = function () { window.kaAccount ? window.kaAccount.open() : toast('Hisob tizimi yuklanmadi'); };
+    var mh = document.getElementById('meh'); if (mh) mh.onclick = function () { try { localStorage.setItem('at20.mehmon', '1'); } catch (e) {} home(); };
   }
 
   /* ---------- dars (nazariya) ---------- */
@@ -392,7 +395,8 @@
   }
 
   /* ---------- yo'nalish ---------- */
-  function need() { if (me()) return true; V.innerHTML = '<div class="card c"><h3>' + H('Avval hisobingizga kiring') + '</h3><p class="mut">' + H('Darslar va testlar hisobga kirgandan keyin ochiladi.') + '</p><button class="btn p" id="kir">' + H('Kirish yoki hisob ochish') + '</button> <a class="btn" href="#/">' + H('Mavzular') + '</a></div>'; document.getElementById('kir').onclick = function () { window.kaAccount ? window.kaAccount.open() : toast('Hisob tizimi yuklanmadi'); }; return false; }
+  function mehmon() { try { return localStorage.getItem('at20.mehmon') === '1'; } catch (e) { return false; } }
+  function need() { if (me() || mehmon()) return true; V.innerHTML = '<div class="card c"><h3>' + H('Hisobga kiring yoki mehmon sifatida davom eting') + '</h3><p class="mut">' + H('Hisob ochsangiz, natijalaringiz saqlanadi va ustozga boradi. Hozircha hisobsiz ham oʻqishingiz mumkin.') + '</p><button class="btn p" id="kir">' + H('Kirish yoki hisob ochish') + '</button> <button class="btn" id="meh">👀 ' + H('Roʻyxatdan oʻtmasdan davom etish') + '</button> <a class="btn" href="#/">' + H('Mavzular') + '</a></div>'; document.getElementById('kir').onclick = function () { window.kaAccount ? window.kaAccount.open() : toast('Hisob tizimi yuklanmadi'); }; document.getElementById('meh').onclick = function () { try { localStorage.setItem('at20.mehmon', '1'); } catch (e) {} route(); }; return false; }
   function xatolar() { try { return JSON.parse(localStorage.getItem('ato.xato') || '[]').filter(function (id) { return QID[id]; }); } catch (e) { return []; } }
   function route() {
     var bs = document.querySelector('.brand small'); if (bs) bs.textContent = T('YHQ 2026 · toʻliq kurs'); var bb = document.querySelector('.brand b'); if (bb) bb.textContent = T('Avtotest online');

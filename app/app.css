@@ -73,3 +73,5 @@ nav#nav a.c .i{background:var(--pri);box-shadow:0 0 0 4px var(--asf),0 6px 16px 
 .qs div.warn{background:var(--warnb)}.qs div.warn b{color:#9a6a00}
 .pill.y{color:#8a5d00}
 #toast{background:var(--asf);border-left:4px solid var(--ylw)}
+.dj{display:flex;gap:12px;align-items:center}.dj-i{font-size:34px;line-height:1}.dj-t{flex:1;display:flex;flex-direction:column;gap:4px}.dj-t small{color:var(--mut,#5b6675);font-size:13px}
+.dj-b{display:block;height:8px;background:#e4e9ef;border-radius:9px;overflow:hidden}.dj-b i{display:block;height:100%;background:#FFC20E;border-radius:9px}
