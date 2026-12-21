@@ -1,0 +1,550 @@
+610|Two-way road: the LEFT HALF is for oncoming traffic
+611|Even without a line the left half is for oncoming traffic.
+612|Road with 4+ lanes: oncoming lanes FORBIDDEN
+613|You also may not enter the oncoming side where it is separated by tram tracks, a dividing strip or lines 1.1, 1.3.
+614|Out of town: close to the RIGHT EDGE
+615|If the right lanes are free, taking the left ones is forbidden. In town you may use whichever lane suits.
+616|Lorry in the far left lane: only for turning
+617|On a road with 3+ lanes a lorry takes the far left lane only to turn left or make a U-turn.
+618|Slower than 40 km/h: FAR RIGHT
+619|A vehicle that goes no faster than 40 km/h uses only the far right lane (except for manoeuvres).
+620|DISTANCE and SIDE GAP
+621|Keep enough distance not to hit the vehicle ahead if it brakes hard, and a safe side gap.
+622|Working out the number of lanes
+623|Road with 4 or more lanes
+624|Middle lane of a 3-lane road
+625|Which lane to drive in
+626|Vehicles slower than 40 km/h
+627|Driving on tram tracks
+628|Keeping strictly within lanes
+629|Turning onto a reversible road
+630|No driving on pavements and shoulders
+631|Following distance
+632|Distance for long and slow vehicles
+633|On whose side the obstacle is
+634|Passing islands and pillars
+635|Lanes and the oncoming side
+636|Which lane to use
+637|Distance, obstacles and going round
+638|4+ lanes
+639|Two-way road
+640|entering the oncoming lanes is forbidden
+641|3 lanes
+642|the middle lane only for overtaking, going round, turning left or a U-turn
+644|Slow vehicle
+645|only in the far right lane
+646|50 km/h · 7 m
+647|Out of town
+648|a slow vehicle or one longer than 7 m leaves room for those overtaking
+649|in a built-up area
+650|outside a built-up area
+651|Outside: as close to the RIGHT edge as possible; do not move left if the right is free. In town: any convenient lane.
+652|tram tracks going your way
+653|oncoming tram tracks
+654|Tracks going your way (on the left, same level) may be used if the other lanes are full. Oncoming tracks: FORBIDDEN.
+655|obstacle on your side
+656|obstacle on the oncoming side
+657|Whoever has the obstacle on their side gives way.
+658|On a two-way road without lines, which part is for oncoming traffic?
+659|The left half of the carriageway
+661|May you enter the oncoming lane on a two-way road with 4 or more lanes?
+663|Why would you enter the middle lane of a 3-lane two-way road?
+665|Out of town, may you drive on the left if the right lanes are free?
+667|When does a lorry take the far left lane on a road with 3+ lanes?
+668|Which lane is for a vehicle that goes no faster than 40 km/h?
+669|The far right lane
+671|May you drive on oncoming tram tracks?
+673|When may you cross the lines on a road divided into lanes?
+674|Only when changing lane and only broken lines
+676|Which lane do you take when turning onto a reversible road?
+677|The far right lane
+679|If an obstacle leaves no room for oncoming vehicles to pass each other, who gives way?
+681|On which side do you pass a refuge island and bridge pillars?
+682|Rule 76, unless signs or markings say otherwise.
+683|ALI left the city and kept to the RIGHT EDGE: the right lane was free, so moving left was not allowed. Ahead a tractor went at 40 KM/H on the FAR RIGHT. On a four-lane road he did not enter the ONCOMING LANE. The road-works OBSTACLE was on his side, so he GAVE WAY to the oncoming car. He passed the refuge island on the RIGHT.
+684|Which lane to use in town and out of town
+685|Who gives way at an obstacle
+686|Speed must suit the CONDITIONS
+687|Without exceeding the limit, choose a safe speed for the traffic, load, road, weather and visibility.
+688|If you see DANGER, slow down TO A STOP
+689|Or go round the obstacle without endangering others.
+690|In town: 70 · 60 · 30 · 20
+691|Built-up area 70; Tashkent, Nukus, regional and district centres, cities 60; near a school 30; residential zone and yard 20.
+692|Out of town: 100 · 90 · 80 · 70
+693|Car 100; intercity bus 90; other bus, motorcycle, heavy lorry, car with trailer 80; lorry with trailer 70.
+694|On any road: 60 · 60 · 50
+695|People in the cargo bed 60; group of children 60; towing 50.
+696|Too SLOW and SHARP BRAKING: forbidden
+697|Needlessly low speed is forbidden, and so is sharp braking except to prevent an accident.
+698|Choosing a safe speed
+699|Speed in built-up areas
+700|Speed outside built-up areas
+701|Speed on any road
+702|Speed prohibitions
+703|Safe speed
+704|Speed limits
+705|Prohibitions
+706|From the top down: 100 — car (out of town), 70 — built-up area, 20 — yard. Each step shows whom it applies to.
+707|Out of town: car, lorry ≤ 3.5 t
+708|Out of town: intercity bus, minibus
+709|Out of town: other bus, motorcycle, lorry > 3.5 t, car with trailer
+710|Built-up area (general)
+711|towns and villages
+712|Out of town: lorry with trailer
+713|Tashkent, Nukus, regional and district centres, cities
+714|city territory
+715|People in the cargo bed; group of children
+716|on any road
+717|Towing vehicle
+718|Near a school or kindergarten (300 m)
+719|where a sign is installed
+720|Residential zone and yard
+721|Near a school
+722|within 300 metres before and after a school — 30 km/h
+723|built-up area 70
+724|city of Tashkent 60
+725|In built-up areas in general it is 70, but in Tashkent, Nukus, regional and district centres and cities it is 60.
+726|intercity bus 90
+727|other bus 80
+728|Out of town an intercity bus and minibus may do 90, other buses 80.
+729|car with trailer 80
+730|lorry with trailer 70
+731|Out of town a car with a trailer may do 80, a lorry with a trailer 70.
+732|Top speed in a built-up area (general)?
+735|Top speed in the city of Tashkent?
+737|Rule 78: also in Nukus, regional and district centres and cities.
+738|Speed near a signposted school (within 300 m)?
+740|Speed in a residential zone or yard?
+741|Top speed for a car out of town?
+743|Rule 79: also for a lorry up to 3.5 t.
+744|And for an intercity bus out of town?
+747|For a motorcycle out of town?
+749|For a lorry with a trailer out of town?
+750|Speed of a lorry carrying people in the cargo bed?
+751|Rule 80: on any road.
+752|Speed of a towing vehicle?
+755|When may you brake sharply?
+756|Only to prevent an accident
+758|ALI left the yard at 20 and passed the SCHOOL at 30. On the streets of TASHKENT he stayed within 60. Out of town a CAR may do up to 100. Ahead a MOTORCYCLE went at 80 and a lorry WITH A TRAILER at 70. They took a broken-down car IN TOW: now no more than 50.
+759|The 4 town speed limits (70, 60, 30, 20)
+760|Who drives how fast out of town
+761|Before overtaking: 4 checks
+762|Switch on the left indicator; is the lane ahead free, has the driver behind started overtaking, is the one ahead signalling left, is there room to return.
+763|Passing: on both sides
+764|You may pass trackless vehicles going your way on either side; one turning left only on the right.
+765|The one being overtaken DOES NOT SPEED UP
+766|A driver being overtaken must not hinder it by speeding up or in any other way.
+767|Overtaking FORBIDDEN: 8 places
+768|Controlled junction, uncontrolled junction when not on the main road, bridge and under it, pedestrian crossing, level crossing and 100 m before it, a vehicle that is overtaking, hilltops and limited visibility, where signs 3.20 and 3.22 apply.
+769|A slow vehicle pulls right and lets others pass
+770|Out of town, if it is hard to overtake, it pulls right or stops to let the queue behind it pass.
+771|Checks before overtaking
+772|Passing on both sides
+773|The one being overtaken does not hinder
+774|Returning to your lane
+775|Where overtaking is forbidden
+776|Slow vehicles let others pass
+777|How to overtake
+778|Where it is forbidden
+779|Level crossing
+780|overtaking is forbidden on the crossing and within 100 metres before it
+781|controlled junction
+782|uncontrolled junction
+783|Controlled: ALWAYS forbidden. Uncontrolled: forbidden only if you are NOT on the MAIN road.
+784|Overtaking means going into the oncoming lane and back. Passing means simply going faster; vehicles going your way may be passed on either side.
+785|Which signal do you switch on before overtaking?
+786|Left turn signal
+788|If the vehicle ahead signals left, on which side do you pass it?
+790|May you speed up while being overtaken?
+792|May you overtake at a controlled junction?
+794|When is overtaking forbidden at an uncontrolled junction?
+795|When you are not on the main road
+796|How far before a level crossing is overtaking forbidden?
+797|Within 100 metres
+798|May you overtake a vehicle that is overtaking?
+799|May you overtake under a bridge?
+800|Rule 86: on and under bridges, overpasses and flyovers.
+801|If a queue builds up behind a large slow vehicle, what does its driver do?
+802|Pulls right and, if necessary, stops to let them pass
+804|Out of town ALI wanted to OVERTAKE a lorry: he switched on the LEFT INDICATOR; the lane ahead was FREE, the car behind was NOT OVERTAKING, the lorry was not signalling LEFT, there was ROOM TO RETURN. He overtook and RETURNED to his LANE. Then came a BRIDGE, 100 METRES TO THE RAILWAY and a HILLTOP: he did not overtake there. And the lorry driver DID NOT SPEED UP while letting him pass.
+805|The 4 checks before overtaking
+806|Where overtaking is forbidden
+807|Stop on the RIGHT
+808|On the shoulder or, if there is none, at the edge of the carriageway, parallel and in one row. In town you may also stop on the left on single-lane or one-way roads.
+809|NO STOPPING: 3 m, 10 m, 15 m, 30 m
+810|Less than 3 m to the line; 10 m before a pedestrian or bicycle crossing; 15 m before and after a stop; 30 m from a junction or turning place.
+811|NO PARKING: 50 m
+812|50 m from a level crossing; out of town on a road with sign 2.1; everywhere that stopping is forbidden.
+813|Tunnel, bridge, railway, tram tracks
+814|Stopping is forbidden here (on a bridge, if there are fewer than 3 lanes in one direction).
+815|Doors and leaving the vehicle
+816|Do not open a door if it gets in the way; leave the vehicle so that it cannot roll away or be used by a stranger.
+817|Where you may stop
+818|How to place the vehicle
+819|Long parking out of town
+820|Where stopping is forbidden
+821|Where parking is forbidden
+822|Forced stop in a forbidden place
+823|Opening the door
+824|Leaving the vehicle
+825|Where and how to stop
+826|No stopping and no parking
+827|Doors and leaving the vehicle
+828|Forbidden distances: 3 — 10 — 15 — 30 — 50 metres. Learn them from smallest to largest.
+829|To the line or the opposite edge
+830|gap beside the stopped vehicle
+831|Before a pedestrian or bicycle crossing
+832|no stopping
+833|Before and after a transport stop
+834|no stopping (you may let a passenger out)
+835|From a junction or turning place
+836|From a level crossing (both sides)
+837|no parking
+838|Hilltop and dangerous bend
+839|if visibility is under 100 m — no stopping
+840|Heavy lorry
+841|stops on the left of a one-way road only to load or unload
+842|On a bridge
+843|stopping is forbidden with fewer than 3 lanes in one direction
+844|stopping forbidden
+845|parking forbidden
+846|Where stopping is forbidden, parking is too. Where only parking is forbidden, a short stop (up to 10 minutes) is allowed.
+847|pedestrian crossing 10 m
+848|transport stop 15 m
+849|10 m BEFORE a pedestrian crossing; 15 m BEFORE AND AFTER a transport stop.
+850|junction 30 m
+851|railway 50 m
+852|Junction and turning place: 30 m (no stopping). Railway: 50 m (no parking); on the crossing itself stopping is forbidden too.
+853|Where do you normally stop?
+854|On the right side of the road, on the shoulder or at the edge of the carriageway
+856|When may you stop on the left in town?
+857|On roads with one lane each way (without trams) and on one-way roads
+858|How is a vehicle placed on the carriageway?
+859|In one row, parallel to the edge
+860|Rule 89; two-wheelers without a sidecar — in two rows.
+861|How far before a pedestrian crossing is stopping forbidden?
+863|How close to a transport stop is stopping forbidden?
+864|Within 15 metres before and after
+865|Rule 91; you may let a passenger out if you hinder no one.
+866|How close to a junction is stopping forbidden?
+867|At least how much room must remain between a stopped vehicle and the line?
+868|How close to a level crossing is parking forbidden?
+869|Rule 92: on both sides.
+870|If there are fewer than 3 lanes in one direction
+871|What do you do if you are forced to stop in a forbidden place?
+872|Move to the edge of the road and take steps to have the vehicle removed
+874|When may you leave the vehicle?
+875|When it cannot roll away and a stranger cannot use it
+877|ALI wanted to stop by a shop: less than 10 METRES to the PEDESTRIAN CROSSING — no. 15 METRES to the BUS STOP — no. 30 METRES to the JUNCTION — no. At last he stopped at the RIGHT EDGE, PARALLEL. Before opening the door he looked back: a CYCLIST was coming, so he waited. On leaving he pulled the HANDBRAKE and took the KEY. In the evening he did NOT PARK within 50 METRES of the railway.
+878|The 3, 10, 15, 30, 50 metre rules
+879|The difference between no stopping and no parking
+880|When turning, give way to PEDESTRIANS
+881|Turning left or right, give way to pedestrians and cyclists crossing the road you are entering.
+882|Traffic jam: DO NOT ENTER
+883|If you would be stuck in the junction and block cross traffic, entering it is forbidden.
+884|Controlled: turning LEFT, give way to oncoming traffic
+885|On green, a driver turning left or making a U-turn gives way to oncoming traffic going straight on or right.
+886|TRAMS go first
+887|When both may go at once, or on equal roads, a tram goes before trackless vehicles (on an extra arrow the tram gives way).
+888|Uncontrolled: the MAIN ROAD has priority
+889|A driver on the minor road gives way to those on the main road, wherever they are heading.
+890|Equal roads: give way to the RIGHT
+891|"Right-hand rule": give way to whoever comes from the right. If you cannot tell the road surface, assume you are on the minor road.
+892|Giving way to pedestrians when turning
+893|Not entering a junction in a jam
+894|Controlled and uncontrolled junctions
+895|Left turn on green
+896|Driving on the extra arrow
+897|Tram priority
+898|Leaving the junction
+899|Giving way when green comes on
+900|Main and minor road
+901|Equal roads — right-hand rule
+902|When the main road bends
+903|Left turn on an equal road
+904|If the surface cannot be identified
+905|Controlled junction
+906|Uncontrolled junction
+907|equal roads
+908|If there is a main road, the driver on the minor road GIVES WAY. On equal roads, give way to whoever comes FROM THE RIGHT.
+909|tram in the ordinary case
+910|tram on an extra arrow
+911|Ordinarily the tram goes FIRST. If it moves on an extra arrow lit together with red or yellow, the tram GIVES WAY.
+912|vehicle on the roundabout
+913|vehicle entering the roundabout
+914|Whoever is driving on the roundabout has PRIORITY; whoever is entering gives way.
+915|When turning right, do you give way to a pedestrian crossing that road?
+916|Yes, you must
+918|If there is a jam beyond the junction, may you enter on green?
+919|No, it is forbidden if you would block cross traffic
+921|What kind of junction is one with a flashing yellow light?
+922|Uncontrolled
+924|Who has priority at a roundabout junction?
+925|Whoever is on the roundabout
+926|To whom does a driver turning left on green give way?
+927|To oncoming traffic going straight on or right
+929|To whom do you give way when driving on an extra arrow lit with red?
+930|To everyone from other directions
+932|If the light lets a tram and a car go together, who goes first?
+934|To whom does a driver on the minor road give way?
+935|To those on the main road, wherever they are heading
+937|To whom do you give way at a junction of equal roads?
+938|To whoever approaches from the right
+939|Rule 105; trams still go first.
+940|If the main road bends at the junction, how do those on it pass each other?
+941|By the equal-road rule (give way to the right)
+943|To whom do you give way when turning left on an equal road?
+945|What if in the dark you cannot tell the road surface and there are no signs?
+946|Assume you are on the minor road
+948|ALI wanted to turn left ON GREEN: he let the car COMING STRAIGHT ON pass, then waited for a PEDESTRIAN on the crossing. At the next junction the light was FLASHING YELLOW, so it was uncontrolled. He was on the MINOR ROAD and gave way to the car ON THE MAIN ROAD. In a village two equal roads met: he gave way to the cart FROM THE RIGHT. And the TRAM went before everyone.
+949|The rule for main and equal roads
+950|To whom you give way when turning left on green
+951|When a tram goes first
+952|Uncontrolled crossing: PEDESTRIANS first
+953|Slow down or stop to let the pedestrian cross.
+954|A car in the next lane stopped: YOU take care too
+955|Do not go on until you are sure there is no pedestrian in front of it.
+956|Even on green, let the pedestrian finish
+957|At a controlled crossing let pedestrians finish crossing.
+958|A pedestrian with a WHITE CANE has priority everywhere
+959|Let a blind pedestrian pass even away from a crossing.
+960|Stops and children's buses
+961|Give way to pedestrians going to or from a bus at a stop, and to children at a bus with the "Children" sign and hazard lights on.
+962|BUS LANE: public transport only
+963|Others may enter only for up to 50 m, to get into or out of a yard.
+964|Uncontrolled crossing
+965|If a car in the next lane stops
+966|Controlled crossing
+967|Not entering a crossing in a jam
+968|Blind pedestrian
+969|Passengers at a stop
+970|Children's bus
+971|Dedicated bus lane
+972|When you may enter a bus lane
+973|Stops and children
+974|Bus lane
+975|you may enter for up to 50 m to get into or out of a yard
+976|A pedestrian is on an uncontrolled crossing. What do you do?
+977|I slow down or stop and let them cross
+979|A car in the next lane has stopped before a crossing. What do you do?
+980|I make sure there is no pedestrian in front of it, then go on
+982|Green came on, but a pedestrian has not finished crossing. What do you do?
+983|I let the pedestrian finish
+985|If there is a jam beyond the crossing, may you drive onto it?
+987|A pedestrian with a white cane is crossing away from a crossing. What do you do?
+988|I let them pass
+990|A bus with the "Children" sign has stopped with hazard lights on. What do you do?
+991|I slow down and, if necessary, stop to let the children cross
+993|Who may drive in a bus lane?
+994|Route public transport and special-service vehicles
+995|Rule 115¹.
+996|When may an ordinary car enter a bus lane?
+997|Only to get into or out of a yard, for up to 50 m
+998|Rule 115².
+999|ALI came to a PEDESTRIAN CROSSING: a car in the NEXT LANE was standing, so Ali slowed too, and a child came out from in front of it. At the next lights GREEN came on, but a grandmother had NOT FINISHED CROSSING, so Ali waited. He saw a person with a WHITE CANE and stopped even though there was no crossing. He did not enter the BUS LANE until 50 METRES before the turn to his house.
+1000|What to do if a car in the next lane stops
+1001|To whom you always give way (white cane, children)
+1002|Railway: only at a CROSSING, giving way to the TRAIN
+1003|Always give way to trains, locomotives and rail trolleys.
+1004|ENTERING the crossing is forbidden
+1005|Boom gate closed or closing; the light forbids; the attendant forbids; a jam beyond the crossing; a train is in sight.
+1006|Where to stop: 5 m / 10 m
+1007|At the stop line, sign 2.5 or the light; without them, 5 m before the boom gate; with no gate, 10 m before the first rail.
+1008|If you get stuck on the crossing
+1009|Get people out and clear the crossing; send two people 1000 m in both directions; signal the train to stop by circling your arm.
+1010|1 long + 3 short = general alarm
+1011|This sound is the general alarm signal.
+1012|Only at a crossing and giving way to the train
+1013|Whom to obey
+1014|When entering the crossing is forbidden
+1015|Where to stop
+1016|If you get stuck on the crossing
+1017|Driving over the crossing
+1018|Stopping and emergencies
+1019|To the boom gate
+1020|if there is no stop line, sign or light
+1021|To the first rail
+1022|if there is no gate either
+1023|People giving warning
+1024|send two people 1000 metres in both directions
+1025|8 km/h
+1026|a vehicle slower than 8 km/h may not cross without permission
+1027|General alarm signal
+1028|one long and three short blasts
+1029|with a gate — 5 m
+1030|no gate — 10 m
+1031|At least 5 m to the boom gate; with no gate, at least 10 m to the first rail.
+1032|flashing white
+1033|flashing red
+1034|White: you may go. Red: stop (there may be sound too).
+1035|The boom gate is up but the light is red. May you enter?
+1036|Rule 118: the light forbids it whatever the gate shows.
+1037|The attendant is holding a baton up. What does it mean?
+1038|Rule 118; arms held out to the sides also mean stop.
+1039|If there is a jam beyond the crossing, may you enter?
+1041|May you use the oncoming lane to go round vehicles waiting at a crossing?
+1042|With a gate but no signs, how far from it do you stop?
+1043|At least 5 metres
+1045|With no gate, how far from the first rail do you stop?
+1046|At least 10 metres
+1047|If you are stuck on the crossing, how far do you send people?
+1048|1000 metres in both directions
+1050|How do you signal a train to stop?
+1051|By circling your arm (with a cloth by day, a light at night)
+1052|What is the general alarm sound?
+1053|One long and three short
+1054|ALI came to a LEVEL CROSSING: the BOOM GATE had just STARTED TO CLOSE. He did not enter and stopped 5 METRES BEFORE THE GATE. He did not go round the cars ahead in the ONCOMING LANE. One day his friend's car STALLED on a crossing: he GOT the passengers OUT, sent two people 1000 METRES in both directions, gave 1 LONG and 3 SHORT blasts and, when the train appeared, ran CIRCLING HIS ARM.
+1055|The 5 cases when entering the crossing is forbidden
+1056|What to do if you get stuck on the crossing
+1057|MOTORWAY: fast vehicles only
+1058|Forbidden to pedestrians, animals, carts, bicycles, scooters, mopeds, tractors and vehicles slower than 40 km/h.
+1059|FORBIDDEN on a motorway
+1060|Lorries in the far left lane; stopping outside special areas; U-turns through gaps in the dividing strip; reversing; learning to drive.
+1061|RESIDENTIAL ZONE: pedestrians first
+1062|Pedestrians may walk on the carriageway and have priority; standing with the engine running and driving lessons are forbidden; when leaving, give way to everyone.
+1063|SLOPE: the one going down gives way
+1064|If there is an obstacle, the driver going down gives way; if the brakes fail, use escape lane 5.40; coasting (in neutral) is forbidden.
+1065|Forbidden on a motorway
+1066|Forced stop on a motorway
+1067|Pedestrian priority in a residential zone
+1068|Forbidden in a residential zone
+1069|Care in a residential zone
+1070|Giving way when leaving the zone
+1071|Applies to yards too
+1072|Who gives way on a slope
+1073|If the brakes fail
+1074|No neutral on a descent
+1075|Climbs and descents
+1076|slower vehicles may not use a motorway
+1077|In a residential zone
+1078|a heavy lorry parks only in a special place
+1079|going up the slope
+1080|going down
+1081|If there is an obstacle, the one going DOWN gives way.
+1082|entering the zone
+1083|leaving the zone
+1084|Inside the zone pedestrians have priority; when LEAVING it you give way to everyone.
+1085|Who may not use a motorway?
+1086|Pedestrians, bicycles, mopeds, scooters, tractors and vehicles slower than 40 km/h
+1088|Only in special areas with sign 5.15 or 6.11
+1089|May you reverse on a motorway?
+1090|Who has priority in a residential zone?
+1091|Pedestrians
+1093|May you stand in a residential zone with the engine running?
+1095|To whom do you give way when leaving a residential zone?
+1096|To all other road users
+1098|Who gives way on a slope if there is an obstacle?
+1099|The driver going down
+1101|What do you do if the brakes fail on a descent?
+1102|Turn into the escape lane marked with sign 5.40
+1104|What is forbidden on a steep descent with sign 1.13?
+1105|Driving with the gear or clutch disengaged (in neutral)
+1107|ALI drove onto a MOTORWAY: no BICYCLES or TRACTORS there, because they are forbidden. He was tired but stopped only in a SPECIAL AREA. On a mountain road he was going DOWN: there was an obstacle, so he GAVE WAY to the car coming UP and did not use NEUTRAL. Entering his RESIDENTIAL ZONE he gave way to PEDESTRIANS and SWITCHED OFF THE ENGINE.
+1108|What is forbidden on a motorway
+1109|Who gives way on a slope
+1110|Away from junctions TRAMS have priority
+1111|Where tram tracks cross the carriageway the tram has priority (except when leaving the depot).
+1112|BUS LANE: closed to others
+1113|Other vehicles do not drive or stop in a lane with signs 5.9, 5.10. If it is separated by a broken line, move into it to turn.
+1114|Give way to a BUS leaving a stop
+1115|In built-up areas give way to buses and trolleybuses leaving a stop; they in turn make sure that you are giving way.
+1116|Passengers only AT A STOP
+1117|Route transport does not pick up or set down passengers away from stops (except fixed-route taxis).
+1118|Tram priority
+1119|Bus leaving a stop
+1120|Who has priority where tram tracks cross the road away from a junction?
+1121|Rule 131; except when leaving the depot.
+1122|May an ordinary car stop in a lane with sign 5.9?
+1124|The bus lane is separated by a broken line. You want to turn right. What do you do?
+1125|I move into that lane
+1126|In town must you give way to a bus leaving a stop?
+1128|May a bus let passengers out away from a stop?
+1129|No (fixed-route taxis are an exception)
+1130|ALI was driving in town: a BUS wanted to leave a STOP and Ali GAVE WAY. To turn right he moved into the BUS LANE with a BROKEN line but did NOT STOP in it. Away from a junction a TRAM was crossing the road: the TRAM HAS PRIORITY, so Ali waited.
+1131|When you may enter a bus lane
+1132|Why you give way to a bus leaving a stop
+1133|In the DARK and in a TUNNEL: headlights
+1134|Motor vehicles: main or dipped beam; bicycles: a lamp; trailers and towed vehicles: side lights.
+1135|Switch to DIPPED beam: 150 m
+1136|If the road is lit; 150 m before an oncoming vehicle; whenever you might dazzle someone.
+1137|IF YOU ARE DAZZLED
+1138|Switch on hazard lights, slow down without changing lane, and stop.
+1139|Dipped beam BY DAY too: 7 cases
+1140|Convoy, bus with passengers, group of children, dangerous or large load, towing vehicle, heavy rain or snow, motorcycle and moped.
+1141|FOG lights
+1142|Front: in poor visibility or on a dark unlit road; rear fog light: only in poor visibility; wiring it to the brake lights is forbidden.
+1143|Which light in the dark and in tunnels
+1144|When to switch to dipped beam
+1145|Side lights when standing
+1146|Front fog lights
+1147|Dipped beam by day
+1148|Spotlight and searchlight
+1149|"Road train" sign
+1150|In the dark
+1151|Fog and special lights
+1152|To the oncoming vehicle
+1153|switching from main beam to dipped beam
+1154|front fog light
+1155|rear fog light
+1156|Front: in poor visibility and also on a dark unlit road (with main or dipped beam). Rear fog light: ONLY in poor visibility.
+1157|main beam
+1158|dipped beam
+1159|If the road is lit or an oncoming vehicle is 150 m away: DIPPED.
+1160|Which light do you switch on in a tunnel by day?
+1161|Main or dipped beam
+1162|Rule 134: whether or not the road is lit.
+1163|How far from an oncoming vehicle do you switch to dipped beam?
+1164|At least 150 metres
+1166|What do you do if you are dazzled?
+1167|I switch on hazard lights and slow to a stop without changing lane
+1168|Which lights are on when you stop in the dark in an unlit place?
+1169|Side lights
+1171|Which light is on by day on a motorcycle?
+1172|Dipped headlights
+1174|Which light is on by day on a towing vehicle?
+1175|When may you switch on the rear fog light?
+1177|When may a spotlight be used outside built-up areas?
+1178|When no vehicle is coming towards you
+1180|In the evening ALI left town and switched on the MAIN BEAM. A car came towards him: 150 METRES away he switched to DIPPED. The other driver did not dip his lights; Ali was DAZZLED, switched on the HAZARD LIGHTS and slowed without changing lane. Fog came down and he switched on the FOG LIGHTS. The next day he had the DIPPED BEAM on by day too, riding a MOTORCYCLE.
+1181|When to switch to dipped beam
+1182|When dipped beam is used by day
+1183|A DRIVER in the towed vehicle
+1184|There must be a driver at the wheel (unless a rigid coupling makes it follow the same track).
+1185|Flexible: 4–6 m, rigid: ≤ 4 m
+1186|This is the distance between the vehicles; a flexible coupling must be marked.
+1187|Carrying people is forbidden
+1188|In a towed bus or trolleybus and in the cargo bed of a towed lorry; with partial loading, in the cab and bed of the towed vehicle and in the bed of the towing vehicle.
+1189|Towing FORBIDDEN
+1190|Steering not working (except partial loading); 2 or more vehicles; total length over 20 m; no brakes and heavy; by motorcycle; on ice with a flexible coupling.
+1191|A driver at the wheel
+1192|No carrying of people
+1193|Length of the coupling
+1194|When towing is forbidden
+1195|Flexible coupling
+1196|distance between the vehicles
+1197|Rigid coupling
+1198|Total length
+1199|over 20 m including the coupling — forbidden
+1200|Mass of a vehicle without brakes
+1201|over half the mass of the towing vehicle — forbidden (if lighter — only rigid coupling or partial loading)
+1202|Speed
+1203|speed of the towing vehicle (rule 80)
+1204|flexible coupling
+1205|rigid coupling
+1206|Flexible: from 4 to 6 metres; FORBIDDEN on ice. Rigid: no more than 4 metres.
+1207|Distance between the vehicles with a flexible coupling?
+1208|4–6 metres
+1210|Distance with a rigid coupling?
+1211|No more than 4 metres
+1212|With which coupling is towing forbidden on an icy road?
+1214|How many vehicles may you tow at once?
+1215|Only one
+1216|Rule 145: two or more is forbidden.
+1217|How long may the whole towing combination be?
+1218|No more than 20 metres
+1219|How may you tow a vehicle whose steering does not work?
+1220|Only by partial loading
+1221|May passengers ride in a towed bus?
+1223|ALI's car broke down. His friend towed it with a ROPE (flexible coupling): 5 METRES between them, Ali sat AT THE WHEEL and a FLAG hung in the middle. The passengers moved to another car. The next day the road was ICY: they brought a RIGID coupling (UP TO 4 METRES), not a rope.
+1224|The distances for flexible and rigid couplings
+1225|When towing is forbidden

@@ -1,0 +1,557 @@
+0|Warning signs
+1|Warning signs tell drivers that they are approaching a dangerous section of road and require them to act to suit the conditions.
+2|Level crossing with a gate
+3|Level crossing without a gate
+4|Single-track railway
+5|Multi-track railway
+6|Signs 1.3.1. (single-track railway) and 1.3.2. (railway with two or more tracks) are placed before a level crossing that has no gate.
+7|Approach to a level crossing
+8|Gives an additional warning outside built-up areas that a level crossing is ahead.
+9|Crossing with a tram line
+10|Junction of equal roads
+11|Roundabout ahead
+12|Traffic lights
+13|Marks a junction, pedestrian crossing or road section controlled by traffic lights.
+14|Opening bridge
+15|An opening bridge or ferry crossing.
+16|Quayside
+17|Marks an exit onto the bank of a river or body of water.
+18|Dangerous bend
+19|Signs 1.11.1 (right) and 1.11.2 (left) mark a bend with a small radius or limited visibility.
+20|Dangerous bends
+21|Signs 1.12.1 (first bend to the right) and 1.12.2 (first bend to the left) mark a section of road with dangerous bends.
+22|Steep descent
+23|Steep climb
+24|Slippery road
+25|A section where the carriageway is very slippery.
+26|Uneven road
+27|Marks a section with an uneven carriageway (potholes, dips, an uneven joint between bridge and road, and the like).
+28|Loose stones
+29|Marks a section where gravel, stones and the like may fly out from under the wheels.
+30|Road narrows
+31|1.18.1 — narrows on both sides; 1.18.2 — narrows on the right; 1.18.3 — narrows on the left.
+32|Two-way traffic
+33|Marks the start of a road section (carriageway) with oncoming traffic.
+34|Pedestrian crossing
+35|Marks a pedestrian crossing shown by signs 5.16.1, 5.16.2, 5.48 and (or) markings 1.14.1 — 1.14.4, 1.29.1 — 1.29.3.
+36|Children
+37|Warns that children may run onto the carriageway near a children's institution (schools, children's holiday centres and the like).
+38|Crossing with a bicycle path
+39|Road works
+40|Cattle crossing
+41|Wild animals
+42|Low-flying birds
+43|Rodents and reptiles
+44|Falling stones
+45|Marks a section where rockslides, landslips and falling stones are possible.
+46|Side wind
+47|Low-flying aircraft
+48|Tunnel
+49|Marks a tunnel without artificial lighting or with limited visibility of its entrance.
+50|Other dangers
+51|Marks a section with dangers not covered by the other warning signs.
+52|Speed bump
+53|Warns that a section with an artificial bump is ahead. It is used to force vehicles to slow down.
+54|Direction of the bend
+55|Shows the direction of travel on a bend with a small radius and limited visibility, and the direction for going round road works.
+56|Shows the directions of travel at a T-junction or fork and the direction for going round road works.
+57|Traffic jam
+58|This sign, temporary or with a changing picture, is placed before the entrance to a road or junction where a jam has formed, at a point from which the road or junction can be bypassed.
+59|Box junction area
+60|Announces a junction marked with horizontal marking 1.30. If a jam ahead would force you to stop and block vehicles on the crossing road, you may not enter the junction; a driver who has already passed the stop line or sign 5.33 may not enter the intersection of the carriageways.
+61|Caution, controlled barrier
+62|This sign is placed before a controlled barrier and warns drivers that a barrier device is ahead.
+63|Area where pedestrians may walk on the shoulder
+64|Warning signs 1.1, 1.2, 1.5 — 1.32 are placed 50 — 100 metres before the dangerous place in built-up areas and 150 — 300 metres before it outside them. If necessary they may be placed at another distance shown on plate 7.1.1.
+65|If a descent and a climb follow one another, signs 1.13 and 1.14 may be placed directly before the descent and climb.
+66|Outside built-up areas signs 1.1, 1.2, 1.9, 1.10, 1.21 and 1.23 are repeated. The second sign is placed at least 50 metres before the start of the dangerous section.
+67|For short-term works on the carriageway, sign 1.23 may be placed 10 — 15 metres before the work site (without plate 7.1.1).
+68|Signs 1.3, 1.3.1 and 1.3.2 are placed directly before level crossings, at least 20 metres from the nearest rail.
+69|Priority signs
+70|Priority signs set the order of passage at junctions, intersections of carriageways and narrow sections of road.
+71|Main road
+72|Gives the right to go first at uncontrolled junctions.
+73|The sign is placed at the start of the main road and directly before junctions.
+74|End of main road
+75|Crossing with a minor road
+76|Minor road joins
+77|2.3.2 — joins from the right, 2.3.3 — joins from the left. Signs 2.3.1 — 2.3.3 are placed 50 — 100 metres before the intersection in built-up areas and 150 — 300 metres before it outside them.
+78|Give way!
+79|The driver must give way to vehicles on the road being crossed or, where plate 7.13 is present, on the main road.
+80|No passing without stopping
+81|It is forbidden to pass without stopping at the stop line or, if there is none, at the edge of the carriageway being crossed. The driver must give way to vehicles on the road being crossed or, where plate 7.13 is present, on the main road.
+82|This sign may be placed before a level crossing or quarantine post. The driver must then stop at the stop line or, if there is none, at the sign.
+83|Priority of oncoming traffic
+84|Entering a narrow section is forbidden if it would hinder oncoming traffic. The driver must give way to vehicles that are on the narrow section or approaching it from the other side.
+85|Priority over oncoming traffic
+86|Shows that the driver has priority over oncoming vehicles on a narrow section of road.
+87|Prohibitory signs
+88|Prohibitory signs introduce or cancel certain bans and restrictions on traffic.
+89|No entry
+90|Entry is forbidden to all vehicles.
+91|No vehicles
+92|Movement is forbidden to all vehicles.
+93|No motor vehicles
+94|No lorries
+95|Forbidden to lorries and vehicle combinations with a permissible maximum mass over 3.5 tonnes (if no mass is shown on the sign) or over the mass shown on the sign, and to tractors and self-propelled machines.
+96|Sign 3.4. does not apply to lorries with a slanting white stripe on the sides or lorries intended for carrying people.
+97|No motorcycles or electric motorcycles
+98|No scooters, mopeds or light powered two-wheelers
+99|No tractors
+100|Tractors and self-propelled machines are forbidden.
+101|No vehicles with trailers
+102|Forbidden to lorries and tractors with trailers of any type; towing motor vehicles is also forbidden.
+103|No animal-drawn vehicles
+104|Forbidden to carts (sledges), riders and pack animals, and to driving livestock (herds).
+105|No bicycles
+106|Bicycles and mopeds are forbidden.
+107|No pedestrians
+108|Weight limit
+109|Forbidden to vehicles and combinations whose actual total mass is greater than shown on the sign.
+110|Axle load limit
+111|Forbidden to vehicles whose actual load on any axle is greater than shown on the sign.
+112|Height limit
+113|Forbidden to vehicles whose overall height (loaded or not) is greater than shown on the sign.
+114|Width limit
+115|Forbidden to vehicles whose overall width (loaded or not) is greater than shown on the sign.
+116|Length limit
+117|Forbidden to vehicles (combinations) whose overall length (loaded or not) is greater than shown on the sign.
+118|Minimum distance
+119|Driving at a smaller following distance than shown on the sign is forbidden.
+120|Customs
+121|Passing customs (a checkpoint) without stopping is forbidden.
+122|Danger
+123|Further movement is forbidden to all vehicles without exception because of a road accident, breakdown, fire or other danger.
+124|Checkpoint
+125|Placed at temporary or permanent checkpoints where vehicles must be inspected.
+126|This sign may be placed together with sign 2.5.
+127|No right turn
+128|No left turn
+129|No U-turn
+130|No overtaking
+131|Overtaking is forbidden, except of a single vehicle moving slower than 40 km/h.
+132|End of no-overtaking zone
+133|No overtaking by lorries
+134|Lorries with a total mass over 3.5 tonnes may not overtake any vehicle (except a vehicle moving slower than 40 km/h, a tractor, a cart or a bicycle).
+135|End of no-overtaking zone for lorries
+136|Maximum speed limit
+137|Driving faster (km/h) than shown on the sign is forbidden.
+138|End of maximum speed limit zone
+139|No use of horn
+140|Using the horn is forbidden except to prevent a road accident.
+141|No stopping
+142|Stopping and parking are forbidden (except vehicles assigned to an officer on duty that have a blue or red, or blue and red, flashing beacon and are marked with special colour schemes and lettering).
+143|No parking
+144|Parking is forbidden (except vehicles assigned to an officer on duty that have a blue or red, or blue and red, flashing beacon and are marked with special colour schemes and lettering).
+145|No parking on odd days of the month
+146|(except vehicles assigned to an officer on duty that have a blue or red, or blue and red, flashing beacon and are marked with special colour schemes and lettering).
+147|No parking on even days of the month
+148|When signs 3.29 and 3.30 are used together on opposite sides of the carriageway, parking is allowed on both sides from 19:00 to 21:00 (changeover time).
+149|End of all restrictions
+150|End of a zone where several of signs 3.16, 3.20, 3.22, 3.24, 3.26 — 3.30 apply at once.
+151|No vehicles carrying dangerous goods
+152|No vehicles carrying explosive or highly flammable goods
+153|No personal mobility devices
+154|In the ecological zone, motor vehicles of the “medium” and “harmful” ecological categories are forbidden
+155|Sign 3.35 is placed 150 — 300 metres before the entrance to the ecological zone.
+156|Signs 3.1 — 3.3, 3.18.1, 3.18.2, 3.19, 3.27 do not apply to route vehicles; signs 3.2 — 3.8 do not apply to vehicles serving enterprises within the signs' zone, or to vehicles that serve or belong to people living or working there. In these cases vehicles must enter and leave the place at the nearest junction.
+157|Sign 3.27. does not apply to taxis while passengers get in or out (or luggage is loaded or unloaded);
+158|Drivers with a disability driving cars, motorcycles, electric motorcycles, mopeds, scooters or light powered two-wheelers marked with the “Disabled” sign under rule 176 may depart from signs 3.2, 3.3 and 3.28. With plate 7.18 they may stop within the zone of sign 3.27.
+159|Signs 3.28 — 3.30 do not apply to taxis with the meter running.
+160|Signs 3.18.1 and 3.18.2 apply to the intersection of carriageways before which they are placed.
+161|Signs 3.16, 3.20, 3.22, 3.24, 3.26 — 3.30 apply from where they stand to the nearest junction beyond them or, if there is none, to the end of the built-up area.
+162|These signs do not lose force at exits from adjacent territory or where the road crosses (meets) field, forest and other roads not meant for regular through traffic, if no matching signs stand before them.
+163|Sign 3.24 placed before a built-up area applies up to sign 5.22.
+164|The zone of a sign may be specified as follows:
+165|for signs 3.16 and 3.26 by plate 7.2.1;
+166|for signs 3.20, 3.22, 3.24 by signs 3.21, 3.23, 3.25 and plate 7.2.1;
+167|for sign 3.24 by placing another sign 3.24 with a different maximum speed;
+168|for signs 3.27 — 3.30 by repeating signs 3.27 — 3.30 with plate 7.2.3 at the end of their zone, or by using plate 7.2.2.
+169|Sign 3.27 may be used with marking 1.4 and sign 3.28 with marking 1.10; the length of the marking then sets the zone of the signs.
+170|Signs 3.10, 3.27 — 3.30 apply only to the side of the road on which they are placed.
+171|Mandatory signs
+172|Mandatory signs introduce or cancel a particular order of movement.
+173|Straight ahead
+174|Turn right
+175|Turn left
+176|Straight ahead or right
+177|Straight ahead or left
+178|Right or left
+179|Movement is allowed only in the directions of the arrows. Signs that allow a left turn also allow a U-turn. (Signs 4.1.1 — 4.1.6 may be used with arrows shaped to match the directions required at a given intersection).
+180|Signs 4.1.1 — 4.1.6 do not apply to route vehicles.
+181|Signs 4.1.1 — 4.1.6 apply to the intersection of carriageways before which they are placed.
+182|Sign 4.1.1 placed at the start of a road section applies up to the nearest junction. It does not forbid turning right into yards and other territory next to the road.
+183|Pass the obstacle on the left
+184|Pass the obstacle on the right
+185|Passing is allowed only on the side shown by the arrow.
+186|Pass the obstacle on the right or left
+187|Passing is allowed on either side.
+188|Roundabout
+189|Movement is allowed in the direction of the arrows.
+190|Cars only
+191|Allowed for cars, buses, motorcycles, mopeds, scooters, light powered two-wheelers, route vehicles and lorries with a permissible maximum mass up to 3.5 tonnes.
+192|This sign does not apply to vehicles belonging to people who live or work in its zone, or to vehicles serving them or enterprises there. In these cases vehicles must enter and leave the place at the nearest junction.
+193|Bicycle path
+194|Only bicycles and personal mobility devices are allowed. If there is no pavement or footpath, pedestrians may also use the bicycle path.
+195|Footpath
+196|Only pedestrians are allowed.
+197|Shared path for pedestrians, cyclists and personal mobility devices
+198|End of shared path for pedestrians, cyclists and personal mobility devices
+199|Path with separate lanes for pedestrians, cyclists and personal mobility devices
+200|A path for pedestrians and cyclists where their movement is separated by horizontal markings 1.1, 1.25 and 1.26, by construction or in another way.
+201|End of path with separate lanes for pedestrians, cyclists and personal mobility devices
+202|A path for pedestrians and cyclists where the movement of pedestrians, cyclists and personal mobility devices is separated by horizontal markings 1.1, 1.25 and 1.26, by construction or in another way.
+203|Minimum speed
+204|Movement is allowed only at the speed shown on the sign or faster (km/h).
+205|End of minimum speed road
+206|Direction for vehicles carrying dangerous goods
+207|Vehicles with the “Dangerous load” sign may move in the directions shown: 4.9.1 — straight ahead, 4.9.2 — left, 4.9.3 — right.
+208|Information signs
+209|Information signs introduce or cancel certain traffic regimes and show where built-up areas and other places are.
+210|Motorway
+211|A road where the motorway section of the Road Traffic Rules applies.
+212|End of motorway
+213|Road for motor vehicles
+214|A road intended only for cars, buses, motorcycles, electric motorcycles, mopeds, scooters and light powered two-wheelers.
+215|End of road for motor vehicles
+216|One-way road
+217|A road or carriageway on which vehicles move in one direction across the whole width.
+218|End of one-way road
+219|Exit onto a one-way road
+220|Exit onto a road or carriageway with one-way traffic.
+221|Directions by lane
+222|The number of lanes and the directions allowed from each. Other directions are forbidden.
+223|Direction for the lane
+224|The direction allowed from the lane. Other directions are forbidden.
+225|Signs 5.8.1 and 5.8.2 that allow a left turn from the far left lane also allow a U-turn from that lane.
+226|Signs 5.8.1 and 5.8.2 placed before a junction apply to the whole junction unless other signs of this group are present.
+227|Start of lane
+228|The start of a deceleration lane or an extra uphill lane.
+229|If the sign also shows sign 4.7 “Minimum speed”, a driver whose vehicle cannot reach the speed shown must move from the main lane into the extra lane.
+230|The start of the middle-lane section meant for traffic in this direction on a three-lane road.
+231|End of lane
+232|The end of an extra uphill lane or acceleration lane.
+233|The end of the middle-lane section meant for traffic in this direction on a three-lane road.
+234|Direction of traffic by lane
+235|If sign 5.8.7 shows a sign banning a type of vehicle, that type may not use the lane concerned.
+236|Signs 5.8.7 and 5.8.8 may also be used on roads with four or more lanes, according to the number of directions. Signs 5.8.7, 5.8.8 with changing pictures may be used to organise reversible traffic.
+237|Lane for route vehicles
+238|A lane for route vehicles moving in the same direction as the traffic flow.
+239|The sign applies to the lane above which it is placed. A sign on the right of the road applies to the right lane.
+240|Road with a lane for route vehicles
+241|A lane set aside for route vehicles moving against the general flow.
+242|Exit onto a road with a lane for route vehicles
+243|End of road with a lane for route vehicles
+244|U-turn place
+245|Turning left is forbidden.
+246|U-turn zone
+247|Shows the length of the U-turn zone. Turning left is forbidden.
+248|Bus and (or) trolleybus stop
+249|Tram stop
+250|Taxi rank
+251|Parking place
+252|Paid parking place
+253|Above-ground car park
+254|Underground car park
+255|Car park with electric charging
+256|If there is no marking 1.14.1-1.14.2 at the crossing, sign 5.16.2 is placed to the right of the road at the near edge of the crossing and sign 5.16.1 to the left at its far edge.
+257|Pedestrian underpass
+258|Pedestrian footbridge
+259|Recommended speed
+260|Shows the recommended speed on this section of road. The sign applies up to the nearest junction. When sign 5.18 is used with a warning sign, its zone is set by the length of the dangerous section. It must be placed on streets and roads that have sign 5.48.
+261|Dead end
+262|Shows that the road has no way through in the direction shown.
+263|Advance direction sign
+264|Shows the direction to the built-up areas and other places named. It may carry sign 5.29.1 and symbols for a motorway, airport and others. Sign 5.20.1 may also carry other signs informing about traffic arrangements. The lower part of sign 5.20.1 shows the distance from the sign to the junction. Sign 5.20.1 is also used to show the way round road sections with one of prohibitory signs 3.11 — 3.15.
+265|Traffic diagram
+266|Shows the route when some directions are forbidden at a junction, or the directions allowed at a complex junction.
+267|Turn or U-turn arrow at a grade-separated junction
+268|Used where roads cross at different levels to show how vehicles turn and make U-turns through an underpass or over a flyover.
+269|Service area
+270|Direction arrow
+271|Direction arrows
+272|Shows the directions to the places named. It may show the distance (km) to them and symbols for motorways, airports and others.
+273|Start of built-up area
+274|Shows the name and start of a place where the requirements of the Rules for built-up areas apply.
+275|End of built-up area
+276|Shows the place where the requirements of the Rules for built-up areas stop applying.
+277|Shows the name and start of a place where the requirements of the Rules for built-up areas do not apply.
+278|Shows the end of a place marked with sign 5.24.
+279|Place name
+280|Shows the names of places other than built-up areas (river, lake, pass, sight and others).
+281|Distance sign
+282|Shows the distance (km) to built-up areas along the route.
+283|Kilometre post
+284|Shows the distance (km) to the start or end of the road.
+285|Road number
+286|5.29.1 — the number given to the road, 5.29.2 — the road number and direction.
+287|Route for lorries
+288|Shows the recommended route for lorries, tractors and self-propelled machines if one of the directions at the junction is closed to them.
+289|Detour diagram
+290|A diagram of the way round a section temporarily closed to traffic.
+291|Detour direction
+292|Shows the way round a section temporarily closed to traffic.
+293|Stop line
+294|Shows where vehicles stop at a prohibiting signal of the traffic light (controller).
+295|Advance sign for moving to another carriageway
+296|Shows the way round a closed section on a road with a dividing strip, or the way back to the right-hand carriageway.
+297|Reversible traffic
+298|Shows the start of a section where the direction of one or more lanes may change to the opposite.
+299|End of reversible traffic
+300|Exit onto a road with reversible traffic
+301|Residential zone
+302|A road where the residential zone section of the Road Traffic Rules applies.
+303|End of residential zone
+304|Emergency escape lane
+305|A road used in the cases given in rule 128 of these Rules.
+306|Photo and video recording
+307|Shows that electronic devices monitor drivers' compliance with the Rules. The sign is placed where compliance is monitored by fixed electronic devices.
+308|Right turn on red
+309|If sign 5.42 is fitted to the right of the red signal of a traffic light, drivers may turn right while the prohibiting signal is on, taking every safety measure. They must give way to pedestrians and other vehicles moving in their direction and crossing the street they are turning into.
+310|Radar
+311|Shows that radars monitor drivers' compliance with the speed limit.
+312|This sign is placed no less than 250 metres and no more than 500 metres before places where fixed radars monitor speed.
+313|It may also be placed on streets and roads where regions, districts and cities begin, to warn drivers that mobile radars monitor speed.
+314|Lane for cyclists and personal mobility devices
+315|End of lane for cyclists and personal mobility devices
+316|School
+317|Placed near schools and preschools.
+318|Direction sign for tourist sites
+319|Shows the directions to tourist sites. It may show the distance (km) to them and symbols for railway stations, airports and other tourist sites.
+320|Tourist sites
+321|Tourist information centre
+322|Outside built-up areas, green or blue on signs 5.20.1, 5.20.2, 5.21.1 and 5.21.2 means that the place or site named is reached by a motorway or another road.
+323|White means that the site named is in this built-up area.
+324|In a built-up area, green or blue on signs 5.20.1, 5.20.2, 5.21.1 and 5.21.2 means that the place or site named is reached by a motorway or another road after leaving this built-up area; white means that the site is in this built-up area.
+325|Raised pedestrian crossing
+326|Used together with signs 5.16.1-5.16.2.
+327|Service signs
+328|Service signs show where the facilities concerned are.
+329|First-aid station
+330|Hospital
+331|Filling station
+332|Multi-fuel filling station
+333|Electric vehicle charging station
+334|Vehicle repair
+335|Car wash
+336|Telephone
+337|Food
+338|Drinking water
+339|Hotel or motel
+340|Campsite
+341|Rest area
+342|Traffic police post
+343|Road haulier checkpoint
+344|Toilet
+345|Waste collection point
+346|Bathing place
+347|Police station
+348|Radio communication
+349|Mosque
+350|Church
+351|Place of worship
+352|Railway station
+353|Airport
+354|Market
+355|Tourism information centre
+356|Nature reserve
+357|Viewpoint
+358|Architectural monument
+359|Additional information signs
+360|Additional information signs specify or limit the effect of the signs they are used with.
+361|Distance to object
+362|Shows the distance from the sign to the dangerous place, the place where a restriction begins, or a particular place ahead.
+363|If sign 2.5. stands before a junction outside a built-up area, the plate is placed with sign 2.4. and shows the distance to the junction.
+364|Shows the distance to a place located off the road.
+365|Zone of effect
+366|Shows the length of the dangerous section marked by warning signs, or the zone of prohibitory and information signs.
+367|7.2.2 — shows the zone in which prohibitory signs 3.27 — 3.30 apply.
+368|7.2.3 — shows the end of the zone of prohibitory signs 3.27 — 3.30.
+369|7.2.4 — tells drivers that they are within the zone of signs 3.27 — 3.30.
+370|7.2.5, 7.2.6 — show the direction and zone of signs 3.27 — 3.30 when stopping or parking is forbidden along one side of a square, building front and the like.
+371|Directions of effect
+372|Shows the direction in which signs placed before a junction apply, or the direction to places right by the road.
+373|Type of vehicle
+374|Shows the types of vehicle to which the sign applies.
+375|With plate 7.4.1 the sign applies to goods vehicles, including those with trailers, over 3.5 tonnes total mass; with 7.4.3 to cars; with 7.4.9 to electric vehicles; with 7.4.10 to taxis, and also to goods vehicles up to 3.5 tonnes total mass.
+376|Saturdays, Sundays and holidays
+377|Working days
+378|Days of the week
+379|Shows on which days of the week the sign applies.
+380|Time of effect
+381|Shows at what time of day the sign applies.
+382|Shows on which day of the week and at what hours the sign applies.
+383|Way of parking the vehicle
+384|7.6.1 shows how vehicles of all types are placed for parking on the carriageway by the pavement; 7.6.2 — 7.6.9 show how cars, motorcycles, mopeds, scooters and light powered two-wheelers are placed at a parking place by the pavement.
+385|Parking with the engine off
+386|Shows that at a parking place marked with sign 5.15 vehicles may park only with the engine off.
+387|Paid services
+388|Shows that services are provided for payment.
+389|Parking time limited
+390|Shows the longest time vehicles may stay at a parking place with sign 5.15.
+391|Vehicle inspection place
+392|Shows that areas marked with sign 5.15 or 6.11 have a ramp or inspection pit.
+393|Permissible maximum mass limited
+394|Shows that the sign applies only to vehicles whose permissible maximum mass is greater than shown on the plate.
+395|Dangerous shoulder
+396|Warns that driving onto the shoulder is dangerous because of road works. Used with sign 1.23.
+397|Direction of the main road
+398|Shows the direction of the main road at a junction.
+399|Traffic lane
+400|Shows the lane to which the sign or traffic light applies.
+401|Blind pedestrians
+402|Used with signs 1.20, 5.16.1, 5.16.2 and with traffic lights; warns that blind pedestrians may use the crossing.
+403|Wet surface
+404|Shows that the sign applies when the carriageway is wet.
+405|Disabled persons
+406|Used with sign 5.15. Shows that the parking place (or part of it) is reserved for vehicles with the “Disabled” sign under rule 176 of these Rules.
+407|Except disabled persons
+408|The signs do not apply to vehicles with the “Disabled” sign under rule 175 of these Rules.
+409|Shows that special automated photo and video devices record the actions of road users. Used with warning, priority, prohibitory, mandatory and information signs.
+410|Class of dangerous goods
+411|Shows the number of the class (classes) of dangerous goods.
+412|Tow truck in operation
+413|Shows that vehicles stopped within the zone of signs 3.27 — 3.30 will be towed away.
+414|Obstacle
+415|Placed so that drivers can see an obstacle from afar. Used together with signs 4.2.1 — 4.2.3.
+416|Pass in turn
+417|Vehicle number plate
+418|Service vehicles only
+419|Artificial bump
+420|Plates are placed directly under the sign they are used with. Plates 7.2.2 — 7.2.4, 7.13 are placed at the side of signs that hang above the carriageway, shoulder or pavement.
+421|Temporary road signs
+422|If temporary (on a portable stand) and permanent signs contradict each other, drivers must follow the temporary ones.
+423|Signs 1.8, 1.15, 1.16, 1.31, 1.17, 1.18.1 — 1.18.3, 1.21, 1.30, 2.6, 2.7, 3.1, 3.2, 3.11 — 3.16, 3.18.1 — 3.18.25 may be used as temporary signs. Temporary signs are yellow.
+424|Traffic lights
+425|Vehicle traffic lights
+426|The following vehicle traffic lights are used:
+427|with signals placed vertically;
+428|with signals placed horizontally;
+429|with an extra section;
+430|controlling movement in certain directions;
+431|reversible;
+432|controlling trams and other route vehicles;
+433|controlling traffic at level crossings;
+434|marking uncontrolled junctions and pedestrian crossings;
+435|controlling traffic at enterprises, organisations and places where the carriageway narrows.
+436|with signals placed vertically
+437|with signals placed horizontally
+438|with an extra section
+439|controlling movement in certain directions
+440|reversible
+441|controlling trams and other route vehicles
+442|controlling traffic at level crossings
+443|marking uncontrolled junctions and pedestrian crossings
+444|controlling traffic at enterprises, organisations and places where the carriageway narrows
+445|Pedestrian traffic lights
+446|The following pedestrian traffic lights are used:
+447|with vertical signals;
+448|with sound signals;
+449|operated by hand;
+450|controlling pedestrian movement;
+451|Pedestrian light controlled by an electronic display;
+452|with vertical signals
+453|with sound signals
+454|operated by hand
+455|controlling pedestrian movement
+456|Pedestrian light controlled by an electronic display
+457|Traffic lights for cyclists
+458|Traffic light for cyclists
+459|Electronic road signs
+460|Electronic road signs installed in the established way have the same force as ordinary road signs.
+461|Electronic road signs installed in the established way have the same force as ordinary road signs
+462|Identification signs of vehicles
+463|Identification signs fitted to vehicles under rule 176 of the Rules.
+464|Road train
+465|on lorries and wheeled tractors (1.4 tonnes and over) with trailers, and on articulated buses and trolleybuses — three orange lamps in a row across the middle of the front of the cab roof, 150 to 300 millimetres apart, or an illuminated yellow triangle with sides of 250 millimetres
+466|Transport of a group of children
+467|for organised transport of a group of children — a yellow square with a red border and the children symbol from sign 1.21, at the front and rear of the vehicle. The sides of the square are 250 — 300 millimetres, and the border is 1/10 of the side
+468|Deaf driver
+469|at the front and rear of a vehicle driven by a deaf or deaf-mute driver — a yellow circle 160 millimetres in diameter with three black dots 40 millimetres in diameter at the corners of an imaginary equilateral triangle pointing down
+470|Motor vehicle for driving training
+471|at the front and rear of training vehicles — a white equilateral triangle pointing up, with a red border and sides of 200 to 300 millimetres, with a black letter “O'” inside. The border is 1/10 of the side
+472|Speed limited
+473|on motor vehicles that carry a group of children in an organised way, or heavy, dangerous or oversized loads, or whose top speed by technical specification is below the speed set in rules 78, 79 and 80 — a reduced colour image of sign 3.24 “Maximum speed limit” on the left of the rear of the body. The sign is at least 160 millimetres in diameter, and the border is 1/10 of the diameter
+474|Dangerous load
+475|at the front and rear of a vehicle carrying dangerous goods — a rectangle of 690 x 300 millimetres whose right part of 400 x 300 millimetres is orange, and whose left part is white with a black border (15 millimetres wide) and symbols showing the dangerous property of the load (Annex 4 to these Rules)
+476|Oversized load
+477|a square of 400 x 400 millimetres with alternating red and white diagonal stripes 50 millimetres wide and a reflective surface
+478|Long vehicle
+479|at the rear of vehicles over 20 metres long with or without a load, and of road trains with two or more trailers — a yellow reflective rectangle of 1200x200 millimetres with a red border 40 millimetres wide.
+480|Emergency stop
+481|a triangular sign that meets the state standard
+482|Doctor
+483|at the front and rear of vehicles driven by doctors — a blue square with sides of 140 millimetres, with a white circle 125 millimetres in diameter inside and a red cross on it, 90 millimetres high with lines 25 millimetres wide
+484|Person with a disability
+485|at the front and rear of vehicles driven by a person with a first- or second-group disability, or carrying persons or children with disabilities — a yellow square with sides of 150 millimetres and the symbol of sign 7.17 in black
+486|Novice driver
+487|“Not enough driving experience”: at the rear of motor vehicles (except tractors, self-propelled machines, motorcycles, electric motorcycles, mopeds, scooters and light powered two-wheelers) whose drivers have less than 2 years' experience — a yellow square with sides of 150 millimetres and a black “!” 110 millimetres high.
+488|Horizontal markings
+489|Lines, arrows, words and other marks on the carriageway set the order and regime of traffic.
+490|Road markings may be permanent or temporary.
+491|Where markings cannot be seen (snow, mud and so on), road signs with the matching meaning must be installed on that section.
+492|Horizontal markings are white (1.4, 1.10 and 1.17 are yellow); marking 1.24 is a yellow image of a person with a disability on a blue base of 2x2 metres.
+493|Markings at pedestrian crossings may be white, or white combined with other colours.
+494|separates opposite traffic flows; marks lane borders in dangerous places and the border of a cyclists' lane; marks the border of a part of the road that may not be entered; marks the borders of parking places and the edge of the carriageway on roads that are not motorways;
+495|wide solid line
+496|marks the edge of the carriageway on motorways.
+497|separates opposite traffic flows on roads with four or more lanes;
+498|marks a place where stopping is forbidden. Used alone or with sign 3.27 “No stopping” and drawn at the edge of the carriageway or along the top of the kerb (except vehicles assigned to an officer on duty that have a blue or red, or blue and red, flashing beacon and are marked with special colour schemes and lettering).
+499|separates opposite traffic flows on roads with two or three lanes; marks lane borders where two or more lanes go the same way, and the border between a traffic lane and a bicycle lane in the same direction;
+500|approach line — a broken line whose strokes are three times as long as the gaps
+501|warns that line 1.1 or 1.11 separating flows in opposite directions or the same direction is ahead;
+502|broken line with short strokes and gaps of equal length
+503|marks traffic lanes within a junction;
+504|wide broken line
+505|marks the border between an acceleration or deceleration lane and the main lane of the carriageway (at junctions, grade-separated crossings, bus stops and so on);
+506|marks the borders of lanes with reversible traffic; separates opposite flows on roads with reversible traffic (when the reversible light is off);
+507|marks a place where parking is forbidden; used alone or with sign 3.28 and drawn at the edge of the carriageway or along the top of the kerb (except vehicles assigned to an officer on duty that have a blue or red, or blue and red, flashing beacon and are marked with special colour schemes and lettering).
+508|separates flows in the same or opposite directions on sections where changing lane is allowed from one side only; at U-turn places, entrances to parking areas and the like it shows that movement is allowed in one direction only;
+509|stop line
+510|shows where the driver must stop at sign 2.5 or at a prohibiting signal of the traffic light (controller);
+511|shows where the driver should stop when necessary to give way to vehicles on the crossing road;
+512|white “zebra”
+513|marks a pedestrian crossing.
+514|white-and-yellow “zebra”
+515|marks a pedestrian crossing;
+516|the arrows of the marking show the direction in which pedestrians move;
+517|white-and-red marking for a pedestrian crossing near schools and preschools;
+518|marks the place where a bicycle path crosses the road;
+519|marks guiding islands where traffic flows split or merge;
+520|marks stops of route vehicles and taxi ranks;
+521|shows the directions allowed from each lane at a junction. Used alone or with signs 5.8.1, 5.8.2; a marking with a dead-end image shows that turning into the nearest side carriageway is forbidden; an arrow that allows a left turn from the far left lane also allows a U-turn from it;
+522|warns that the carriageway is about to narrow (fewer lanes in this direction) or that line 1.1 or 1.11 separating opposite flows is ahead. In the first case it may be used with signs 1.18.1 — 1.18.3;
+523|warns the driver that line 1.13 is ahead;
+524|“STOP” marking
+525|used with sign 2.5, warns the driver that line 1.12 is ahead;
+526|shows the number of the road (route);
+527|marks a lane for route vehicles only.
+528|a parking place for vehicles of persons with disabilities;
+529|marks a footpath or the pedestrian side of a path shared by pedestrians and cyclists;
+530|marks a bicycle path or a lane for bicycles;
+531|marking that repeats warning signs;
+532|marking that repeats prohibitory signs;
+533|marks an artificial bump;
+534|artificial bump (marks a raised pedestrian crossing)
+535|artificial bump (marks a raised “3D” pedestrian crossing on motor roads)
+536|“3D” pedestrian crossing on motor roads
+537|drawn near schools because pupils may run onto the carriageway;
+538|“Rumble strips” of thermoplastic may be used outside built-up areas at dangerous bends with fast traffic, and on the approach to pedestrian crossings in built-up areas, to keep drivers alert;
+539|announces a box junction area. If a jam ahead would force you to stop and block vehicles on the crossing road, you may not enter the junction; a driver who has already passed the stop line or sign 5.33 may not enter the intersection of the carriageways;
+540|Crossing lines 1.1 and 1.3 is forbidden, except line 1.1 used to mark the edge of the carriageway.
+541|Lines 1.2, 1.5 — 1.8 may be crossed from either side.
+542|Where there are no reversible lights, or they are off, line 1.9 may be crossed only if it is on the driver's right.
+543|When the reversible light is on, line 1.9 separating lanes in the same direction may be crossed from either side. When it goes off, drivers must at once move to the right of line 1.9.
+544|When the reversible light is off, crossing line 1.9 that separates opposite flows is forbidden.
+545|Line 1.11 may be crossed from the broken side; from the solid side only when finishing overtaking or going round.
+546|If road signs, including temporary ones, contradict horizontal markings, or the markings are hard to make out, drivers must follow the signs.
+547|If temporary markings contradict permanent ones, drivers must follow the temporary ones.
+548|Vertical markings
+549|Vertical markings are a set of alternating black-and-white (yellow-and-black, red-and-white) stripes on the surfaces of road structures and equipment. They show their dimensions and help drivers judge distance by eye.
+550|marks vertical elements of road structures that endanger moving vehicles (bridges, overpasses and flyovers, pillars and so on);
+551|marks the lower edge of tunnels, bridges, overpasses and flyovers;
+552|marks round posts on dividing strips or refuge islands;
+553|marks guide posts, concrete or reinforced concrete posts, barrier supports and so on;
+554|marks the side surfaces of road barriers at small-radius bends, steep descents and other dangerous places;
+555|marks the side surfaces of barriers in other places;
+556|marks kerbs in dangerous places and raised refuge islands.

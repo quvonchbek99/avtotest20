@@ -1,0 +1,579 @@
+0|The Rules are THE SAME across all of Uzbekistan
+1|One traffic order: the same rules apply everywhere.
+2|Traffic keeps to the RIGHT
+3|On the roads of Uzbekistan vehicles drive on the right-hand side.
+4|You must KNOW and FOLLOW
+5|The law, the Rules, traffic lights, signs, markings and the traffic controller's directions must be obeyed without question.
+6|Do not create OBSTRUCTIONS or DANGER
+7|Damaging the road, removing signs without permission or placing obstacles is forbidden. Whoever creates an obstruction clears it quickly, or warns others and reports it to the police.
+8|Break the rules and you ANSWER for it
+9|Anyone who breaks the rules is liable under the law.
+10|Rule 6 is the glossary of KEY TERMS
+11|All later topics rest on these terms. If you do not know the term, you will not understand the question.
+12|What the Rules establish
+13|Driving on the right
+14|Duty to know and follow
+15|Obstruction and danger are forbidden
+16|Liability
+17|The road and its parts
+18|Junctions, crossings and paths
+19|Vehicles
+20|Two-wheelers: from bicycle to motorcycle
+21|People on the road
+22|Movement and manoeuvres
+23|Danger, accidents and conditions
+24|Mass and traffic organisation
+25|forcing someone else to swerve or brake sharply
+26|a high-speed road marked with sign 5.1, with separated directions and no level crossings
+27|tractor vehicle + trailer (semi-trailer) together
+28|a raised strip between opposing carriageways; driving and stopping on it is forbidden
+29|a load-carrying device without an engine, moved by a horse or by human power
+30|a paved road, one with signs 2.1, 2.3.1–2.3.3, 5.1, or any road in relation to an exit from a yard
+31|the area bounded by signs 5.22–5.25
+32|8 or more children in a bus
+33|moved by muscle power; if it has a motor — ≤ 0.25 kW and ≤ 25 km/h
+34|a person riding a bicycle
+35|a signposted bicycle road separated from the carriageway and pavement
+36|a lane for bicycles separated by markings
+37|internal combustion engine + electric motor
+38|rain, snow, fog, twilight — visibility under 300 m
+39|a yard, block, car park or filling station by the road; whoever leaves it gives way to everyone
+40|the right to go first
+41|electric scooter, Segway, monowheel and the like
+42|the whole strip of land equipped for vehicles and pedestrians
+43|a person in a vehicle (other than the driver), or getting in or out
+44|the requirement to wait and not force the one with priority to change direction or speed
+45|the edge next to the carriageway, with a different surface or separated by line 1.1
+46|with a set route and stops: bus, tram, trolleybus, fixed-route taxi
+47|an incident in traffic in which people were hurt or property was damaged (road accident)
+48|the relations between participants on the road
+49|a driver, passenger or pedestrian
+50|measures to manage traffic and keep it safe
+51|signs, traffic lights, markings, barriers, boom gates and other devices
+52|the degree of protection from road accidents
+53|work to prevent the causes of road accidents
+54|≤ 25 km/h; up to 25 cm³ or ≤ 0.25 kW
+55|a place where the road cannot be seen because of a bend, a rise, trees or buildings
+56|stopping because of a breakdown or danger; it is not a violation
+57|any vehicle with an engine, including a tractor
+58|25–50 cm³ and 25–50 km/h
+59|≥ 50 cm³ and ≥ 50 km/h
+60|signals given before turning or stopping
+61|a person outside a vehicle who is not working on the road; someone pushing a bicycle is also a pedestrian
+62|with signs 4.6.1–4.6.6, for pedestrians and bicycles together or separately
+63|a road signposted for pedestrians only; vehicles are forbidden
+64|a group of people walking together in one direction (rule 16)
+65|a place marked with signs 5.16.1, 5.16.2, 5.48 or markings 1.14, 1.29
+66|a parking place used for a fee
+67|a lane whose direction changes — reversible traffic light, line 1.9
+68|the greatest mass set by the manufacturer (with load and people)
+69|0.25–4 kW, electric, 25–50 km/h
+70|from the end of evening twilight to the start of morning twilight
+71|an authorised officer who directs traffic with gestures; wears a uniform or a distinctive sign
+72|a person licensed to carry passengers or goods for payment
+73|the place where a road crosses a railway at the same level
+74|a vehicle with a blue or red beacon and special colouring
+75|has no engine and moves coupled to a motor vehicle
+76|a device for carrying people or goods
+77|the person who holds the right of ownership
+78|3 or more vehicles with headlights on, following a vehicle with a beacon
+79|a place, building or area for keeping vehicles
+80|a path for pedestrians next to the carriageway
+81|a motionless object on the carriageway; a vehicle in a jam is not an obstacle
+82|standing for MORE THAN 10 minutes (except for letting people out or unloading)
+83|standing for UP TO 10 minutes
+84|a violation recorded by a camera
+85|any factor that threatens safety
+86|goods that can explode, burn or poison
+87|the place where pedestrians wait while crossing; drivers pass it on the right
+88|a vehicle registered abroad and brought in temporarily
+89|the place where roads cross at the same level; an exit from a yard is not a junction
+90|moves only on an electric motor
+91|≥ 4 kW and ≥ 50 km/h
+92|parks and green areas for recreation
+93|driving faster than a vehicle going the same way
+94|a hand-held device for putting out fire
+95|moving to another lane while keeping your direction
+96|the part used by trackless vehicles
+97|the area where carriageways cross
+98|passing by MOVING INTO the oncoming lane and RETURNING to your own
+99|the person controlling a vehicle; during training, the instructor; a rider on an animal is also a driver
+100|a lengthwise strip that fits one row of vehicles
+101|if you continue at the same speed in the same direction, an accident may happen
+102|the mass right now: with load, driver and passengers
+103|Bicycle
+104|motor ≤ 0.25 kW
+105|≤ 25 km/h
+106|Light powered two-wheeler
+107|up to 25 cm³ or ≤ 0.25 kW
+108|Moped
+109|25 – 50 cm³
+110|25 – 50 km/h
+111|Scooter (electric)
+112|0.25 – 4 kW
+113|Motorcycle
+114|≥ 50 cm³
+115|≥ 50 km/h
+116|Electric motorcycle
+117|≥ 4 kW
+118|Insufficient visibility
+119|visibility under 300 metres
+120|10 minutes
+121|Stopping ↔ Parking
+122|up to 10 — stopping, over 10 — parking
+123|8 children
+124|Organised transport of a group of children
+125|3 vehicles
+126|Organised convoy of vehicles
+127|3 or more behind a vehicle with a beacon
+128|Motorway sign
+129|it is also a main road
+130|Built-up area signs
+131|entry and exit
+132|Line separating the shoulder
+133|Reversible traffic line
+134|together with signs 5.35 – 5.37
+135|25 and 50 are the two "borders". Up to 25: bicycle and light powered two-wheeler; 25 to 50: moped and scooter; above 50: motorcycle and electric motorcycle.
+136|The difference is TIME: up to 10 minutes is stopping, over 10 minutes is parking. Waiting to let people out or to unload does not count as parking, however long it takes.
+137|Passing simply means going faster. Overtaking means MOVING OUT into the oncoming lane and RETURNING to your own.
+138|A forced stop is caused by a breakdown, the load, your condition, an obstacle or the weather. It is a last resort, not a violation.
+139|Permissible mass is the GREATEST mass set by the manufacturer. Actual mass is what it weighs now.
+140|A pavement is NEXT TO the carriageway. A footpath is a SEPARATE path with a sign.
+141|Priority is the RIGHT to go first. Giving way is the REQUIREMENT not to hinder whoever has priority.
+142|Danger is any threat. A traffic hazard means that continuing at the same speed would cause an accident.
+143|An exit from a yard or filling station is NOT a junction: whoever comes out gives way to everyone.
+144|Electric car: electricity ONLY. Hybrid: a petrol engine AND an electric motor.
+145|Riding a bicycle makes you a cyclist. Walking beside it makes you a PEDESTRIAN.
+146|In the morning ALI drove out of his yard (ADJACENT TERRITORY) and GAVE WAY to everyone. On the MAIN ROAD he kept to the right-hand LANE. Ahead a BUS (route transport) stood at a stop, so Ali CHANGED LANE and passed it. Fog came down: VISIBILITY under 300 metres, so this is INSUFFICIENT VISIBILITY. At the JUNCTION a TRAFFIC CONTROLLER raised his hand and Ali STOPPED. On the PEDESTRIAN CROSSING a boy was PUSHING a bicycle: he is a PEDESTRIAN. By the shop Ali stood for 5 minutes: that is STOPPING; at home he left the car until morning: that is PARKING.
+147|The difference between stopping and parking
+148|What overtaking is
+149|How to tell a moped from a motorcycle
+150|Who counts as a pedestrian
+151|DOCUMENTS with you
+152|Driving licence, registration certificate, insurance policy. If you have an ID card or biometric passport, the inspector checks the rest on a tablet.
+153|CATEGORY must match the vehicle
+154|A1, A, B, C, D and, with a trailer, BE, CE, DE. You may drive only what is on your licence.
+155|SEAT BELT and HELMET
+156|The driver and front passenger wear belts. On a motorcycle, moped or scooter you wear a fastened helmet.
+157|DRUNK, PHONE, FAULTY VEHICLE: forbidden
+158|It is forbidden to drive drunk or tired, with a phone in your hand, or with faulty brakes or steering.
+159|Electric scooter: from age 14
+160|Personal mobility device: up to 10 km/h on the pavement, up to 20 km/h at the road edge; pedestrians always have priority.
+161|ACCIDENT: STOP — HELP — REPORT
+162|Stop, switch on hazard lights and place the triangle, help the injured, report to the police, note the witnesses.
+163|Carrying documents
+164|Driving licence categories
+165|Seat belt and helmet
+166|Foreign drivers
+167|Driver's duties
+168|What drivers must not do
+169|What to do in an accident
+170|Settling it with a notice
+171|Personal mobility devices: prohibitions
+172|Personal mobility devices: how to ride
+173|Moving together with pedestrians
+174|Documents and categories
+175|Belt and helmet
+176|Duties and prohibitions
+177|Personal mobility devices
+178|Road accident
+179|Three numbers decide the category: 3,500 kg, 8 seats, and 750 kg for the trailer.
+180|moped, scooter, light powered two-wheeler
+181|motorcycle, electric motorcycle
+182|≤ 3,500 kg and ≤ 8 seats
+183|heavier than 3,500 kg
+184|more than 8 seats besides the driver
+185|BE · CE · DE
+186|trailer heavier than 750 kg; DE also covers articulated buses
+187|12 years
+188|Child in the back seat
+189|under 12 may ride without a belt (per rule 159)
+190|Personal mobility device
+191|under 14 it is forbidden to ride on the road
+193|On pavements and paths
+194|speed of a personal mobility device
+196|Along the right edge of the road
+197|speed of a personal mobility device where there is no pavement
+198|Overhanging load
+199|a load sticking out more than 0.5 m is forbidden on a personal mobility device
+200|Category B
+201|Category C
+202|Up to 3,500 kg — B, heavier — C.
+203|Category D
+204|Up to 8 seats besides the driver — B, more than 8 — D.
+205|trailer up to 750 kg
+206|trailer heavier than 750 kg
+207|For a trailer up to 750 kg the ordinary category (B, C, D) is enough; a heavier one needs BE, CE, DE.
+208|phone in hand
+209|through an earpiece
+210|Talking with the phone in your hand is forbidden; an earpiece or hands-free device is allowed.
+211|on the pavement 10 km/h
+212|at the road edge 20 km/h
+213|Scooter: up to 10 on pavements and paths; where there are none, up to 20 along the right edge of the road.
+214|Which category do you need for a motorcycle?
+215|A — motorcycle and electric motorcycle; A1 — moped, scooter, light powered two-wheeler.
+216|Which category do you need for a moped or scooter?
+217|A1 — moped, scooter and light powered two-wheeler.
+218|A vehicle with a permissible maximum mass over 3,500 kg — which category?
+219|B — up to 3,500 kg, C — heavier.
+220|A bus with more than 8 seats besides the driver — which category?
+221|D — carrying passengers, more than 8 seats.
+222|Which category do you need for an articulated bus?
+223|DE
+224|DE — category D with a trailer over 750 kg, and articulated buses.
+225|Who may ride without a seat belt?
+226|A child under 12 in the back, a pregnant woman, an instructor, staff in a special-service vehicle
+227|Rule 9: these, and patients with a medical certificate.
+228|How may you use a phone while driving?
+229|Only through an earpiece or hands-free device
+230|Rule 12: talking with the phone in your hand is forbidden.
+231|With which faults is driving forbidden?
+232|Faulty brakes, steering or coupling; headlights not working in the dark, wipers not working in rain
+234|What should you wear when stepping onto the road at a forced stop in the dark?
+235|Rule 11, "e".
+236|From what age may you ride a personal mobility device (e-scooter) on the road?
+237|Rule 12¹: in residential zones, parks and closed areas younger people may ride too.
+238|How fast may a personal mobility device go on the pavement?
+239|No more than 10 km/h
+240|With no pavement — up to 20 km/h along the right edge of the road.
+241|Who has priority when a scooter and a pedestrian share the path?
+242|Always the pedestrian
+243|Rule 12³.
+244|What do you do first in an accident?
+245|Stop, switch on hazard lights and place the warning triangle
+246|Rule 13; then help the injured and report to the police.
+247|What does a driver do after taking an injured person to hospital?
+248|Returns to the scene of the accident
+250|When may you leave an accident unreported to the police?
+251|When an insurance accident notice has been completed
+253|To whom must a driver provide the vehicle?
+254|To security officers on an urgent task and for emergency medical help
+255|Rule 11, "z"; except diplomatic vehicles.
+256|In the morning ALI took his CATEGORY B licence. He has an ID CARD, so the inspector checked the other documents on a TABLET. He FASTENED HIS BELT and asked his friend to do the same. The phone rang and he answered through an EARPIECE. On the road he saw a 13-year-old on a SCOOTER: not allowed on the road until AGE 14. Ahead two cars collided: the drivers STOPPED, switched on HAZARD LIGHTS, placed the TRIANGLE, HELPED the injured and called the police.
+257|The difference between categories B, C and D
+258|Who may ride without a belt
+259|What to do in an accident (4 steps)
+260|Pedestrians use the PAVEMENT
+261|Pavement, footpath or, if there is neither, the shoulder. At the edge of the carriageway walk FACING the traffic.
+262|Cross at a CROSSING
+263|Zebra crossing, underpass or footbridge; if there is none, at a junction; if none is in sight, straight across.
+264|Bus — BEHIND, tram — IN FRONT
+265|Walk round a standing bus or trolleybus from behind, and a tram from the front.
+266|PHONE on the road: forbidden
+267|On the carriageway and crossings everything distracting is forbidden: phone, video, music, book.
+268|Vehicle with a beacon: GIVE WAY
+269|If a vehicle with a blue or red beacon and siren approaches, do not step onto the road; if you are on it, clear it.
+270|Passengers move only AFTER A FULL STOP
+271|Get in and out on the pavement side; while moving it is forbidden to open doors, distract the driver or put anything but your hands outside.
+272|Where pedestrians walk
+273|Groups of pedestrians and children
+274|Where to cross the road
+275|Obeying traffic lights and the controller
+276|At an uncontrolled crossing
+277|Do not stop in the middle of the road
+278|Give way to special vehicles
+279|Waiting at a stop
+280|How passengers get in and out
+281|What passengers must not do
+282|Crossing the road
+283|Stops and passengers
+284|4 people
+285|Group of pedestrians
+286|on the carriageway no more than 4 people abreast, on the right-hand side only
+287|If there is no crossing
+288|cross straight over where the road is clearly visible both ways
+289|White / red
+290|People escorting a group
+291|a red flag by day; in the dark a white light in front and a red one behind
+292|pedestrian at the road edge
+293|person pushing a bicycle
+294|An ordinary pedestrian walks FACING the traffic. Someone pushing a bicycle, moped or pram goes in the SAME direction as the traffic.
+295|bus, trolleybus
+296|tram
+297|Go round a bus or trolleybus from BEHIND, a tram from the FRONT.
+298|blue or red beacon
+299|yellow beacon
+300|Blue or red (with sound): has priority, give way. Yellow or orange: only warns, gives no priority.
+301|Where does a pedestrian walk if there is no pavement?
+302|On the shoulder
+303|If there is no shoulder either — on the bicycle path or along the edge of the carriageway in single file.
+304|In which direction does a pedestrian walk at the edge of the carriageway?
+305|Facing the traffic
+306|Someone pushing a bicycle or pram goes in the same direction as the traffic.
+307|How many people abreast may a group walk on the carriageway?
+308|Up to 4 people
+309|Rule 16: only on the right-hand side, in the direction of traffic.
+310|When may a group of children be led?
+311|Only in daylight, with adults
+312|On the pavement; if there is none, on the shoulder.
+313|How do you cross if no crossing is in sight?
+314|Straight across where you can see both ways
+315|Rule 17: on a road without a dividing strip or barriers.
+316|What does a pedestrian obey if there is no pedestrian light?
+317|The vehicle traffic light
+318|Rule 18: first the controller, then the pedestrian light.
+319|From which side do you go round a standing bus?
+320|From behind
+321|And a tram from the front.
+322|Where does a pedestrian who did not finish crossing wait?
+323|On the refuge island or on the line dividing opposite flows
+325|May you use a phone while crossing the road?
+326|Rule 19: video, music and books are forbidden too.
+327|Where do you wait for transport at a stop?
+328|On the raised platform or, if there is none, on the pavement or shoulder
+330|From which side does a passenger get in and out?
+331|From the pavement or shoulder side, after a full stop
+333|What must a passenger in an open lorry not do?
+334|Stand or sit on the sides
+336|MALIKA walked to school ON THE PAVEMENT. The pavement ended, so she moved to the SHOULDER and walked FACING the traffic. Her brother, PUSHING HIS BICYCLE, went in the SAME direction as the traffic. At the PEDESTRIAN CROSSING she put her PHONE in her pocket. After getting off the bus she went round it from BEHIND, and round the tram from the FRONT. The light turned red halfway, so she waited on the REFUGE ISLAND. An AMBULANCE came with its siren on: she did not step onto the road.
+337|In which direction pedestrians walk at the road edge
+338|From which side to go round a bus and a tram
+339|What passengers must not do in a vehicle
+340|BLUE or RED beacon + SOUND = priority
+341|An emergency or special-service vehicle has priority only when the beacon and the siren are on together.
+342|GIVE WAY to them
+343|Give way to them and to the vehicles they escort (with dipped headlights); overtaking them is forbidden.
+344|Standing vehicle with a beacon
+345|As you approach, slow down enough to be able to stop at once.
+346|The CONTROLLER is for everyone
+347|A special vehicle may depart from many rules, but it obeys the controller's signals.
+348|YELLOW beacon only WARNS
+349|An orange or yellow beacon gives no priority: road works, large load, dangerous load, group of cyclists.
+350|Priority of special vehicles
+351|Giving way to them
+352|Standing special vehicle
+353|When the yellow beacon is switched on
+354|What a vehicle with a yellow beacon may do
+355|Blue and red beacon
+356|Yellow and orange beacon
+357|Blue or red + sound: priority, give way. Yellow or orange: no priority, only warns of danger.
+358|beacon only
+359|beacon + sound
+360|BOTH must be on for priority.
+361|What must a special vehicle have switched on to get priority?
+362|A blue or red beacon and the special siren
+363|Rule 25: the beacon alone is not enough.
+364|Which signal must a special vehicle still obey?
+365|The traffic controller's signal
+366|Rule 25: it may depart from chapter 7, except the controller's signals.
+367|What is switched on in vehicles escorted by a special vehicle?
+368|Dipped headlights
+369|Rule 25; they also have priority.
+370|May you overtake a special vehicle with its beacon and siren on?
+372|What do you do when approaching a standing special vehicle with its beacon on?
+373|Slow down enough to stop at once
+375|Does a yellow beacon give priority?
+376|No, it only warns
+378|When is the yellow beacon switched on?
+379|Road works, large or dangerous load, carrying a broken-down vehicle
+380|Rule 28: also when escorting a group of cyclists.
+381|A SIREN sounded at the junction: an AMBULANCE arrived with BLUE and RED beacons. Everyone GAVE WAY and nobody OVERTOOK it. A car with DIPPED HEADLIGHTS followed it, and they gave way to that too. Further on stood a road-works vehicle with a YELLOW beacon: it only WARNS and has no priority. The CONTROLLER at the junction raised his hand, and even the ambulance obeyed.
+382|What must be on for priority
+383|The difference between a blue and a yellow beacon
+384|GREEN — go; FLASHING green — about to end
+385|Flashing green still allows movement, but the prohibiting signal will come on soon.
+386|YELLOW — stop (if you cannot, continue)
+387|If you cannot stop without emergency braking, you continue (rule 42). Flashing yellow: take care, the junction is uncontrolled.
+388|RED and RED+YELLOW — stop
+389|Red+yellow together still forbids movement, but green is coming.
+390|Arrow — only in its direction
+391|A left arrow also allows a U-turn (unless a sign forbids it). If the extra section is off, you may not go that way.
+392|The CONTROLLER outranks everything
+393|His signals outrank the lights, signs and markings. The lights outrank priority signs.
+394|Arms out to the sides: traffic from the sides goes
+395|From his sides: straight on and right (tram: straight on); from chest and back: stop. Arm raised: everyone stands.
+396|Types and colours of traffic lights
+397|Meaning of round signals
+398|Arrow signals
+399|Arrow outline on a green signal
+400|Pedestrian and bicycle lights
+401|Reversible traffic light
+402|"T" tram light
+403|Light at a level crossing
+404|Controller's signals
+405|Order to stop
+406|Whistle
+407|Where to stop at a prohibiting signal
+408|If you cannot stop on yellow
+409|Whom to obey (order of priority)
+410|Traffic light signals
+411|Special lights: reversible, tram, railway
+412|Traffic controller
+413|Where to stop and whom to obey
+414|flashing green
+415|flashing yellow
+416|Flashing green: you may go, stop is coming. Flashing yellow: take care, the junction is uncontrolled.
+417|red + yellow
+418|yellow
+419|Both forbid movement. Red+yellow: GREEN is next; yellow alone: RED is next.
+420|arms out to the sides
+421|arm raised
+422|Arms out: the sides go, chest and back stand. Arm raised: EVERYONE stands.
+423|traffic light
+424|If they conflict, obey the CONTROLLER. If the light and a priority sign conflict, obey the LIGHT.
+425|reversible light is off
+426|extra section is off
+427|In both cases movement in that lane or direction is FORBIDDEN.
+428|What does flashing green mean?
+429|You may go; the prohibiting signal is coming soon
+431|What does flashing yellow mean?
+432|You may go with care — the junction is uncontrolled
+433|Rule 31: warns of danger.
+434|What if red and yellow are on together?
+435|Movement is forbidden, green is coming soon
+436|Yellow came on but you cannot stop without emergency braking. What do you do?
+437|Continue driving
+439|If the left arrow is on, may you make a U-turn?
+440|Yes, unless a sign forbids it
+442|What if the extra section is off?
+443|Movement in that direction is forbidden
+444|Who is a traffic light with a pedestrian figure for?
+445|Rule 34; with a bicycle figure — for cyclists and scooter riders.
+446|Movement in this lane is forbidden
+447|Rule 35; a green downward arrow means go.
+448|What does a flashing white signal at a level crossing mean?
+449|You may go
+451|The controller stretches both arms out. Where may trackless vehicles on his left side go?
+452|Rule 38: trams straight on only; from chest and back — stop.
+453|The controller stretches his right arm forward. Where may a vehicle facing his chest go?
+455|The controller stretches his right arm forward. Where do pedestrians cross?
+456|Behind his back
+457|The controller raises his arm. What does it mean?
+458|Movement is forbidden in all directions
+459|Rule 38; whoever cannot stop continues under rule 42.
+460|Where do you stop on red if there is a stop line?
+461|Before the stop line (the front of the vehicle does not cross it)
+463|Whom do you obey if the controller's signal contradicts the light?
+464|The controller
+466|What if the light contradicts a priority sign?
+467|Obey the traffic light
+468|ALI came to a junction: GREEN began to FLASH. He did not speed up, since stop was coming. YELLOW came on and he calmly stopped before the STOP LINE. Opposite, RED+YELLOW came on: GREEN is next there. The next day the lights were broken and a CONTROLLER stood at the junction: ARMS OUT, Ali was at his side and drove STRAIGHT ON. Then the controller RAISED HIS ARM and EVERYONE stopped.
+469|What the 4 light signals mean (green, yellow, red, red+yellow)
+470|The controller's 3 main positions
+471|Who outranks whom: controller → light → sign
+472|Signal BEFORE THE MANOEUVRE
+473|Before moving off, changing lane, turning, making a U-turn or stopping, signal with the indicator or by hand.
+474|HAND SIGNAL
+475|Left: left arm out OR right arm bent up at the elbow. Right: right arm out OR left arm bent up at the elbow. Stop: arm up.
+476|A signal gives no RIGHT
+477|Signalling gives you no priority and does not free you from taking care.
+478|HORN in only 2 cases
+479|To warn of overtaking outside built-up areas and to prevent an accident. Otherwise it is forbidden.
+480|HAZARD LIGHTS — all indicators together
+481|An accident, a forced stop (where stopping is forbidden), being dazzled, a towed vehicle, children getting on or off.
+482|WARNING TRIANGLE: 15 m / 30 m
+483|At least 15 m from the vehicle in a built-up area, at least 30 m outside it.
+484|List of warning signals
+485|When to signal, and hand signals
+486|When the signal goes on and off
+487|Look behind before signalling
+488|When you may use the horn
+489|Flashing the headlights
+490|When hazard lights are switched on
+491|Sign on a towed vehicle
+492|Warning signals
+493|Sound and headlights
+494|Hazard lights and triangle
+495|In a built-up area
+496|triangle at least 15 metres from the vehicle
+497|Outside a built-up area
+498|triangle at least 30 metres from the vehicle
+499|2 cases
+500|Horn
+501|warning of overtaking out of town and preventing an accident
+502|hand signal for left
+503|hand signal for right
+504|Left: LEFT arm out or RIGHT arm bent up. Right: RIGHT arm out or LEFT arm bent up.
+505|In a built-up area 15 m, outside it 30 m (at least).
+506|warning signal
+507|right to go first
+508|Signalling does not free you from the duty to give way.
+509|How do you show a left turn by hand?
+510|Left arm out, or right arm bent up at the elbow
+512|How do you show a right turn by hand?
+513|Right arm out, or left arm bent up at the elbow
+514|How do you show by hand that you are stopping?
+515|Raise the left or right arm
+516|When do you switch off the turn signal?
+517|As soon as the manoeuvre is finished
+518|Rule 46; a hand signal may end just before the manoeuvre.
+519|Does a driver who signals gain the right to go first?
+521|When may you use the horn?
+522|To warn of overtaking outside built-up areas and to prevent an accident
+524|What can you use instead of the horn to warn of overtaking?
+525|Flashing the headlights on and off
+527|What are hazard lights?
+528|All turn indicators flashing together
+530|What do you switch on when headlights dazzle you?
+531|When towing, on which vehicle are the hazard lights on?
+532|On the towed vehicle
+533|Rule 50; if they do not work, put a warning triangle on its rear (rule 52).
+534|How far from the vehicle is the triangle placed in a built-up area?
+535|At least 15 metres
+536|Rule 51; outside it, at least 30 metres.
+537|When are hazard lights switched on in a bus with the "Children" sign?
+538|Before leaving his parking place ALI switched on the LEFT INDICATOR and looked back. His friend, whose bulb had failed, held his LEFT ARM OUT. Out of town, before overtaking a lorry, he FLASHED HIS HEADLIGHTS. In town he did not sound the horn: it is not allowed. His car broke down: he switched on the HAZARD LIGHTS and, being out of town, placed the TRIANGLE 30 METRES away.
+539|Hand signals (left, right, stop)
+540|When you may sound the horn
+541|Where to place the triangle
+542|A manoeuvre must cause NO DANGER
+543|Moving off, changing lane, turning, U-turns, overtaking, going round, stopping: all without endangering others.
+544|Leaving a YARD: give way to everyone
+545|A driver leaving adjacent territory gives way to pedestrians and vehicles on the road.
+546|Changing lane: give way to those ALONGSIDE
+547|Give way to whoever is going straight on. If you both change lane at once, give way to the one on the RIGHT.
+548|Before turning take the OUTERMOST POSITION
+549|Right turn: from the far right; left turn and U-turn: from the far left. Do not end up on the oncoming side when leaving the junction.
+550|U-turn FORBIDDEN: 5 places
+551|Pedestrian crossing, tunnel, bridge (and under it), level crossing, places with visibility under 100 m.
+552|Reversing at a junction is FORBIDDEN
+553|Also wherever a U-turn is forbidden; if necessary, have another person help you.
+554|A manoeuvre must be safe
+555|Leaving adjacent territory
+556|Who to give way to when changing lane
+557|Outermost position before a turn
+558|Path of the turn
+559|Turning with a large vehicle
+560|Left turn and U-turn away from a junction
+561|Giving way to the right
+562|Deceleration and acceleration lanes
+563|Where U-turns are forbidden
+564|Reversing
+565|Moving off and changing lane
+566|Turning
+567|U-turn and reversing
+568|Visibility limit
+569|if visibility in any direction is under 100 metres, a U-turn is forbidden
+570|changing lane (one vehicle)
+571|both changing lane at once
+572|If only you change lane, give way to those going straight on. If both do, give way to the one on the RIGHT.
+573|deceleration lane
+574|acceleration lane
+575|To turn off, move into the deceleration lane and slow down ONLY there. When joining, speed up in the acceleration lane and merge, giving way to the flow.
+576|U-turn forbidden
+577|reversing forbidden
+578|Reversing is forbidden wherever U-turns are forbidden AND AT JUNCTIONS.
+579|To whom does a driver leaving a yard give way?
+580|To pedestrians and vehicles on the road
+582|To whom do you give way when changing lane?
+583|To vehicles keeping their direction
+585|If two vehicles change lane at the same time, who gives way?
+586|The one on the left gives way to the one on the right
+587|What position do you take before turning left?
+588|The far left of the carriageway for your direction
+590|May you turn left from tram tracks in the middle?
+591|Yes, unless signs or markings say otherwise, without hindering trams
+592|To whom do you give way when turning left away from a junction?
+593|To oncoming vehicles and trams going your way
+595|If the road is narrow, from where may you make a U-turn away from a junction?
+596|From the right edge of the carriageway (from the shoulder)
+597|Rule 59; give way to traffic in both directions.
+598|To whom do you give way if the Rules do not set the order?
+599|To the one approaching from the right
+601|Where are U-turns forbidden?
+602|Pedestrian crossing, tunnel, bridge and under it, level crossing, places with visibility under 100 m
+604|Where is reversing forbidden?
+606|ALI came out of the YARD and GAVE WAY to a pedestrian on the pavement and a car on the road. He CHANGED LANE to the left after letting a car going straight pass. Before TURNING LEFT he took the FAR LEFT lane. On a BRIDGE he realised he was lost but did NOT TURN ROUND: not allowed on a bridge. He turned after the bridge, where visibility was over 100 METRES. At the JUNCTION he did not REVERSE.
+607|Who gives way to whom when changing lane
+608|The 5 places where U-turns are forbidden
+609|How to use the deceleration lane

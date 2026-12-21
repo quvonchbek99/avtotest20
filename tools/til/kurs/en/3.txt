@@ -1,0 +1,583 @@
+1226|Training starts on a CLOSED GROUND
+1227|On the road only with an instructor, who has the right to teach and a certificate; the route is agreed with the traffic police.
+1228|Age: 16 · 18 · 19 · 21
+1229|A — 16; B and C — 18; BE and CE — 19; D, DE, tram, trolleybus — 21.
+1230|People in a lorry: category C + 3 years
+1231|Up to 8 people including the cab; for more, category D is needed too. Sides ≥ 1.3 m, seats 0.3–0.5 m high.
+1232|Children: FORBIDDEN in the cargo bed
+1233|Under 12: not on the back of a motorcycle or in the front seat without a special device; a group of children needs an adult escort and a sign.
+1234|The load must not hinder view or control
+1235|Loose loads are covered with a tarpaulin; a roof load is no higher than 1 m and sticks out no more than 0.5 m.
+1236|Overhanging load: 1 m / 0.4 m
+1237|If it sticks out over 1 m at the front or rear, or over 0.4 m at the side: "Oversized load" sign; in the dark a white light in front, a red one behind.
+1238|Where initial training takes place
+1239|Condition for training on the road
+1240|Instructor's documents
+1241|Age for a licence
+1242|Equipment of a training vehicle
+1243|Training routes
+1244|Carrying people in a lorry: the driver
+1245|Sides and seats of the cargo bed
+1246|In an unadapted cargo bed
+1247|Requirements for carrying people by bus
+1248|Instructing passengers
+1249|Doors and safety
+1250|When carrying people is forbidden
+1251|Mass of the load
+1252|Securing and checking the load
+1253|Conditions for carrying loads
+1254|Marking an overhanging load
+1255|Large and heavy loads
+1256|Learning to drive
+1257|Category A
+1258|by the end of training
+1259|Categories B and C
+1260|Categories BE and CE
+1261|D, DE, tram, trolleybus
+1262|8 people
+1263|In a lorry
+1264|up to 8 people including the cab — category C; more — category D too
+1265|3 years
+1266|Driver's experience
+1267|at least 3 years in category C to carry people in the cargo bed
+1268|Cargo bed sides
+1269|minimum for carrying people
+1270|Seat height
+1271|from the floor of the bed
+1272|Child
+1273|not on a motorcycle's back seat or in the front seat without a special device
+1274|Roof load
+1275|no higher than 1 m and sticking out no more than 0.5 m
+1276|Overhanging load
+1277|over 1 m front or rear, over 0.4 m at the side — sign needed
+1278|Oversize
+1279|width, height, length of a single vehicle and road train — if exceeded, agree it with the traffic police
+1280|age for category B 18
+1281|age for category D 21
+1282|Car and lorry 18, with trailer BE and CE 19, bus D and DE 21.
+1283|roof load: 0.5 m
+1284|overhanging load: 1 m
+1285|A load on a car roof sticks out no more than 0.5 m beyond the car. Any other load over 1 m beyond the front or rear needs a special sign.
+1286|Where does initial training take place?
+1287|On a closed ground or driving range
+1289|How old must you be by the end of training for category A?
+1291|And for category B?
+1292|Rule 149; C is also 18.
+1293|And for category D?
+1294|Rule 149; DE, tram and trolleybus are also 21.
+1295|What does a driver need to carry up to 8 people in a lorry?
+1296|Category C and at least 3 years' experience
+1298|How high must the sides be on a cargo bed carrying people?
+1299|At least 1.3 metres
+1301|May children be carried in a lorry's cargo bed?
+1303|May a child under 12 ride on the back seat of a motorcycle?
+1304|How high may a load on a car roof be?
+1305|Up to 1 metre
+1306|Rule 162; it sticks out no more than 0.5 m beyond the car.
+1307|How far must a load stick out behind to need the "Oversized load" sign?
+1308|More than 1 metre
+1309|Rule 163; at the side, more than 0.4 m.
+1310|How do you mark the rear of an overhanging load in the dark?
+1311|With a red light or reflector
+1312|Rule 163; the front — white.
+1313|ALI got category B AT 18: first he trained on a DRIVING RANGE, then in town with an INSTRUCTOR. His elder brother became a bus driver (D) AT 21. In the fields a lorry carried 8 WORKERS: sides 1.3 METRES, seats fitted. His younger brother is 10, so he did not put him on the back of the MOTORCYCLE. On the way back they loaded a carpet on the roof, no higher than 1 METRE; a pipe stuck out over 1 METRE behind, so they hung a RED flag on it.
+1314|Ages by category (16, 18, 19, 21)
+1315|Conditions for carrying people in the cargo bed
+1316|How to mark an overhanging load
+1317|Age: 14 and 16
+1318|Bicycle, e-scooter (personal device), cart, driving animals: from 14; moped, scooter: from 16.
+1319|Far RIGHT lane, SINGLE FILE
+1320|As far right as possible in single file; also on the shoulder if it does not hinder pedestrians.
+1321|Equipment: bell + brake + reflectors
+1322|In the dark: front white, rear red, sides orange or red; on the road a reflective vest.
+1323|FORBIDDEN for cyclists
+1324|Riding without holding the handlebars; carrying people (a child under 7 may ride in a special seat); a load sticking out over 0.5 m; riding on the road where there is a bicycle path; turning left on a road with trams or several lanes; riding across a pedestrian crossing.
+1325|Animals: BY DAY, on the shoulder
+1326|It is forbidden to leave them unattended, to drive them across in the dark or in unmarked places, or to drive them along a well-surfaced road.
+1327|Age limits
+1328|Where to ride
+1329|Bicycle equipment
+1330|Prohibitions for cyclists
+1331|Where a bicycle path crosses
+1332|Requirements for horse-drawn carts
+1333|Driving animals
+1334|Animals across a railway
+1335|Prohibitions for carts and herders
+1336|Bicycle and moped
+1337|Carts and animals
+1338|Bicycle, e-scooter, cart, animals
+1339|riding or driving
+1340|Moped, scooter, light powered two-wheeler
+1341|7 years
+1342|on a bicycle only with a special seat and footrests
+1343|Load
+1344|sticks out no more than 0.5 m in length or width beyond the bicycle
+1345|there is a bicycle path
+1346|there is no bicycle path
+1347|With a path: only on the path. Without: along the right edge of the carriageway, single file.
+1348|bicycle path × road
+1349|bicycle path × pavement
+1350|Where the path crosses a road, the cyclist gives way to vehicles; where it crosses a pavement, to pedestrians.
+1351|From what age may you ride a bicycle on the road?
+1353|From what age may you ride a moped?
+1354|Where do cyclists ride?
+1355|In the far right lane, as far right as possible, single file
+1357|What reflector does a bicycle have at the rear in the dark?
+1358|Rule 167; in front — white.
+1359|May you carry a child on a bicycle?
+1360|Only under 7, with a special seat and footrests
+1362|May a cyclist turn left where there are tram tracks?
+1363|May you ride a bicycle across a pedestrian crossing?
+1364|No, you get off and walk it across
+1365|If a bicycle path crosses a road away from a junction, who gives way?
+1367|When should animals be driven?
+1368|Mainly by day, on the shoulder
+1370|14-YEAR-OLD Vali set off on his BICYCLE: BELL and BRAKE in order, a RED reflector behind. He rode at the RIGHT EDGE in SINGLE FILE and did not take his brother, who is 9. At a junction with tram tracks he did NOT TURN LEFT: he got off and WALKED the bicycle over the pedestrian crossing. His elder brother rides a MOPED AT 16. In the village his grandfather drove the cows BY DAY, ON THE SHOULDER.
+1371|Ages for bicycle and moped
+1372|What is forbidden for cyclists
+1373|Technical condition must meet THE LAW
+1374|Registration and civil liability insurance on time; a carrier also insures its liability to passengers.
+1375|A number plate is required
+1376|The number is painted on the rear of lorries, trailers and buses: height 300 mm, width 120 mm, line 30 mm.
+1377|Identification signs
+1378|"Road train", "Studded tyres" (T), "Group of children", "Deaf driver", "O'" (training), "Speed limited", "Dangerous load", "Oversized load", "Long load", "Emergency stop", optional "Doctor".
+1379|Use FORBIDDEN
+1380|A fault (Annex 3); technical inspection not passed; refitted without permission; beacon or siren without permission.
+1381|Annex 3: the numbers asked most often
+1382|Tread: car 1.6 mm, bus 2.0 mm, lorry 1.0 mm, motorcycle 0.8 mm; front windows let through ≥ 70% of light; first-aid kit, fire extinguisher, warning triangle, reflective vest.
+1383|Beacons
+1384|Orange or yellow: road works, large loads and so on; blue and red: emergency and special services; all are recorded in the certificate.
+1385|Technical condition and insurance
+1386|Number plates
+1387|Marking a flexible coupling
+1388|When use is forbidden
+1389|Prohibitions for officials
+1390|Who is responsible for the roads
+1391|Repair sites
+1392|Agreed with the traffic police
+1393|Entry in the certificate
+1394|Documents, plates and signs
+1395|Prohibitions and those responsible
+1396|Beacons
+1397|Motorcycle, moped
+1398|minimum tread
+1399|N2, N3 lorries, O3, O4 trailers
+1400|M1 cars, N1
+1401|M2, M3 buses
+1402|300 × 120 × 30 mm
+1403|Number on the rear wall
+1404|height, width, line thickness
+1405|Front and side windows
+1406|lower light transmission is forbidden
+1407|Handbrake
+1408|general · cars and buses · lorries and road trains: holding on a slope
+1409|200 × 200 mm
+1410|flag with red and white diagonal stripes
+1411|lorry with trailer and wheeled tractor
+1412|"T" — studded tyres
+1413|"O'" — training
+1414|Both are white triangles with a red border: "T" — studded tyres (rear), "O'" — training vehicle (front and rear).
+1415|yellow / orange beacon
+1416|blue / red beacon
+1417|Yellow warns and gives no priority. Blue and red mean an emergency or special service.
+1418|At what tread depth is a car no longer allowed on the road?
+1419|Under 1.6 mm
+1420|Annex 3, 5.1.
+1421|Tread for a bus (M2, M3)?
+1422|Under 2.0 mm is forbidden
+1423|Tread for a motorcycle?
+1424|Under 0.8 mm is forbidden
+1425|What is the minimum light transmission of the windscreen?
+1426|70 percent
+1427|Annex 3, 7.4.
+1428|What equipment must a car carry?
+1429|First-aid kit, fire extinguisher, warning triangle, reflective vest
+1430|Annex 3, 7.
+1431|What does the "T" sign mean?
+1432|Studded tyres
+1433|Rule 176; placed on the rear of the vehicle.
+1434|What does the deaf driver sign look like?
+1435|Three black dots in a yellow circle
+1437|May you drive a vehicle that has not passed technical inspection?
+1439|Which vehicles are fitted with blue and red flashing beacons?
+1440|Emergency and special-service vehicles
+1442|Where are the beacon and siren recorded?
+1443|In the registration certificate
+1445|ALI checked his car: more than 1.6 MM of tread on the TYRES, WINDOWS not tinted (70 %). In the boot a FIRST-AID KIT, FIRE EXTINGUISHER, WARNING TRIANGLE and YELLOW VEST. In winter he fitted STUDDED tyres and stuck the "T" sign on the rear. His elder brother, a bus driver, looked at his own tyres: he needs 2 MM! On the road a works vehicle with a YELLOW BEACON was driving: it warns but has no priority.
+1446|Tread limits by category
+1447|When using a vehicle is forbidden
+1448|The identification signs
+1449|Shape: TRIANGLE with a red border
+1450|A white triangle (yellow if temporary): danger ahead, slow down and take care.
+1451|The sign stands before the dangerous place: as soon as you see it, reduce speed and act to suit the conditions.
+1452|The picture shows the danger
+1453|Read the picture as "this is ahead": children, animals, stones, a bend.
+1454|1.1 crossing with a gate
+1455|1.2 crossing without a gate
+1456|A FENCE in the picture means a gate; a STEAM ENGINE means no gate.
+1457|1.13 steep descent
+1458|1.14 steep climb
+1459|A slope going down inside the triangle is a descent; going up, a climb.
+1460|What shape warning signs are
+1461|What they require of the driver
+1462|MAIN ROAD: yellow diamond
+1463|2.1 "Main road": you have priority. 2.2: the main road has ended.
+1464|STOP: passing without stopping is forbidden
+1465|2.5: stop at the stop line (if there is none, at the edge of the carriageway you are crossing) and give way.
+1466|Upside-down triangle: GIVE WAY
+1467|2.4: give way to those on the road you are crossing.
+1468|In a narrow place: RED arrow means you give way
+1469|2.6: oncoming traffic has priority; 2.7: you have priority (the white arrow is bigger).
+1470|2.4 "Give way"
+1471|2.5 "No passing without stopping"
+1472|You give way at both. The difference: at STOP you must STOP even if the road is empty.
+1473|2.6 priority of oncoming traffic
+1474|2.7 priority over oncoming traffic
+1475|If your arrow is red, you give way (2.6). If your arrow is white, you have priority (2.7).
+1476|The difference between main road and "Give way"
+1477|Where to stop at a STOP sign
+1478|Shape: CIRCLE with a red border
+1479|A prohibitory sign forbids or limits some action.
+1480|In force UP TO THE NEAREST JUNCTION
+1481|Signs 3.16, 3.20, 3.22, 3.24, 3.26–3.30 apply up to the nearest junction after them or, if there is none, to the end of the built-up area. Exits from yards and field roads do not end them.
+1482|"END OF…" signs: RESTRICTION OVER
+1483|3.21, 3.23, 3.25: the matching ban has ended; 3.31: end of all restrictions.
+1484|3.27 no stopping
+1485|3.28 no parking
+1486|Two slanting lines (X): STOPPING is forbidden too. One line: only parking is forbidden, a short stop is allowed.
+1487|3.1 no entry
+1488|3.2 no vehicles
+1489|The red "brick" with a white bar: NO ENTRY from this side. The white circle: ALL VEHICLES are banned.
+1490|How far a prohibitory sign applies
+1491|The difference between 3.27 and 3.28
+1492|Shape: BLUE CIRCLE
+1493|A mandatory sign says what you MUST do.
+1494|Direction signs: only that way
+1495|4.1.1 – 4.1.6: movement only in the directions shown.
+1496|Special paths
+1497|4.5 bicycle path, 4.6.x shared or separate path for pedestrians and cyclists.
+1498|MINIMUM speed
+1499|4.7: driving slower than the speed shown is forbidden; 4.8: this requirement has ended.
+1500|4.7 minimum speed (blue circle)
+1501|3.24 maximum speed limit (red circle)
+1502|Blue: "at least this fast". Red: "at most this fast".
+1503|4.3 roundabout
+1504|2.1 main road
+1505|4.3: you must drive round the circle; priority is set separately.
+1506|The difference between mandatory and prohibitory signs
+1507|The difference between 4.7 and 3.24
+1508|Shape: BLUE RECTANGLE
+1509|Information signs set or cancel a traffic regime and tell you about built-up areas and directions.
+1510|Road types: beginning / end
+1511|5.1 motorway, 5.3 road for motor vehicles, 5.38 residential zone: the end sign is crossed out with a red line.
+1512|Built-up area: 5.22 WHITE background means town rules
+1513|5.22: built-up area rules (70 km/h and others) begin, 5.23: they end. 5.24 on a blue background: name only, town rules do not apply.
+1514|Pedestrian crossing — 5.16.1, 5.16.2
+1515|A white triangle and a pedestrian in a blue square; 5.48 — raised pedestrian crossing.
+1516|5.22 white background
+1517|5.24 blue background
+1518|White: built-up area rules apply (70 km/h and others). Blue: only the place name, town rules do not apply.
+1519|5.1 motorway
+1520|5.3 road for motor vehicles
+1521|Both are for fast traffic; the motorway has stricter bans (rule 121: pedestrians, bicycles, vehicles slower than 40 km/h, reversing).
+1522|The difference between white and blue built-up area signs
+1523|What information signs tell you
+1524|Shape: a WHITE field in a BLUE rectangle
+1525|Service signs show facilities near the road.
+1526|The picture is the facility itself
+1527|Hospital, filling station, telephone, food, hotel, traffic police post and others.
+1528|Neither a ban nor an order
+1529|These signs only inform; they oblige you to nothing.
+1530|service sign
+1531|information sign
+1532|Both are blue. Service: a white square with a picture of the service; information: about the traffic regime.
+1533|What service signs are for
+1534|ADDITIONAL INFORMATION: a plate
+1535|A white rectangular plate specifies or limits the effect of another sign.
+1536|Distance and zone
+1537|7.1: distance to the object, 7.2: zone of effect (how long it continues), 7.3: direction of effect.
+1538|For whom and when
+1539|7.4: type of vehicle; 7.5: days and times (working days, weekends, hours): the sign applies only to them. 7.6: way of parking.
+1540|A plate never stands alone
+1541|Always under the main sign and read together with it.
+1542|7.1 distance to the object
+1543|7.2 zone of effect
+1544|7.1: "begins after this many metres". 7.2: "continues for this many metres".
+1545|How a plate changes the main sign
+1546|HORIZONTAL markings: white, on the road
+1547|Crossing a solid line is forbidden; a broken one may be crossed.
+1548|YELLOW line: temporary or a ban
+1549|A temporary yellow line outranks the permanent white one; yellow 1.4 — no stopping, 1.10 — no parking.
+1550|"Zebra" 1.14.1: pedestrian crossing
+1551|Black-and-white (or white-and-yellow) stripes on the carriageway.
+1552|"Shark's teeth" 1.13: give way
+1553|A line of triangles used together with the "Give way" sign.
+1554|VERTICAL markings: on structures
+1555|Black-and-white lines (2.x) make obstacles, pillars and kerbs visible.
+1556|1.1 solid
+1557|1.5 broken
+1558|Both separate opposite flows. Solid: crossing is forbidden. Broken: crossing is allowed.
+1559|1.11 double: solid + broken
+1560|1.3 double solid
+1561|1.11 may be crossed only from the BROKEN side. 1.3 from neither side.
+1562|1.12 stop line
+1563|1.13 "shark's teeth"
+1564|1.12: stop here at a light or STOP sign. 1.13: stop here if you need to give way.
+1565|The difference between solid and broken lines
+1566|From which side line 1.11 may be crossed
+1567|Fines are multiples of the BCU (base calculation unit). Now 1 BCU = 440,000 soums (from 1 September 2026).
+1568|For example, 0.5 BCU = 220,000 soums; 5 BCU = 2,200,000 soums.
+1569|The most serious: driving drunk
+1570|A large fine and loss of the driving licence.
+1571|Repeat it and it gets heavier
+1572|For repeating a violation within a year the fine is higher, and you may lose your licence.
+1573|1 BCU = 440,000 soums
+1574|0.5 BCU
+1575|220,000 soums
+1576|for example, seat belt, helmet (article 125)
+1577|1 BCU
+1578|440,000 soums
+1579|5 BCU
+1580|2,200,000 soums
+1581|10 BCU
+1582|4,400,000 soums
+1583|administrative warning
+1584|fine
+1585|For some minor violations the inspector chooses between a warning and a fine; for serious ones there is only a fine and loss of licence.
+1586|What the BCU is and how to work out a fine
+1587|1. SAFETY first
+1588|Hazard lights, triangle, engine off; if you are not safe yourself, you cannot help.
+1589|2. CALL: 103 · 102 · 101 · 104
+1590|103 ambulance, 102 police, 101 fire, 104 gas.
+1591|3. CONSCIOUSNESS and BREATHING
+1592|Call loudly and shake the shoulders; check breathing for 10 seconds: "look, listen, feel". Breathing: recovery position.
+1593|4. Not breathing: 30 : 2
+1594|On the lower half of the breastbone, 5–6 cm deep, 100–120 a minute; 30 compressions, 2 breaths.
+1595|5. BLOOD: pressure, a tourniquet if needed
+1596|First press on the wound; arterial (bright red, spurting): tourniquet above the wound, write down the time.
+1597|6. FRACTURE, BURN, SPINE
+1598|A splint covers two joints; cool a burn in water for 15–20 minutes and do not burst blisters; do not move someone with a spinal injury.
+1599|30 : 2 · 5–6 cm · 100–120 times
+1600|10 seconds
+1601|Checking breathing
+1602|"look, listen, feel"
+1603|Resuscitation
+1604|30 compressions and 2 breaths
+1605|5–6 cm
+1606|Compression depth
+1607|in adults
+1608|Compression rate
+1609|per minute
+1610|15–20 minutes
+1611|Burn
+1612|cool under cool running water
+1613|Choking
+1614|5 blows between the shoulder blades and 5 abdominal thrusts
+1615|arterial bleeding
+1616|venous bleeding
+1617|Arterial: BRIGHT red, SPURTS → tourniquet above the wound. Venous: DARK red, steady → pressure bandage.
+1618|nosebleed: head forward
+1619|head back — WRONG
+1620|If the head is tilted back, blood runs into the throat.
+1621|for a burn: cool water
+1622|oil, ice — WRONG
+1623|Do not use oil or ice, do not burst blisters, do not tear off clothing that has stuck.
+1624|What is the first step at an accident?
+1625|Make the scene safe
+1626|Then assess the injured and call 103.
+1627|What is the ambulance number?
+1628|102 police, 101 fire, 104 gas.
+1629|For how many seconds do you check breathing?
+1630|Up to 10 seconds
+1631|"Look, listen, feel".
+1632|How do you lay a person who is unconscious but breathing?
+1633|In the recovery position on their side
+1634|The airway stays open and vomit does not get in.
+1635|Ratio of compressions to breaths in adults?
+1636|International recommendation.
+1637|How deep do you press on the chest?
+1638|100–120 times a minute.
+1639|Where do you place your palms?
+1640|On the centre of the chest — the lower half of the breastbone
+1641|What is the sign of arterial bleeding?
+1642|Bright red blood spurts out
+1643|Venous blood is dark red and flows steadily.
+1644|Where does the tourniquet go and what do you write down?
+1645|Above the wound, with cloth under it; write down the time it was applied
+1646|The tourniquet must stay visible.
+1647|How do you hold the head during a nosebleed?
+1648|Tilt it forward and pinch the soft part of the nose
+1649|Tilting it back is a mistake.
+1650|What do you do for a burn?
+1651|Cool it for 15–20 minutes under cool running water
+1652|Do not use oil or ice, do not burst blisters.
+1653|What if you suspect a spinal injury?
+1654|Do not move the injured person; keep the head and neck still
+1655|Pull them out only in immediate danger such as fire or explosion.
+1656|In an open fracture should you put the bone back?
+1657|Stop the bleeding, clean dressing, immobilise.
+1658|May you give water to an unconscious person?
+1659|It gets into the airway and they choke.
+1660|How do you start helping someone who has had an electric shock?
+1661|Make yourself safe, then cut the power or separate them with a dry non-conducting object
+1662|How do you help a choking adult?
+1663|Alternate 5 blows between the shoulder blades and 5 abdominal thrusts
+1664|ALI saw an accident on the road. First he switched on the HAZARD LIGHTS and placed the TRIANGLE (SAFETY). He called 103. He CALLED LOUDLY to the injured man: no answer; he checked breathing for 10 SECONDS: breathing, so he laid him ON HIS SIDE. BRIGHT RED blood was SPURTING from another person's leg: he put a TOURNIQUET ABOVE the wound and wrote down the TIME. The driver complained of his NECK, so he did NOT MOVE him.
+1665|The order of first aid (safety → call → consciousness → breathing)
+1666|Resuscitation numbers (30:2, 5–6 cm, 100–120)
+1667|The difference between arterial and venous bleeding
+1668|Your friend says: "Stopping and parking are the same thing." True? | No. Up to 10 minutes is stopping, longer is parking (rule 6). Tests often catch people out on this.
+1669|Traffic in Uzbekistan keeps to the right (rule 2).
+1670|"Giving way" means not forcing the one with priority to change speed or direction.
+1671|Insufficient visibility means under 300 metres.
+1672|Mixing up terms: "overtaking" means going into the oncoming lane, "passing" does not.
+1673|A driver is talking on the phone at the wheel: "I'll be quick." Allowed? | Only through a hands-free device (earpiece) (rule 12).
+1674|Seat belt: both you and your passenger.
+1675|Do not drive drunk, tired or under the influence of medicine.
+1676|Documents: keep your licence and registration certificate with you.
+1677|Driving away from an accident: the driver must stop, switch on hazard lights and call for help.
+1678|Where does a pedestrian walk in a street without a pavement? | On the shoulder; if there is none, along the edge of the carriageway facing the traffic.
+1679|First the pavement, then the shoulder.
+1680|At an uncontrolled crossing judge distance and speed and step out only if it is safe (rule 19).
+1681|A group walks no more than 4 abreast, on the right-hand side (rule 16).
+1682|Stepping onto the road without looking round, even on green.
+1683|An ambulance with a blue beacon and siren is coming up behind you. What do you do? | You give way to it, even if you are on the main road (rule 26).
+1684|Blue/red beacon + siren = give way.
+1685|A yellow or orange beacon gives no priority, it only warns (rule 28).
+1686|You also give way to escorted vehicles with dipped headlights on.
+1687|Treating a works vehicle with a yellow beacon as "special" and giving it priority.
+1688|Yellow came on and you are very close to the junction. What if stopping is dangerous? | You may continue rather than brake hard (rules 31 and 42).
+1689|The controller's signal outranks the light.
+1690|Flashing yellow means an uncontrolled junction: drive through with care.
+1691|Red + yellow together: still forbidden, green is coming soon.
+1692|Taking the controller's raised arm for "green": it means stop for everyone.
+1693|Your car suddenly stalls in the middle of the road. What do you do first? | Switch on the hazard lights at once; if they do not work, place the warning triangle (rule 51).
+1694|Use the indicator before moving off, changing lane, turning or stopping.
+1695|If the indicator does not work, signal by hand.
+1696|All indicators flashing together are hazard lights.
+1697|Switching the signal on at the same moment as the manoeuvre. It goes on in advance so that others have time to see it.
+1698|You are coming out of a yard and a child is on the pavement. Who goes first? | The child. A driver leaving adjacent territory gives way to everyone (rule 54).
+1699|Left turn or U-turn away from a junction: give way to oncoming traffic (rule 59).
+1700|U-turns are forbidden at pedestrian crossings, tunnels, bridges, level crossings and where visibility is under 100 m (rule 62).
+1701|First the mirror, then the signal, then the manoeuvre.
+1702|Treating a yard exit as a junction and thinking "I give way to the right". Leaving adjacent territory is not a junction.
+1703|You are driving in the left lane of an empty road out of town. Is that right? | No. Keep as close to the right edge as possible (rule 67).
+1704|Lanes are set by lines or signs; without them the driver judges by the width.
+1705|Out of town use the right lane; move left only to overtake or turn.
+1706|When on tram tracks, do not hinder trams.
+1707|Staying in the left lane on an empty road because it is "faster".
+1708|How fast may you drive on a street in Tashkent? | 60 km/h. In other built-up areas 70, near a signposted school 30 (rule 78).
+1709|Built-up areas 70, Tashkent, Nukus and centres 60, near a school 30.
+1710|Out of town a car may do 100, an intercity bus 90 (rule 79).
+1711|When towing 50, with people in the cargo bed or a group of children 60 (rule 80).
+1712|Thinking the speed limit is "always fine". In poor visibility you drive slower than that.
+1713|May you overtake a slow car just before a pedestrian crossing? | No. Overtaking on a pedestrian crossing is forbidden (rule 86).
+1714|Forbidden places: controlled junction, bridge, pedestrian crossing, 100 m before a railway, the end of a climb.
+1715|You may not overtake a vehicle that is itself overtaking or going round something.
+1716|First the left signal, then check that the lane ahead is free (rule 82).
+1717|Overtaking on the left a vehicle that is turning left. You pass it on the right (rule 83).
+1718|May you stop "for a minute" 5 metres from a pedestrian crossing? | No. Stopping within 10 metres before a crossing is forbidden (rule 91).
+1719|Where stopping is forbidden, parking is forbidden too.
+1720|10 m from a crossing, 30 m from a junction, 50 m from a railway (parking).
+1721|Allowed: on the right side of the road, on the shoulder (rule 88).
+1722|Stopping "briefly" in a tunnel, on a bridge or at a bus stop.
+1723|At a junction of equal roads without signs a car comes from the right. Who goes first? | The one on the right. "Right-hand rule": give way to whoever comes from the right (rule 105).
+1724|Order: controller → traffic light → signs → "right-hand rule".
+1725|From the minor road give way to those on the main road, whichever way they turn (rule 104).
+1726|On equal roads a tram goes before trackless vehicles.
+1727|When the main road bends, following your direction instead of the sign.
+1728|A car in the next lane stopped before the "zebra". Do you slow down too? | Yes. Do not go on until you are sure there is no pedestrian in front of it (rule 110).
+1729|At an uncontrolled crossing let the pedestrian cross (rule 109).
+1730|Even on green, wait until the pedestrian has crossed (rule 111).
+1731|Overtaking, stopping and U-turns on a crossing are forbidden.
+1732|Not slowing down because the pedestrian is "still far away".
+1733|The boom gate has just begun to come down and no train is in sight. Do you slip through? | No. Entering while the gate is closing is forbidden (rule 118).
+1734|Where to stop: at least 5 m before the gate; with no gate, 10 m before the first rail (rule 119).
+1735|If there is a jam beyond the crossing, do not drive onto it.
+1736|If the car stalls on the crossing, get people out first (rule 120).
+1737|Going round vehicles waiting at a crossing in the oncoming lane.
+1738|A cyclist is riding on a motorway. Is that allowed? | No. Pedestrians, bicycles, mopeds and tractors are forbidden on a motorway (rule 121).
+1739|On a motorway lorries do not use the far left lane.
+1740|Stop only in special areas.
+1741|In a residential zone pedestrians have priority (rule 123).
+1742|Making a U-turn or reversing on a motorway.
+1743|A bus signals that it is leaving a stop as you are passing. What do you do? | In a built-up area you give way to it (rule 133).
+1744|Other vehicles do not drive or stop in a bus lane (signs 5.9, 5.10).
+1745|If a tram crosses the road away from a junction, the tram has priority (rule 131).
+1746|The bus driver also makes sure that others are giving way.
+1747|Moving into the bus lane in a jam.
+1748|At night a car is coming towards you and your main beam is on. When do you switch? | At least 150 metres away you switch to dipped beam (rule 135).
+1749|In a tunnel the lights are always on.
+1750|If you are dazzled: hazard lights, slow down and stop without changing lane.
+1751|In some cases dipped beam is used by day too (rule 138).
+1752|Driving with main beam on a lit city street.
+1753|You are towing a broken-down car with a rope. How far apart should you be? | 4–6 metres. With a rigid coupling, no more than 4 metres (rule 144).
+1754|Towing speed is no more than 50 km/h.
+1755|If the steering does not work, the vehicle may not be towed (except by partial loading).
+1756|On ice a rope (flexible coupling) is forbidden (rule 145).
+1757|Towing two vehicles at once or leaving people in a towed bus.
+1758|May you put a 10-year-old on the back of a motorcycle? | No. Children under 12 are not carried on a motorcycle's back seat (rule 159).
+1759|Children are not carried in a lorry's cargo bed.
+1760|The number of people must not exceed the technical document.
+1761|The load must not block the view or cover the lights and number plate (rule 162).
+1762|Seating a child in the front without a special seat.
+1763|May a 13-year-old pupil ride an e-scooter on the road? | No. Bicycles and personal devices from 14, mopeds and scooters from 16 (rule 165).
+1764|At night: white in front, a red reflector or lamp behind (rule 167).
+1765|The brake and bell must be in working order.
+1766|Riding with no hands and carrying a passenger are forbidden (rule 168).
+1767|Riding a bicycle across a pedestrian crossing.
+1768|The brakes are poor, but home is close. May you drive there? | No. With faulty brakes or steering driving is forbidden (rule 179, Annex 3).
+1769|The number plate must be in its set place (rule 175).
+1770|Identification signs: "Speed limited", "Children" and others (rule 176).
+1771|The list of faults that forbid use is in Annex 3.
+1772|Sticking the "Speed limited" sign in the wrong place. It goes on the left of the rear wall.
+1773|You see a triangular sign with a red border. What does it say? | "Danger ahead, take care". It is a warning sign.
+1774|Shape: triangle, red border.
+1775|It does not forbid, it only warns: match your speed to the conditions.
+1776|In town it is placed 50–100 m before the danger, outside town 150–300 m.
+1777|Taking a warning sign for a prohibitory one.
+1778|What does the yellow diamond sign mean? | "Main road". You have the right to go first at junctions (2.1).
+1779|Diamond: main road; upside-down triangle: give way.
+1780|"STOP" (octagon): you must stop, then give way.
+1781|On a narrow road a red arrow means give way to oncoming traffic.
+1782|At "Give way" you may go without stopping, but at STOP you must stop. Mixing the two up.
+1783|A white circle with a red border and nothing inside. What does it mean? | "No vehicles", for all transport.
+1784|Shape: circle, red border.
+1785|Sets or cancels a restriction.
+1786|3.31 — end of all restrictions.
+1787|Mixing up prohibitory and warning signs: a circle forbids, a triangle warns.
+1788|A white arrow to the right on a blue circle. May you turn left? | No. A mandatory sign allows only the direction shown.
+1789|Shape: blue circle, white picture.
+1790|The movement shown on the sign is compulsory.
+1791|Sets or cancels a requirement.
+1792|Reading a blue circle as "permission" and thinking other directions are allowed too.
+1793|A rectangular sign with a town name on white. What does it bring in? | A built-up area has begun and town speed limits apply.
+1794|Shape: rectangle, blue or green, sometimes a white background.
+1795|Sets or cancels a regime: motorway, residential zone, one-way road.
+1796|A place name on a blue background: town speed limits do not apply.
+1797|Not telling apart white and blue built-up area signs.
+1798|A white square in a blue rectangle with a fuel pump in it. What sign is it? | A service sign: a filling station ahead.
+1799|Shape: blue rectangle with a white field inside.
+1800|Shows a service: hospital, food, telephone, hotel.
+1801|It neither forbids nor permits, it only informs.
+1802|Taking a service sign for permission to park.
+1803|A white plate "8.00–17.00" under a sign. What does it mean? | The main sign applies only at that time. This is an additional information sign.
+1804|Shape: white rectangular plate under the main sign.
+1805|Specifies distance, zone, time and type of vehicle.
+1806|It does not work alone, only with the main sign.
+1807|Ignoring the plate and thinking the sign always applies.
+1808|There is a solid white line in the middle of the road. May you cross it? | No. Crossing solid line 1.1 is forbidden.
+1809|Solid may not be crossed, broken may.
+1810|White "zebra": pedestrian crossing (1.14.1).
+1811|White-and-red zebra: crossing near a school (1.14.4).
+1812|With a solid and a broken line side by side, mixing up which side you may cross from: only the broken side.
+1813|Someone is injured in an accident. What is the first step? | Make the scene safe (hazard lights, triangle), then call 103.
+1814|First your own safety and that of others.
+1815|103 ambulance, 102 police, 101 fire.
+1816|If bleeding is heavy, stop it; do not move the injured person needlessly.
+1817|Lifting and moving someone who may have a spinal injury without a reason.
+1818|What are fines based on? | The BCU, the base calculation unit. You need to know how many BCU a fine is.
+1819|BCU: 440,000 soums (from 1 September 2026).
+1820|Repeat violations bring a much heavier penalty.
+1821|Drunk driving carries some of the heaviest penalties.
+1822|Learning fines in soums and getting lost when the BCU changes. Learn the multiples.

@@ -30,7 +30,7 @@
 <script src="slayd-matn.js?v=1"></script>
 <script src="yodla.js?v=1"></script>
 <script src="yodla2.js?v=5"></script>
-<script>/* kurs matnining tarjimasi */if(window.AT20_TIL&&AT20_TIL.lang==="ru")document.write('<script src="../til/ru-kurs.js?v=2"><\/script>')</script>
+<script>/* kurs matnining tarjimasi */if(window.AT20_TIL&&/^(ru|en)$/.test(AT20_TIL.lang))document.write('<script src="../til/'+AT20_TIL.lang+'-kurs.js?v=2"><\/script>')</script>
 <script src="slaydlar.js?v=4"></script>
 <script src="kurs.js?v=20"></script>
 <script>if('serviceWorker' in navigator&&location.protocol==='https:')addEventListener('load',function(){navigator.serviceWorker.register('../sw.js',{scope:'../'}).catch(function(){})});</script>
