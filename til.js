@@ -49,6 +49,11 @@
     // boshidagi emoji/belgilarni ajratib tarjima qilish
     var pm = k.match(/^([^A-Za-z0-9«(ʻʼ‘’']+)(.+)$/);
     if (pm) { var pv = look(pm[2]); if (pv != null) return pm[1] + pv; }
+    var tm = k.match(/^(\d+)-mavzu\. (.+)$/);
+    if (tm) { var tv = look(tm[2]); if (tv != null) return L === 'ru' ? 'Тема ' + tm[1] + '. ' + tv : L === 'en' ? 'Topic ' + tm[1] + '. ' + tv : tm[1] + '-тақырып. ' + tv; }
+    // «Sarlavha: matn» — ikki qismini alohida
+    var cm = k.match(/^([^:]{2,40}: )(.+)$/);
+    if (cm) { var ca = look(cm[1]), cb = look(cm[2]); if (ca != null && cb != null) return ca + ' ' + cb; }
     // «...» ichidagi qismlarni alohida tarjima qilish
     if (/«[^»]+»/.test(k)) {
       var ch = false, r = k.replace(/«([^»]+)»/g, function (m, a) { var v = look(a); if (v != null) { ch = true; return '«' + v + '»'; } return m; });

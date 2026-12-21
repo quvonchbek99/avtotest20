@@ -6,7 +6,8 @@
   var D = window.APPDATA, B = window.BANK, M = window.ATO_SLAYD_MATN || {}, T1 = window.ATO_T1 || 'https://texnikum1son.uz/';
   if (!D || !B) return;
   var cyr = function () { try { return localStorage.getItem('ato.cyr') === '1'; } catch (e) { return false; } };
-  function T(s) { s = String(s == null ? '' : s); return cyr() && window.Translit ? window.Translit.toCyr(s) : s; }
+  var TL = window.AT20_TIL && window.AT20_TIL.lang !== 'uz' ? window.AT20_TIL.t : null;
+  function T(s) { s = String(s == null ? '' : s); if (TL) return TL(s); return cyr() && window.Translit ? window.Translit.toCyr(s) : s; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function H(s) { return esc(T(s)).replace(/\^\{?(\d+)\}?/g, '<sup>$1</sup>'); }
   function cut(s, n) { s = String(s || ''); return s.length > n ? s.slice(0, n).replace(/\s+\S*$/, '') + '…' : s; }

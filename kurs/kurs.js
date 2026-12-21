@@ -11,7 +11,8 @@
 
   /* ---------- yordamchilar ---------- */
   var cyr = false; try { cyr = localStorage.getItem('ato.cyr') === '1'; } catch (e) {}
-  function T(s) { s = String(s == null ? '' : s); return cyr && window.Translit ? window.Translit.toCyr(s) : s; }
+  var TL = window.AT20_TIL && window.AT20_TIL.lang !== 'uz' ? window.AT20_TIL.t : null;
+  function T(s) { s = String(s == null ? '' : s); if (TL) return TL(s); return cyr && window.Translit ? window.Translit.toCyr(s) : s; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function H(s) { return esc(T(s)).replace(/\^\{?(\d+)\}?/g, '<sup>$1</sup>'); }
   function toast(t) { var e = document.getElementById('toast'); e.textContent = T(t); e.className = 'on'; clearTimeout(toast.t); toast.t = setTimeout(function () { e.className = ''; }, 2600); }
@@ -107,7 +108,7 @@
   }
 
   /* ---------- dars (nazariya) ---------- */
-  function hl(h) { if (cyr) return h; return h.replace(/(^|[\s(«“,])(\d+(?:[.,]\d+)?(?:\s?[–-]\s?\d+(?:[.,]\d+)?)?)(\s?(?:metr|kilometr|kilovatt|kVt|sm<sup>3<\/sup>|daqiqa|soat|kg|tonna|yosh|nafar))/g, '$1<mark class="n">$2$3</mark>').replace(/(^|[\s,(])(soʻzsiz bajarishlari shart|taqiqlanadi|mumkin emas|hisoblanmaydi|tenglashtiriladi|qoidabuzarlik deb eʼtirof etilmaydi|shart|majbur)(?=[\s.,;:)]|$)/g, '$1<mark class="k">$2</mark>'); }
+  function hl(h) { if (cyr || TL) return h; return h.replace(/(^|[\s(«“,])(\d+(?:[.,]\d+)?(?:\s?[–-]\s?\d+(?:[.,]\d+)?)?)(\s?(?:metr|kilometr|kilovatt|kVt|sm<sup>3<\/sup>|daqiqa|soat|kg|tonna|yosh|nafar))/g, '$1<mark class="n">$2$3</mark>').replace(/(^|[\s,(])(soʻzsiz bajarishlari shart|taqiqlanadi|mumkin emas|hisoblanmaydi|tenglashtiriladi|qoidabuzarlik deb eʼtirof etilmaydi|shart|majbur)(?=[\s.,;:)]|$)/g, '$1<mark class="k">$2</mark>'); }
   function para(p) { return '<p class="pt' + (p.n ? '' : ' sub') + '">' + (p.n ? '<b class="bn">' + H(p.n) + '.</b> ' : '') + hl(H(p.t)) + '</p>'; }
   function chapter(n) {
     var r = RULE[n]; if (!r) return '';
