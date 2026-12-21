@@ -189,6 +189,7 @@
     var Y = window.YODLA[l.id], m = ymode(l), h = '', secs = [];
     if (m === 'atama') { secs.push(['bandlar', '📜', '1–5-bandlar: asosiy qoidalar']); Y.guruhlar.forEach(function (g) { secs.push(['g-' + g.id, g.ico, g.n + ' (' + g.t.length + ')']); }); }
     else if (m === 'band' && Y.guruhlar) Y.guruhlar.forEach(function (g, i) { secs.push(['g' + i, g.ico, g.n]); });
+    else if (m === 'band') secs.push(['g0', '📜', 'Kitob matni']);
     else secs.push(['matn', '📜', m === 'belgi' ? 'Belgilar' : m === 'chiziq' ? 'Yoʻl chiziqlari' : m === 'jarima' ? 'Jarimalar jadvali' : 'Asosiy qoidalar']);
     var stops = secs.concat(Y.raqamlar ? [['raqam', '🔢', 'Raqamlarni eslab qoling']] : []).concat(Y.juftlar && Y.juftlar.length ? [['juft', '⚖️', 'Adashtirmang']] : []).concat([['usul', '🧠', 'Eslab qolish usullari'], ['karta', '🃏', 'Kartochkalar'], ['test', '🏁', 'Mavzu testi']]);
     h += '<nav class="ymap card" aria-label="' + esc(T('Dars yoʻl xaritasi')) + '"><h2>' + H('🗺️ Dars yoʻl xaritasi') + '</h2><p class="mut">' + H('Darsni shu yoʻl boʻylab oʻting: bekatni bossangiz, oʻsha joyga oʻtadi.') + '</p><ol class="road">' + stops.map(function (s, i) { return '<li><a href="#" data-go="' + s[0] + '"><span class="st">' + s[1] + '</span><span class="sn">' + (i + 1) + '</span><span class="sl">' + H(s[2]) + '</span></a></li>'; }).join('') + '</ol></nav>';
@@ -246,7 +247,7 @@
     }
     Array.prototype.forEach.call(document.querySelectorAll('#km button'), function (b) { b.onclick = function () { mode = b.getAttribute('data-k'); Array.prototype.forEach.call(document.querySelectorAll('#km button'), function (x) { x.className = x === b ? 'on' : ''; }); draw(); }; });
     draw();
-    Array.prototype.forEach.call(document.querySelectorAll('[data-go]'), function (a) { a.onclick = function (e) { e.preventDefault(); var g = a.getAttribute('data-go'); if (g === 'test') { location.hash = '#/test/' + l.id; return; } var el = document.getElementById('y-' + g); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }; });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-go]'), function (a) { a.onclick = function (e) { e.preventDefault(); var g = a.getAttribute('data-go'); if (g === 'test') { location.hash = '#/test/' + l.id; return; } var el = document.getElementById('y-' + g); if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); setTimeout(function () { var r = el.getBoundingClientRect().top; if (Math.abs(r - 70) > 40) el.scrollIntoView({ behavior: 'auto', block: 'start' }); }, 700); } }; });
   }
   function lesson(id) {
     var l = LID[id]; if (!l) return home();
@@ -394,6 +395,7 @@
   function need() { if (me()) return true; V.innerHTML = '<div class="card c"><h3>' + H('Avval hisobingizga kiring') + '</h3><p class="mut">' + H('Darslar va testlar hisobga kirgandan keyin ochiladi.') + '</p><button class="btn p" id="kir">' + H('Kirish yoki hisob ochish') + '</button> <a class="btn" href="#/">' + H('Mavzular') + '</a></div>'; document.getElementById('kir').onclick = function () { window.kaAccount ? window.kaAccount.open() : toast('Hisob tizimi yuklanmadi'); }; return false; }
   function xatolar() { try { return JSON.parse(localStorage.getItem('ato.xato') || '[]').filter(function (id) { return QID[id]; }); } catch (e) { return []; } }
   function route() {
+    var bs = document.querySelector('.brand small'); if (bs) bs.textContent = T('YHQ 2026 · toʻliq kurs'); var bb = document.querySelector('.brand b'); if (bb) bb.textContent = T('Avtotest online');
     if (run && !run.done) return quest();
     var p = (location.hash || '#/').slice(2).split('/'), l;
     if (p[0] === 'slayd' && window.ATO_SLAYD) { if (!need()) return; if (window.ATO_SLAYD.cur() !== p[1] || (p[2] && window.ATO_SLAYD.idx() !== +p[2] - 1)) { lesson(p[1]); window.ATO_SLAYD.open(p[1], p[2]); } return; }
@@ -411,6 +413,8 @@
   function tilBtn() { tb.textContent = cyr ? 'Lot' : 'Кир'; }
   tb.onclick = function () { cyr = !cyr; try { localStorage.setItem('ato.cyr', cyr ? '1' : '0'); } catch (e) {} tilBtn(); if (run && !run.done) quest(); else route(); };
   tilBtn();
+  function cyrNode(n) { if (!cyr || !window.Translit) return; var w = document.createTreeWalker(n, 4), t; while ((t = w.nextNode())) { if (/[A-Za-zʻʼ']/.test(t.nodeValue)) t.nodeValue = T(t.nodeValue); } }
+  try { new MutationObserver(function (ms) { ms.forEach(function (m) { Array.prototype.forEach.call(m.addedNodes, function (n) { if (n.nodeType === 1 && n.closest && n.closest('[class^="at-"],[class*=" at-"]')) cyrNode(n); }); }); }).observe(document.body, { childList: true, subtree: true }); } catch (e) {}
   addEventListener('hashchange', function () { if (run && !run.done) { run = null; clearInterval(tick); } route(); });
   function acc() { ST = null; status().then(function () { if ((!run || run.done) && !/^#\/(test|bilet|imtihon)/.test(location.hash)) route(); }); }
   addEventListener('ka-acc', acc); document.addEventListener('ka-acc', acc);
