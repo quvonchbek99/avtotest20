@@ -8,7 +8,7 @@ window.AT20_FIREBASE = window.AT20_FIREBASE || {
   appId: "1:514657050518:web:060b40c999ac96671147b7"
 };
 /* Telegram orqali kirish: tools/tg-kirish/worker.js Cloudflare'ga joylangach, uning manzilini api ga yozing. Bo'sh bo'lsa, Telegram tugmasi ko'rinmaydi. */
-window.AT20_TG = window.AT20_TG || { api: 'https://avtotest20-tg.quvonchmash12.workers.dev', bot: 'avtotest20uz_bot' };
+window.AT20_TG = window.AT20_TG || { api: 'https://avtotest20-tg.quvonchmash12.workers.dev', bot: 'avtotest20uz_bot', link: false /* true — worker yangilangach: Telegram'ni mavjud hisobga bogʻlash */ };
 /* ❤️ Qoʻllab-quvvatlash (donat). Faqat shu yerni toʻldiring — sahifa oʻzi yangilanadi.
    Boʻsh qolgan qator saytda koʻrinmaydi. Karta raqamini boʻsh joy bilan yozing: "8600 1234 5678 9012". */
 window.AT20_DONAT = window.AT20_DONAT || {
