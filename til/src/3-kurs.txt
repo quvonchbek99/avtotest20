@@ -1,0 +1,212 @@
+% kerak. Darsni qayta o'qib, yana urinib ko'ring.|% нужно. Перечитайте урок и попробуйте снова.|% needed. Reread the lesson and try again.|% керек. Сабақты қайта оқып, тағы байқап көріңіз.
+-xato — imtihon to'xtatildi|-я ошибка — экзамен остановлен|mistakes — the exam was stopped|-қате — емтихан тоқтатылды
+-xatoda imtihon to'xtaydi — haqiqiy imtihondagidek.|-й ошибке экзамен останавливается — как на настоящем.|mistakes stop the exam — just like the real one.|-қатеде емтихан тоқтайды — нағыз емтихандағыдай.
+# soniyalik qisqa sahna: mavzuning asosiy g'oyasini ko'z oldingizga keltiring.|Короткая сцена на # секунд: представьте главную идею темы.|A #-second short scene: picture the main idea of the topic.|# секундтық қысқа көрініс: тақырыптың негізгі ойын көз алдыңызға елестетіңіз.
+Adashtirmang: o'xshash qoidalarni yonma-yon solishtiring.|Не путайте: сравните похожие правила рядом.|Don't mix them up: compare similar rules side by side.|Шатастырмаңыз: ұқсас ережелерді қатар салыстырыңыз.
+Adashtirmang|Не путайте|Don't mix up|Шатастырмаңыз
+⚖️ Adashtirmang|⚖️ Не путайте|⚖️ Don't mix up|⚖️ Шатастырмаңыз
+Avtotest online|Avtotest online|Avtotest online|Avtotest online
+Axmad ustoz|Преподаватель Ахмад|Teacher Axmad|Ахмад ұстаз
+Barakalla! Bugungi kartochkalar tugadi 🎉|Отлично! Карточки на сегодня закончились 🎉|Well done! Today's cards are finished 🎉|Жарайсыз! Бүгінгі карточкалар бітті 🎉
+Barcha guruhlar|Все группы|All groups|Барлық топтар
+Bazaviy hisoblash miqdori (BHM)|Базовая расчётная величина (БРВ)|Base calculation amount (BCA)|Базалық есептік шама (БЕШ)
+Bilet|Билет|Ticket|Билет
+Boshqa atamalar|Другие термины|Other terms|Басқа терминдер
+Boshqaga tushuntiring: pastdagi savollarni do'stingizga # daqiqada tushuntirib bering.|Объясните другому: объясните вопросы ниже другу за # минуту.|Explain it to someone: explain the questions below to a friend in # minute.|Басқаға түсіндіріңіз: төмендегі сұрақтарды досыңызға # минутта түсіндіріп беріңіз.
+Bu bo'lim faqat ustozlar uchun|Этот раздел только для преподавателей|This section is for teachers only|Бұл бөлім тек ұстаздарға арналған
+Bu chiziq nimani bildiradi?|Что означает эта линия?|What does this line mean?|Бұл сызық нені білдіреді?
+Bu filtr bo'yicha natija yo'q.|По этому фильтру ничего нет.|Nothing matches this filter.|Бұл сүзгі бойынша нәтиже жоқ.
+Bu mavzuning asosiy qoidalari|Основные правила этой темы|Key rules of this topic|Осы тақырыптың негізгі ережелері
+Bugun takrorlash|Повторить сегодня|Review today|Бүгін қайталау
+Bugun takrorlash: #|Повторить сегодня: #|Review today: #|Бүгін қайталау: #
+Chop etish|Печать|Print|Басып шығару
+Dars yo'l xaritasi|Карта урока|Lesson road map|Сабақ жол картасы
+🗺️ Dars yo'l xaritasi|🗺️ Карта урока|🗺️ Lesson road map|🗺️ Сабақ жол картасы
+Darsni shu yo'l bo'ylab o'ting: bekatni bossangiz, o'sha joyga o'tadi.|Проходите урок по этому маршруту: нажмите на остановку, чтобы перейти туда.|Go through the lesson along this route: tap a stop to jump there.|Сабақты осы жолмен өтіңіз: аялдаманы бассаңыз, сол жерге өтеді.
+Eng yaxshi natija|Лучший результат|Best result|Ең жақсы нәтиже
+Ertaga qayting — takrorlash vaqti kelganlari yana chiqadi.|Возвращайтесь завтра — карточки, которые пора повторить, появятся снова.|Come back tomorrow — cards due for review will show up again.|Ертең оралыңыз — қайталау уақыты келгендері тағы шығады.
+Guruh ochildi: kod|Группа создана: код|Group created: code|Топ ашылды: код
+Guruh ro'yxatdan olindi — natijalar o'chmadi|Группа убрана из списка — результаты не удалены|Group removed from the list — results were kept|Топ тізімнен алынды — нәтижелер өшпеді
+Guruhdan chiqdingiz|Вы вышли из группы|You left the group|Топтан шықтыңыз
+Guruhga qo'shildingiz|Вы вступили в группу|You joined the group|Топқа қосылдыңыз
+Hali hech kim test ishlamagan.|Пока никто не прошёл тест.|No one has taken the test yet.|Әлі ешкім тест орындамаған.
+Hali o'tmadingiz —|Пока не сдали —|Not passed yet —|Әлі өтпедіңіз —
+Hammasini qaytadan|Всё заново|Start all over|Барлығын қайтадан
+Havola maydonga yozildi — nusxalang|Ссылка вставлена в поле — скопируйте|The link is in the field — copy it|Сілтеме өріске жазылды — көшіріңіз
+Havoladan nusxa|Копировать ссылку|Copy link|Сілтемені көшіру
+Havoladan nusxa olindi|Ссылка скопирована|Link copied|Сілтеме көшірілді
+Hikoya usuli: quyidagi hikoyani o'qing — qoidalar bitta manzara bo'lib esda qoladi.|Метод истории: прочитайте рассказ ниже — правила запомнятся как одна картина.|Story method: read the story below — the rules stick as one picture.|Әңгіме әдісі: төмендегі әңгімені оқыңыз — ережелер бір көрініс болып есте қалады.
+Hisob ochsangiz, natijalaringiz saqlanadi va ustozga boradi. Hozircha hisobsiz ham o'qishingiz mumkin.|Создав аккаунт, вы сохраните результаты, и они будут видны преподавателю. Пока можно учиться и без аккаунта.|With an account your results are saved and sent to your teacher. You can also study without one for now.|Аккаунт ашсаңыз, нәтижелеріңіз сақталып, ұстазға барады. Әзірге аккаунтсыз да оқи аласыз.
+Hisob tizimi yuklanmadi|Система аккаунтов не загрузилась|The account system did not load|Аккаунт жүйесі жүктелмеді
+Hisobga kiring yoki mehmon sifatida davom eting|Войдите в аккаунт или продолжите как гость|Sign in or continue as a guest|Аккаунтқа кіріңіз немесе қонақ ретінде жалғастырыңыз
+Ilovaga qaytish|Вернуться в приложение|Back to the app|Қолданбаға оралу
+Imtihonni boshlash|Начать экзамен|Start the exam|Емтиханды бастау
+Internet yo'q yoki sekin|Нет интернета или он медленный|No internet or it is slow|Интернет жоқ немесе баяу
+Internetni tekshirib, sahifani yangilang.|Проверьте интернет и обновите страницу.|Check your internet and reload the page.|Интернетті тексеріп, бетті жаңартыңыз.
+Internetni tekshirib, «Yangilash»ni bosing.|Проверьте интернет и нажмите «Обновить».|Check your internet and press «Reload».|Интернетті тексеріп, «Жаңарту» батырмасын басыңыз.
+Ism bo'yicha qidirish|Поиск по имени|Search by name|Аты бойынша іздеу
+Kalit so'z: har atama KATTA harfda, yonida «Qisqasi» — avval shuni yodlang, keyin to'liq matnni o'qing.|Ключевое слово: каждый термин ЗАГЛАВНЫМИ, рядом «Коротко» — сначала выучите это, потом читайте полный текст.|Keyword: each term in CAPITALS, with «In short» beside it — learn that first, then read the full text.|Кілт сөз: әр термин БАС әріппен, жанында «Қысқасы» — алдымен соны жаттап, кейін толық мәтінді оқыңыз.
+Kalit so'z: har band boshida qisqa sarlavha — avval sarlavhalarni yodlang, keyin to'liq matnni o'qing.|Ключевое слово: в начале каждого пункта короткий заголовок — сначала выучите заголовки, потом читайте полный текст.|Keyword: each clause starts with a short heading — learn the headings first, then read the full text.|Кілт сөз: әр тармақ басында қысқа тақырып — алдымен тақырыптарды жаттап, кейін толық мәтінді оқыңыз.
+Kartochkalar va oraliq takrorlash: bugun, ertaga, # kundan keyin va bir haftadan keyin takrorlang.|Карточки и интервальное повторение: повторите сегодня, завтра, через # дня и через неделю.|Flashcards and spaced repetition: review today, tomorrow, in # days and in a week.|Карточкалар және аралық қайталау: бүгін, ертең, # күннен кейін және бір аптадан кейін қайталаңыз.
+Kartochkani aylantirish|Перевернуть карточку|Flip the card|Карточканы аудару
+Kartochkalar|Карточки|Flashcards|Карточкалар
+🃏 Kartochkalar|🃏 Карточки|🃏 Flashcards|🃏 Карточкалар
+Keyingi savol|Следующий вопрос|Next question|Келесі сұрақ
+Keyingisi|Далее|Next|Келесі
+Kod # ta lotin harfidan iborat bo'ladi|Код состоит из # латинских букв|The code is # Latin letters|Код # латын әрпінен тұрады
+Kurs ma'lumotlari yuklanmadi|Данные курса не загрузились|Course data did not load|Курс деректері жүктелмеді
+Mavzu testi (|Тест по теме (|Topic test (|Тақырып тесті (
+Mavzu testi|Тест по теме|Topic test|Тақырып тесті
+Mavzu topilmadi|Тема не найдена|Topic not found|Тақырып табылмады
+Mavzular|Темы|Topics|Тақырыптар
+← Mavzular|← Темы|← Topics|← Тақырыптар
+Ma'nosini eslang, keyin bosing|Вспомните значение, затем нажмите|Recall the meaning, then tap|Мағынасын еске түсіріп, кейін басыңыз
+Natija shu qurilmada saqlandi.|Результат сохранён на этом устройстве.|The result was saved on this device.|Нәтиже осы құрылғыда сақталды.
+Natija ustozga yuborilmadi — internetni tekshiring|Результат не отправлен преподавателю — проверьте интернет|The result was not sent to the teacher — check your internet|Нәтиже ұстазға жіберілмеді — интернетті тексеріңіз
+Natijalar va guruh ochish|Результаты и создание группы|Results and creating groups|Нәтижелер және топ ашу
+Natijalar yuklanmadi.|Результаты не загрузились.|Results did not load.|Нәтижелер жүктелмеді.
+Natijalarni ko'rishga ruxsat hali berilmagan.|Доступ к результатам ещё не открыт.|Access to results hasn't been granted yet.|Нәтижелерді көруге әлі рұқсат берілмеген.
+Natijangiz saqlandi va ustozga yuborildi.|Ваш результат сохранён и отправлен преподавателю.|Your result was saved and sent to your teacher.|Нәтижеңіз сақталып, ұстазға жіберілді.
+Natijani ko'rish|Посмотреть результат|View result|Нәтижені көру
+O'quvchilar natijalari|Результаты учеников|Student results|Оқушылар нәтижелері
+O'rtacha|Среднее|Average|Орташа
+O'tdingiz! Barakalla.|Сдали! Отлично.|You passed! Well done.|Өттіңіз! Жарайсыз.
+O'tgan mavzu|Пройденная тема|Completed topic|Өткен тақырып
+O'tmadingiz —|Не сдали —|Not passed —|Өтпедіңіз —
+O'zingizni tekshiring: mavzu testini ishlang, xatolar «Xatolarim»ga tushadi.|Проверьте себя: пройдите тест по теме, ошибки попадут в «Мои ошибки».|Test yourself: take the topic test; mistakes go to «My mistakes».|Өзіңізді тексеріңіз: тақырып тестін орындаңыз, қателер «Қателерім» бөліміне түседі.
+Qayta yuklash|Перезагрузить|Reload|Қайта жүктеу
+Qo'shimcha mavzular|Дополнительные темы|Extra topics|Қосымша тақырыптар
+Raqam bilan bog'lang: belgi raqami guruhni bildiradi — birinchi raqam guruh raqami.|Свяжите с номером: номер знака указывает группу — первая цифра это номер группы.|Link it to the number: the sign number shows its group — the first digit is the group number.|Нөмірмен байланыстырыңыз: белгі нөмірі топты білдіреді — бірінші сан топ нөмірі.
+Raqamlar zinapoyasi: # va # chegaralarini bir marta tushunsangiz, # ta transport turini adashtirmaysiz.|Лестница чисел: поняв границы # и #, вы не перепутаете # вида транспорта.|Number ladder: once you get the # and # limits, you won't mix up the # vehicle types.|Сандар баспалдағы: # және # шектерін бір рет түсінсеңіз, # көлік түрін шатастырмайсыз.
+Raqamlar: sariq bilan ajratilgan raqamlar jadvalda yig'ilgan — ularni alohida takrorlang.|Числа: выделенные жёлтым числа собраны в таблице — повторите их отдельно.|Numbers: the numbers highlighted in yellow are collected in a table — review them separately.|Сандар: сарымен белгіленген сандар кестеге жиналған — оларды бөлек қайталаңыз.
+Raqamlarni eslab qoling|Запомните числа|Remember the numbers|Сандарды есте сақтаңыз
+🔢 Raqamlarni eslab qoling|🔢 Запомните числа|🔢 Remember the numbers|🔢 Сандарды есте сақтаңыз
+Rasm → nom: kartochkada belgini ko'rib, nomini ovoz chiqarib ayting, keyin tekshiring.|Картинка → название: посмотрите на знак на карточке, назовите вслух, потом проверьте.|Picture → name: look at the sign on the card, say its name aloud, then check.|Сурет → атау: карточкадағы белгіні көріп, атауын дауыстап айтыңыз, кейін тексеріңіз.
+Ro'yxatdan olish|Убрать из списка|Remove from list|Тізімнен алу
+Ro'yxatdan o'tmasdan boshlash|Начать без регистрации|Start without signing up|Тіркелмей бастау
+Ro'yxatdan o'tmasdan davom etish|Продолжить без регистрации|Continue without signing up|Тіркелмей жалғастыру
+Shakl va rang mantig'i: avval guruhning umumiy belgisini (shakli, rangi) yodlang — har bir belgini alohida emas.|Логика формы и цвета: сначала запомните общий признак группы (форму, цвет), а не каждый знак отдельно.|Shape and colour logic: first learn the group's common feature (shape, colour) — not each sign separately.|Пішін мен түс логикасы: алдымен топтың жалпы белгісін (пішіні, түсі) жаттаңыз — әр белгіні бөлек емес.
+Slaydlar|Слайды|Slides|Слайдтар
+Test to'xtatilsinmi? Natija saqlanmaydi.|Остановить тест? Результат не сохранится.|Stop the test? The result won't be saved.|Тест тоқтатылсын ба? Нәтиже сақталмайды.
+Test yoki bilet ishlaganingizda xato javob bergan savollaringiz shu yerga yig'iladi. To'g'ri javob bersangiz, ro'yxatdan o'chadi.|Сюда собираются вопросы, на которые вы ошиблись в тестах и билетах. Ответите верно — вопрос исчезнет из списка.|Questions you got wrong in tests or tickets are collected here. Answer correctly and it leaves the list.|Тест не билет орындағанда қате жауап берген сұрақтарыңыз осында жиналады. Дұрыс жауап берсеңіз, тізімнен өшеді.
+Testni to'xtatish|Остановить тест|Stop the test|Тестті тоқтату
+Testni boshlash|Начать тест|Start the test|Тестті бастау
+📝 Testni boshlash|📝 Начать тест|📝 Start the test|📝 Тестті бастау
+📝 Mavzu testi (# savol)|📝 Тест по теме (# вопросов)|📝 Topic test (# questions)|📝 Тақырып тесті (# сұрақ)
+Urinish|Попытка|Attempt|Әрекет
+Vazifa yuklanmoqda…|Загрузка задания…|Loading assignment…|Тапсырма жүктелуде…
+Vazifadagi savollar topilmadi|Вопросы задания не найдены|The assignment's questions were not found|Тапсырмадағы сұрақтар табылмады
+Xato|Ошибка|Mistake|Қате
+Xato: # / #|Ошибки: # / #|Mistakes: # / #|Қате: # / #
+Xato qilingan savollar yo'q 🎉|Вопросов с ошибками нет 🎉|No wrong answers 🎉|Қате жауап берілген сұрақтар жоқ 🎉
+Xatolar ustida ishlash|Работа над ошибками|Work on mistakes|Қателермен жұмыс
+Xatolar ustida ishlash (|Работа над ошибками (|Work on mistakes (|Қателермен жұмыс (
+Xatolarim (|Мои ошибки (|My mistakes (|Қателерім (
+YHQ # · to'liq kurs|ПДД # · полный курс|Road rules # · full course|ЖҚЕ # · толық курс
+YHQ # · Haydovchilik kursi|ПДД # · Курс вождения|Road rules # · Driving course|ЖҚЕ # · Жүргізушілер курсы
+YHQ # bo'yicha|по ПДД #|on Road rules #|ЖҚЕ # бойынша
+Yangilash|Обновить|Reload|Жаңарту
+Yo'l belgilari va chiziqlari|Дорожные знаки и разметка|Road signs and markings|Жол белгілері мен сызықтары
+Yo'l belgilari|Дорожные знаки|Road signs|Жол белгілері
+Yo'l harakati qoidalari|Правила дорожного движения|Road traffic rules|Жол жүрісі ережелері
+Yo'l harakati qoidalari # bo'yicha to'liq kurs|Полный курс по ПДД #|Full course on the # road rules|Жол жүрісі ережелері # бойынша толық курс
+Yo'l xaritasi: avval bo'limlar tartibini ko'ring — mavzu nechta qismdan iboratini bilasiz.|Карта: сначала посмотрите порядок разделов — узнаете, из скольких частей состоит тема.|Road map: first look at the order of sections — you'll see how many parts the topic has.|Жол картасы: алдымен бөлімдер ретін көріңіз — тақырып неше бөліктен тұратынын білесіз.
+Yo'l xaritasi: avval umumiy rasmni ko'ring — atamalar # ta guruhga bo'lingan.|Карта: сначала посмотрите общую картину — термины разделены на # групп.|Road map: first see the big picture — the terms are split into # groups.|Жол картасы: алдымен жалпы суретті көріңіз — терминдер # топқа бөлінген.
+har # soniyada o'zi yangilanadi|обновляется каждые # секунд|updates itself every # seconds|әр # секунд сайын өзі жаңарады
+mavzu boshlangan|тем начато|topics started|тақырып басталған
+mavzu o'zlashtirildi|тем освоено|topics mastered|тақырып меңгерілді
+ta bilet va yakuniy imtihon. Ustoz|билетов и итоговый экзамен. Преподаватель|tickets and a final exam. Teacher|билет және қорытынды емтихан. Ұстаз
+ta mavzu|тем|topics|тақырып
+ta savol. Ko'pi bilan|вопросов. Не больше|questions. At most|сұрақ. Ең көбі
+ta xato qilish mumkin.|ошибок допускается.|mistakes allowed.|қате жіберуге болады.
+tadan ko'p xato.|ошибок — больше допустимого.|is more than the allowed mistakes.|қатеден көп.
+🎬 Kurs bilan tanishuv — # daqiqa|🎬 Знакомство с курсом — # мин|🎬 Course introduction — # min|🎬 Курспен танысу — # минут
+🎬 Mavzu videosi|🎬 Видео по теме|🎬 Topic video|🎬 Тақырып бейнесі
+💡 Asosiy g'oyalar|💡 Главные идеи|💡 Key ideas|💡 Негізгі ойлар
+📜 Kitob matni (davomi)|📜 Текст книги (продолжение)|📜 Book text (continued)|📜 Кітап мәтіні (жалғасы)
+📜 Kitob matni: #–#-bandlar|📜 Текст книги: пункты #–#|📜 Book text: clauses #–#|📜 Кітап мәтіні: #–#-тармақтар
+📜 Belgilar|📜 Знаки|📜 Signs|📜 Белгілер
+📜 Jarimalar jadvali|📜 Таблица штрафов|📜 Table of fines|📜 Айыппұлдар кестесі
+🧠 Eslab qolish usullari|🧠 Способы запоминания|🧠 Memory techniques|🧠 Есте сақтау тәсілдері
+Eslab qolish usullari|Способы запоминания|Memory techniques|Есте сақтау тәсілдері
+🗣️ Do'stingizga tushuntiring|🗣️ Объясните другу|🗣️ Explain it to a friend|🗣️ Досыңызға түсіндіріңіз
+📖 Yo'l hikoyasi|📖 Дорожная история|📖 Road story|📖 Жол әңгімесі
+🧭 Yo'l-yo'riq:|🧭 Подсказка:|🧭 Guidance:|🧭 Нұсқау:
+Qisqasi:|Коротко:|In short:|Қысқасы:
+# mavzu rasmli dars va slaydlar bilan, mavzu testlari, imtihon biletlari va yakuniy imtihon.|# тем с уроками в картинках и слайдами, тесты по темам, экзаменационные билеты и итоговый экзамен.|# topics with illustrated lessons and slides, topic tests, exam tickets and a final exam.|Суретті сабақ пен слайдтары бар # тақырып, тақырып тесттері, емтихан билеттері және қорытынды емтихан.
+# mavzu, # savol, # bilet va yakuniy imtihon. Ustoz natijalarni ko'rib boradi.|# тем, # вопросов, # билетов и итоговый экзамен. Преподаватель следит за результатами.|# topics, # questions, # tickets and a final exam. The teacher follows your results.|# тақырып, # сұрақ, # билет және қорытынды емтихан. Ұстаз нәтижелерді қадағалайды.
+← Orqaga|← Назад|← Back|← Артқа
+Avtotest online — YHQ # kursi|Avtotest online — курс ПДД #|Avtotest online — Road rules # course|Avtotest online — ЖҚЕ # курсы
+Avtotest online — YHQ # kursi ¦ avtotest#|Avtotest online — курс ПДД # ¦ avtotest#|Avtotest online — Road rules # course ¦ avtotest#|Avtotest online — ЖҚЕ # курсы ¦ avtotest#
+Haydovchilik guvohnomasiga tayyorlaning|Готовьтесь к получению водительских прав|Get ready for your driving licence|Жүргізуші куәлігіне дайындалыңыз
+Kurs va biletlar|Курс и билеты|Course and tickets|Курс және билеттер
+Kurs yuklanmoqda…|Курс загружается…|Loading the course…|Курс жүктелуде…
+Kurs ishlashi uchun brauzerda JavaScript yoqilgan bo'lishi kerak.|Для работы курса в браузере должен быть включён JavaScript.|JavaScript must be enabled in the browser for the course to work.|Курс жұмыс істеуі үшін браузерде JavaScript қосулы болуы керек.
+Jonli video, elektron doska, slaydlar va test. Ustoz dars ochadi, o'quvchi kod bilan kiradi.|Живое видео, электронная доска, слайды и тест. Преподаватель открывает урок, ученик входит по коду.|Live video, whiteboard, slides and tests. The teacher opens a lesson, students join with a code.|Тікелей бейне, электрондық тақта, слайдтар және тест. Ұстаз сабақ ашады, оқушы кодпен кіреді.
+YHQ # bo'yicha # mavzu, slaydlar, mavzu testlari va # ta imtihon bileti. Ustoz jonli dars o'tkazadi, natijangizni ko'rib boradi.|#{2} тем по ПДД #{1}, слайды, тесты по темам и #{3} экзаменационных билетов. Преподаватель проводит живые уроки и следит за результатами.|#{2} topics on the #{1} road rules, slides, topic tests and #{3} exam tickets. The teacher runs live lessons and follows your results.|ЖҚЕ # бойынша # тақырып, слайдтар, тақырып тесттері және # емтихан билеті. Ұстаз тікелей сабақ өткізіп, нәтижеңізді қадағалайды.
+Yo'l harakati qoidalari #: # mavzu, slaydlar, testlar, # ta imtihon bileti va jonli onlayn dars.|ПДД #: # тем, слайды, тесты, # экзаменационных билетов и живой онлайн-урок.|Road rules #: # topics, slides, tests, # exam tickets and live online lessons.|Жол жүрісі ережелері #: # тақырып, слайдтар, тесттер, # емтихан билеті және тікелей онлайн сабақ.
+avtotest# bosh sahifasi|главная avtotest#|avtotest# home page|avtotest# басты беті
+avtotest# · Yaratuvchi|avtotest# · Автор|avtotest# · Created by|avtotest# · Жасаушы
+avtotest# · Yaratuvchi:|avtotest# · Автор:|avtotest# · Created by:|avtotest# · Жасаушы:
+avtotest# — YHQ kursi va onlayn dars|avtotest# — курс ПДД и онлайн-урок|avtotest# — road rules course and online lessons|avtotest# — ЖҚЕ курсы және онлайн сабақ
+avtotest# — ilova|avtotest# — приложение|avtotest# — app|avtotest# — қолданба
+Toshkent tuman #-son texnikumi|Техникум №# Ташкентского района|Tashkent District Technical College No. #|Ташкент ауданының №# техникумы
+Toshkent tuman #-son texnikumi ·|Техникум №# Ташкентского района ·|Tashkent District Technical College No. # ·|Ташкент ауданының №# техникумы ·
+Imtihon biletlari|Экзаменационные билеты|Exam tickets|Емтихан билеттері
+Yakuniy imtihon|Итоговый экзамен|Final exam|Қорытынды емтихан
+yakuniy imtihon|итоговый экзамен|final exam|қорытынды емтихан
+Barcha # savol|Все # вопросов|All # questions|Барлық # сұрақ
+Hamma # mavzu|Все # тем|All # topics|Барлық # тақырып
+# savol, haqiqiy imtihondek|# вопросов, как на настоящем экзамене|# questions, like the real exam|# сұрақ, нағыз емтихандағыдай
+# mavzu|# тем|# topics|# тақырып
+# mavzu, rasmli darslar va slaydlar|# тем, уроки с картинками и слайды|# topics, illustrated lessons and slides|# тақырып, суретті сабақтар мен слайдтар
+# mavzu, slaydlar, biletlar, yakuniy imtihon|# тем, слайды, билеты, итоговый экзамен|# topics, slides, tickets, final exam|# тақырып, слайдтар, билеттер, қорытынды емтихан
+# / # mavzu o'qildi · # ta savol ▶|# / # тем прочитано · # вопросов ▶|# / # topics read · # questions ▶|# / # тақырып оқылды · # сұрақ ▶
+# ta mavzu o'qildi|# тем прочитано|# topics read|# тақырып оқылды
+# ta savol|# вопросов|# questions|# сұрақ
+# savol|# вопросов|# questions|# сұрақ
+Boshlash · #-mavzu|Начать · тема #|Start · topic #|Бастау · #-тақырып
+Boshlash: #-mavzu ▶|Начать: тема # ▶|Start: topic # ▶|Бастау: #-тақырып ▶
+#-mavzu →|Тема # →|Topic # →|#-тақырып →
+← #-mavzu|← Тема #|← Topic #|← #-тақырып
+#-mavzu|Тема #|Topic #|#-тақырып
+#-mavzu · Yo'l harakati qoidalari|Тема # · Правила дорожного движения|Topic # · Road traffic rules|#-тақырып · Жол жүрісі ережелері
+#-mavzu · Yo'l belgilari va chiziqlari|Тема # · Дорожные знаки и разметка|Topic # · Road signs and markings|#-тақырып · Жол белгілері мен сызықтары
+#-mavzu · Qo'shimcha mavzular|Тема # · Дополнительные темы|Topic # · Extra topics|#-тақырып · Қосымша тақырыптар
+Test #/#|Тест #/#|Test #/#|Тест #/#
+Yodlangan: # / #|Выучено: # / #|Learned: # / #|Жатталды: # / #
+✓ Bildim|✓ Знаю|✓ I knew it|✓ Білдім
+✗ Bilmadim|✗ Не знаю|✗ I didn't know|✗ Білмедім
+✗ Noto'g'ri. To'g'ri javob: @|✗ Неверно. Правильный ответ: @|✗ Wrong. Correct answer: @|✗ Қате. Дұрыс жауап: @
+✓ To'g'ri!|✓ Верно!|✓ Correct!|✓ Дұрыс!
+Javobni top|Найдите ответ|Find the answer|Жауапты табыңыз
+Atamani top|Найдите термин|Find the term|Терминді табыңыз
+Qaysi atama?|Какой термин?|Which term?|Қай термин?
+Bu qaysi belgi?|Что это за знак?|Which sign is this?|Бұл қай белгі?
+Bu qaysi belgi? Eslang, keyin bosing|Что это за знак? Вспомните и нажмите|Which sign is this? Recall it, then tap|Бұл қай белгі? Еске түсіріп, кейін басыңыз
+Varaqlash|Листать|Browse|Парақтау
+Birinchi test|Первый тест|First test|Бірінші тест
+Bilet topshirildi|Билет сдан|Ticket completed|Билет тапсырылды
+Video darslar|Видеоуроки|Video lessons|Бейне сабақтар
+Kurs bilan tanishuv|Знакомство с курсом|Course introduction|Курспен танысу
+Oldindan ogohlantiradi|Предупреждает заранее|Warns in advance|Алдын ала ескертеді
+O'qilgan mavzular|Прочитанные темы|Topics read|Оқылған тақырыптар
+Mavzular va testlar|Темы и тесты|Topics and tests|Тақырыптар мен тесттер
+Darslar|Уроки|Lessons|Сабақтар
+Belgilar|Знаки|Signs|Белгілер
+Yo'l chiziqlari|Дорожная разметка|Road markings|Жол сызықтары
+Jarimalar jadvali|Таблица штрафов|Table of fines|Айыппұлдар кестесі
+Jarimalar (MJtK)|Штрафы (КоАО)|Fines (Administrative Code)|Айыппұлдар (ӘҚБК)
+-modda · Qancha jarima?|-я статья · Какой штраф?|article · What is the fine?|-бап · Айыппұл қанша?
+Hisoblash: BHM × koeffitsiyent|Расчёт: БРВ × коэффициент|Calculation: BCA × factor|Есептеу: БЕШ × коэффициент
+BHM — bazaviy hisoblash miqdori|БРВ — базовая расчётная величина|BCA — base calculation amount|БЕШ — базалық есептік шама
+# BHM|# БРВ|# BCA|# БЕШ
+# BHM = # # so'm|# БРВ = # # сум|# BCA = # # soums|# БЕШ = # # сом
+# # # so'm|# # # сум|# # # soums|# # # сом
+# # so'm|# # сум|# # soums|# # сом
+Masalan, # BHM = # # so'm; # BHM = # # # so'm.|Например, # БРВ = # # сум; # БРВ = # # # сум.|For example, # BCA = # # soums; # BCA = # # # soums.|Мысалы, # БЕШ = # # сом; # БЕШ = # # # сом.
+Asosiy atamalar|Основные термины|Key terms|Негізгі терминдер
+Umumiy qoidalar va atamalar|Общие положения и термины|General rules and terms|Жалпы ережелер мен терминдер
+#-band — ASOSIY ATAMALAR lug'ati|Пункт # — словарь ОСНОВНЫХ ТЕРМИНОВ|Clause # — glossary of KEY TERMS|#-тармақ — НЕГІЗГІ ТЕРМИНДЕР сөздігі
+#–#-bandlar: asosiy qoidalar|Пункты #–#: основные правила|Clauses #–#: core rules|#–#-тармақтар: негізгі ережелер
+Kirish|Вход|Sign in|Кіру

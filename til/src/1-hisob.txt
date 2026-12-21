@@ -1,0 +1,130 @@
+Pochtangizni (va «Spam»ni) tekshirib, havolani bosing.|Проверьте почту (и папку «Спам») и перейдите по ссылке.|Check your email (and the Spam folder) and click the link.|Поштаңызды (және «Спам» қалтасын) тексеріп, сілтемені басыңыз.
+Kirish|Вход|Sign in|Кіру
+Ro'yxatdan o'tish|Регистрация|Sign up|Тіркелу
+Bekor qilish (chiqish)|Отмена (выйти)|Cancel (sign out)|Болдырмау (шығу)
+Bir marta so'raladi: ustozingiz sizni shu ism bilan ko'radi.|Спрашивается один раз: преподаватель будет видеть вас под этим именем.|Asked only once: your teacher will see you under this name.|Бір рет сұралады: ұстазыңыз сізді осы атпен көреді.
+Bog'lash|Привязать|Link|Байланыстыру
+Brauzer cookie'ni bloklayapti — Chrome'da oching.|Браузер блокирует cookie — откройте в Chrome.|The browser is blocking cookies — open it in Chrome.|Браузер cookie-ді бұғаттап тұр — Chrome-да ашыңыз.
+Bu email bilan hisob boshqa usulda (masalan, Google) ochilgan. Avval o'sha usul bilan kiring, keyin «Hisobim»da yangi usulni ulang.|Аккаунт с этим email создан другим способом (например, через Google). Сначала войдите тем способом, затем подключите новый в разделе «Мой аккаунт».|An account with this email was created another way (e.g. Google). Sign in that way first, then connect the new method in «My account».|Бұл email-мен аккаунт басқа тәсілмен (мысалы, Google) ашылған. Алдымен сол тәсілмен кіріп, «Менің аккаунтым» бөлімінде жаңа тәсілді қосыңыз.
+Bu hisob boshqa foydalanuvchiga ulangan.|Этот аккаунт привязан к другому пользователю.|This account is linked to another user.|Бұл аккаунт басқа пайдаланушыға байланыстырылған.
+Bu kirish usuli hali yoqilmagan.|Этот способ входа ещё не включён.|This sign-in method is not enabled yet.|Бұл кіру тәсілі әлі қосылмаған.
+Bu login band — boshqasini tanlang.|Этот логин занят — выберите другой.|This login is taken — choose another.|Бұл логин бос емес — басқасын таңдаңыз.
+Bu login yoki email band. Agar u sizniki bo'lsa — «Kirish» bo'limidan kiring (Gmail bo'lsa «Google bilan kirish»).|Этот логин или email занят. Если он ваш — войдите через «Вход» (для Gmail — «Войти через Google»).|This login or email is taken. If it is yours, use «Sign in» (for Gmail — «Sign in with Google»).|Бұл логин не email бос емес. Егер ол сіздікі болса — «Кіру» бөлімінен кіріңіз (Gmail болса — «Google арқылы кіру»).
+Bu loginga pochta bog'lanmagan. Hisobingizga Telegram bog'langan bo'lsa — «Telegram orqali kirish» bilan kiring. Aks holda ustozingizga yoki administratorga murojaat qiling.|К этому логину не привязана почта. Если к аккаунту привязан Telegram — войдите через «Вход через Telegram». Иначе обратитесь к преподавателю или администратору.|No email is linked to this login. If Telegram is linked to your account, use «Sign in with Telegram». Otherwise contact your teacher or the administrator.|Бұл логинге пошта байланыстырылмаған. Аккаунтыңызға Telegram байланыстырылса — «Telegram арқылы кіру» арқылы кіріңіз. Әйтпесе ұстазыңызға немесе әкімшіге хабарласыңыз.
+Bu sayt manzili Firebase'da ruxsat etilmagan.|Адрес этого сайта не разрешён в Firebase.|This site address is not allowed in Firebase.|Бұл сайт мекенжайына Firebase-те рұқсат жоқ.
+Bu usul allaqachon ulangan.|Этот способ уже подключён.|This method is already connected.|Бұл тәсіл бұрыннан қосылған.
+Bunday login yo'q.|Такого логина нет.|No such login.|Мұндай логин жоқ.
+Chiqish|Выйти|Sign out|Шығу
+Email noto'g'ri yozilgan.|Email указан неверно.|The email is invalid.|Email қате жазылған.
+Guruh (ixtiyoriy)|Группа (необязательно)|Group (optional)|Топ (міндетті емес)
+Havolani yuborish|Отправить ссылку|Send link|Сілтемені жіберу
+Hisob|Аккаунт|Account|Аккаунт
+Hisob oddiy login (email emas) bilan ochilgan bo'lsa, parolni ustozingiz yoki administrator yangilaydi.|Если аккаунт создан с обычным логином (не email), пароль обновит преподаватель или администратор.|If the account uses a plain login (not an email), your teacher or the administrator will reset the password.|Аккаунт қарапайым логинмен (email емес) ашылса, құпиясөзді ұстазыңыз немесе әкімші жаңартады.
+Hisobim|Мой аккаунт|My account|Менің аккаунтым
+Hisobingiz o'chirildi.|Ваш аккаунт удалён.|Your account has been deleted.|Аккаунтыңыз жойылды.
+Hisobingizga bog'langan|Привязано к вашему аккаунту|Linked to your account|Аккаунтыңызға байланыстырылған
+Hisobni butunlay o'chirish|Удалить аккаунт навсегда|Delete account permanently|Аккаунтты толық жою
+Hisobni o'chirish|Удалить аккаунт|Delete account|Аккаунтты жою
+Ikkalasi ham bo'lmasa — ustozingizga yoki administratorga murojaat qiling.|Если нет ни того, ни другого — обратитесь к преподавателю или администратору.|If you have neither, contact your teacher or the administrator.|Екеуі де болмаса — ұстазыңызға немесе әкімшіге хабарласыңыз.
+Ikki yo'l bor|Есть два способа|There are two ways|Екі жол бар
+Ilova ichidagi brauzer|Встроенный браузер приложения|In-app browser|Қолданба ішіндегі браузер
+Internet yo'q yoki sekin.|Нет интернета или он медленный.|No internet or it is slow.|Интернет жоқ немесе баяу.
+Ism va familiyangizni yozing.|Введите имя и фамилию.|Enter your first and last name.|Аты-жөніңізді жазыңыз.
+Juda ko'p urinish. Birozdan keyin qayta urining.|Слишком много попыток. Повторите чуть позже.|Too many attempts. Try again a bit later.|Тым көп әрекет. Біраздан кейін қайталаңыз.
+Kirish usullari|Способы входа|Sign-in methods|Кіру тәсілдері
+Kirishga qaytish|Вернуться ко входу|Back to sign in|Кіруге оралу
+Login (email) yoki parol noto'g'ri.|Неверный логин (email) или пароль.|Wrong login (email) or password.|Логин (email) немесе құпиясөз қате.
+Login (email) yoki parol noto'g'ri. Hisobni Google orqali ochgan bo'lsangiz — «Google bilan kirish»ni bosing.|Неверный логин (email) или пароль. Если аккаунт создан через Google — нажмите «Войти через Google».|Wrong login (email) or password. If you created the account with Google, press «Sign in with Google».|Логин (email) немесе құпиясөз қате. Аккаунтты Google арқылы ашсаңыз — «Google арқылы кіру» батырмасын басыңыз.
+Login (yoki email) va parol bilan kiring, yoki pastdagi tarmoqlardan birini tanlang.|Войдите с логином (или email) и паролем или выберите одну из сетей ниже.|Sign in with your login (or email) and password, or choose one of the networks below.|Логин (немесе email) және құпиясөзбен кіріңіз немесе төмендегі желілердің бірін таңдаңыз.
+Login #–# ta lotin harfi yoki raqamdan iborat bo'lsin.|Логин должен состоять из #–# латинских букв или цифр.|The login must be #–# Latin letters or digits.|Логин #–# латын әрпі немесе саннан тұрсын.
+Login #–# ta lotin harfi/raqam bo'lsin yoki to'liq email yozing (masalan, ism@gmail.com).|Логин — #–# латинских букв/цифр, или введите полный email (например, name@gmail.com).|The login must be #–# Latin letters/digits, or enter a full email (e.g. name@gmail.com).|Логин #–# латын әрпі/сан болсын немесе толық email жазыңыз (мысалы, name@gmail.com).
+Login va parol qo'shing|Добавьте логин и пароль|Add a login and password|Логин мен құпиясөз қосыңыз
+Login va parol qo'shish|Добавить логин и пароль|Add login and password|Логин мен құпиясөз қосу
+Login yoki Gmail bilan hisob oching, yoki pastdagi tarmoqlardan birini tanlang.|Создайте аккаунт с логином или Gmail или выберите одну из сетей ниже.|Create an account with a login or Gmail, or choose one of the networks below.|Логин немесе Gmail арқылы аккаунт ашыңыз немесе төмендегі желілердің бірін таңдаңыз.
+Login yoki email|Логин или email|Login or email|Логин немесе email
+Login yoki parol noto'g'ri.|Неверный логин или пароль.|Wrong login or password.|Логин немесе құпиясөз қате.
+Loginni unutdingizmi?|Забыли логин?|Forgot your login?|Логинді ұмыттыңыз ба?
+Ma'lumotlaringiz o'chirildi. Kirish hisobini o'chirish uchun xavfsizlik talabi bilan hisobdan chiqib, qayta kiring va «Hisobni butunlay o'chirish»ni yana bosing.|Ваши данные удалены. Чтобы удалить сам аккаунт входа, по требованию безопасности выйдите, войдите снова и ещё раз нажмите «Удалить аккаунт навсегда».|Your data has been deleted. To delete the sign-in account itself, for security sign out, sign in again and press «Delete account permanently» once more.|Деректеріңіз жойылды. Кіру аккаунтын жою үшін қауіпсіздік талабы бойынша шығып, қайта кіріңіз де, «Аккаунтты толық жою» батырмасын тағы басыңыз.
+Orqaga|Назад|Back|Артқа
+O'chirib bo'lmadi|Не удалось удалить|Could not delete|Жою мүмкін болмады
+O'qituvchi|Преподаватель|Teacher|Оқытушы
+O'qituvchi so'rovingiz administrator tasdig'ini kutmoqda.|Ваша заявка преподавателя ждёт подтверждения администратора.|Your teacher request is waiting for administrator approval.|Оқытушы өтінішіңіз әкімшінің растауын күтуде.
+O'quvchi|Ученик|Student|Оқушы
+Parol|Пароль|Password|Құпиясөз
+Parol kamida # belgi bo'lsin.|Пароль — не меньше # символов.|The password must be at least # characters.|Құпиясөз кемінде # таңба болсын.
+Parolni tiklash|Восстановить пароль|Reset password|Құпиясөзді қалпына келтіру
+Parolni unutdingizmi?|Забыли пароль?|Forgot your password?|Құпиясөзді ұмыттыңыз ба?
+Pastdagi tugmani bosing va Telegram'da tasdiqlang.|Нажмите кнопку ниже и подтвердите в Telegram.|Press the button below and confirm in Telegram.|Төмендегі батырманы басып, Telegram-да растаңыз.
+Pochta (ixtiyoriy) — login yoki parolni unutsangiz tiklash uchun|Почта (необязательно) — для восстановления, если забудете логин или пароль|Email (optional) — to recover your login or password if you forget them|Пошта (міндетті емес) — логин не құпиясөзді ұмытсаңыз, қалпына келтіру үшін
+Pochta (tiklash uchun)|Почта (для восстановления)|Email (for recovery)|Пошта (қалпына келтіру үшін)
+Pochta bog'lagan bo'lsangiz|Если вы привязали почту|If you linked an email|Пошта байланыстырған болсаңыз
+Pochta yoki login|Почта или логин|Email or login|Пошта немесе логин
+Pochta —|Почта —|Email —|Пошта —
+Pochtangiz|Ваша почта|Your email|Поштаңыз
+Pochtani to'liq yozing (masalan, ism@gmail.com) yoki bo'sh qoldiring.|Введите почту полностью (например, name@gmail.com) или оставьте пустым.|Enter the full email (e.g. name@gmail.com) or leave it empty.|Поштаны толық жазыңыз (мысалы, name@gmail.com) немесе бос қалдырыңыз.
+Pochtani to'liq yozing.|Введите почту полностью.|Enter the full email.|Поштаны толық жазыңыз.
+Profilingizni to'ldiring|Заполните профиль|Complete your profile|Профиліңізді толтырыңыз
+Qo'shish|Добавить|Add|Қосу
+Saqlash|Сохранить|Save|Сақтау
+Sayt hali sozlanmoqda — hisoblar tez orada ishlaydi.|Сайт ещё настраивается — аккаунты скоро заработают.|The site is still being set up — accounts will work soon.|Сайт әлі бапталуда — аккаунттар жақында жұмыс істейді.
+Saytni brauzerda ochish|Открыть сайт в браузере|Open the site in a browser|Сайтты браузерде ашу
+Siz administratorsiz.|Вы администратор.|You are an administrator.|Сіз әкімшісіз.
+Siz kimsiz?|Кто вы?|Who are you?|Сіз кімсіз?
+Siz tasdiqlangan o'qituvchisiz.|Вы подтверждённый преподаватель.|You are an approved teacher.|Сіз расталған оқытушысыз.
+Tasdiqlash so'zi mos kelmadi.|Слово подтверждения не совпало.|The confirmation word did not match.|Растау сөзі сәйкес келмеді.
+Tasdiqlash uchun|Для подтверждения|To confirm|Растау үшін
+Tasdiqlash xatini yuborish|Отправить письмо подтверждения|Send confirmation email|Растау хатын жіберу
+Tekshirib bo'lmadi — internetni tekshiring.|Не удалось проверить — проверьте интернет.|Could not check — check your internet.|Тексеру мүмкін болмады — интернетті тексеріңіз.
+Telegram (parolsiz kirish)|Telegram (вход без пароля)|Telegram (sign in without a password)|Telegram (құпиясөзсіз кіру)
+Telegram bog'lagan bo'lsangiz|Если вы привязали Telegram|If you linked Telegram|Telegram байланыстырған болсаңыз
+Telegram bog'landi ✓ Endi «Telegram orqali kirish» bilan shu hisobga parolsiz kirasiz.|Telegram привязан ✓ Теперь вы входите в этот аккаунт без пароля через «Вход через Telegram».|Telegram linked ✓ Now you can sign in to this account without a password via «Sign in with Telegram».|Telegram байланыстырылды ✓ Енді «Telegram арқылы кіру» арқылы осы аккаунтқа құпиясөзсіз кіресіз.
+Telegram bog'lanmadi|Telegram не привязан|Telegram was not linked|Telegram байланыстырылмады
+Telegram ichida|Внутри Telegram|Inside Telegram|Telegram ішінде
+Telegram orqali kirib bo'lmadi|Не удалось войти через Telegram|Could not sign in with Telegram|Telegram арқылы кіру мүмкін болмады
+Telegram orqali kirish|Вход через Telegram|Sign in with Telegram|Telegram арқылы кіру
+Telegram yuklanmadi. Internetni tekshiring.|Telegram не загрузился. Проверьте интернет.|Telegram did not load. Check your internet.|Telegram жүктелмеді. Интернетті тексеріңіз.
+Ulash|Подключить|Connect|Қосу
+Xatdagi havolani bosganingizdan keyin hisobga|После перехода по ссылке из письма в аккаунт|After you click the link in the email, the account|Хаттағы сілтемені басқаннан кейін аккаунтқа
+Xatolik|Ошибка|Error|Қате
+Xavfsizlik uchun chiqib, qayta kiring va yana urinib ko'ring.|В целях безопасности выйдите, войдите снова и попробуйте ещё раз.|For security, sign out, sign in again and try once more.|Қауіпсіздік үшін шығып, қайта кіріңіз де, тағы байқап көріңіз.
+Yangi login|Новый логин|New login|Жаңа логин
+Yopish|Закрыть|Close|Жабу
+Yuborildi. Pochtangizni (va «Spam» papkasini) tekshiring.|Отправлено. Проверьте почту (и папку «Спам»).|Sent. Check your email (and the Spam folder).|Жіберілді. Поштаңызды (және «Спам» қалтасын) тексеріңіз.
+Yuklanmoqda…|Загрузка…|Loading…|Жүктелуде…
+bilan kiring.|войдите.|to sign in.|арқылы кіріңіз.
+bilan kirish|вход|sign in|арқылы кіру
+bog'langan|привязано|linked|байланыстырылған
+bu oynada ishlamaydi.|в этом окне не работает.|does not work in this window.|бұл терезеде жұмыс істемейді.
+deb yozing|напишите|type|деп жазыңыз
+hisobingiz, natijalaringiz, guruhlardagi a'zoligingiz va uy vazifa javoblaringiz butunlay o'chiriladi. Buni qaytarib bo'lmaydi.|ваш аккаунт, результаты, членство в группах и ответы на домашние задания будут удалены навсегда. Это нельзя отменить.|your account, results, group memberships and homework answers will be deleted permanently. This cannot be undone.|аккаунтыңыз, нәтижелеріңіз, топтардағы мүшелігіңіз және үй тапсырмасы жауаптарыңыз толық жойылады. Мұны қайтару мүмкін емес.
+ism@gmail.com yoki login|name@gmail.com или логин|name@gmail.com or login|name@gmail.com немесе логин
+kirishga ruxsat bermaydi.|не разрешает вход.|does not allow sign-in.|кіруге рұқсат бермейді.
+kirishini bloklaydi.|блокирует вход.|blocks sign-in.|кіруді бұғаттайды.
+loginingizni|ваш логин|your login|логиніңізді
+masalan: Axmadustoz yoki ism@gmail.com|например: Axmadustoz или name@gmail.com|e.g. Axmadustoz or name@gmail.com|мысалы: Axmadustoz немесе name@gmail.com
+pochta va parol|почта и пароль|email and password|пошта және құпиясөз
+pochtangizni|вашу почту|your email|поштаңызды
+pochtani|почту|the email|поштаны
+pochtasiga bog'langan. Shu pochtani to'liq yozib, «Havolani yuborish»ni bosing.|привязан к почте. Введите эту почту полностью и нажмите «Отправить ссылку».|is linked to this email. Enter it in full and press «Send link».|поштасына байланыстырылған. Сол поштаны толық жазып, «Сілтемені жіберу» батырмасын басыңыз.
+yoki login / email bilan|или с логином / email|or with login / email|немесе логин / email арқылы
+yozib kiring. Loginingiz «Hisobim»da ko'rinadi. Parolni ham unutgan bo'lsangiz — «Parolni unutdingizmi?».|и войдите. Ваш логин виден в «Моём аккаунте». Если забыли и пароль — «Забыли пароль?».|and sign in. Your login is shown in «My account». If you also forgot the password — «Forgot your password?».|жазып кіріңіз. Логиніңіз «Менің аккаунтым» бөлімінде көрінеді. Құпиясөзді де ұмытсаңыз — «Құпиясөзді ұмыттыңыз ба?».
+yozing — parolni tiklash havolasi o'sha pochtaga yuboriladi. Pochtani eslay olmasangiz|— ссылка для сброса пароля придёт на эту почту. Если не помните почту|— a password reset link will be sent to that email. If you can't remember the email|жазыңыз — құпиясөзді қалпына келтіру сілтемесі сол поштаға жіберіледі. Поштаны есіңізге түсіре алмасаңыз
+yozing: qaysi pochtaga bog'langanini ko'rsatamiz.|— покажем, к какой почте он привязан.|— we will show which email it is linked to.|жазыңыз: қай поштаға байланыстырылғанын көрсетеміз.
+— «Kirish»da login o'rniga|— во «Входе» вместо логина|— in «Sign in» instead of the login|— «Кіру» бөлімінде логиннің орнына
+— «Telegram orqali kirish» tugmasini bosing, parol kerak emas.|— нажмите «Вход через Telegram», пароль не нужен.|— press «Sign in with Telegram», no password needed.|— «Telegram арқылы кіру» батырмасын басыңыз, құпиясөз керек емес.
+Mehmon sifatida kirish|Войти как гость|Continue as guest|Қонақ ретінде кіру
+Loginsiz kirish (mehmon)|Вход без логина (гость)|Sign in without a login (guest)|Логинсіз кіру (қонақ)
+Hisobingizga kiring|Войдите в аккаунт|Sign in to your account|Аккаунтыңызға кіріңіз
+Kirish yoki hisob ochish|Войти или создать аккаунт|Sign in or create an account|Кіру немесе аккаунт ашу
+Hisob ochish|Создать аккаунт|Create account|Аккаунт ашу
+Ism va familiya|Имя и фамилия|First and last name|Аты-жөні
+Masalan: Ali Valiyev|Например: Ali Valiyev|For example: Ali Valiyev|Мысалы: Ali Valiyev
+Login|Логин|Login|Логин
+Hisob xavfsizligi|Безопасность аккаунта|Account security|Аккаунт қауіпсіздігі
+Hisobdan chiqish|Выйти из аккаунта|Sign out|Аккаунттан шығу
+Hisobdan chiqasizmi?|Выйти из аккаунта?|Sign out?|Аккаунттан шығасыз ба?
+Ismni o'zgartirish|Изменить имя|Change name|Атын өзгерту
+Login va parol — cr#|Логин и пароль — cr#|Login and password — cr#|Логин мен құпиясөз — cr#
+Pochta va Telegram bog'lash — login yoki parolni unutsangiz tiklash uchun|Привязка почты и Telegram — для восстановления, если забудете логин или пароль|Link email and Telegram — to recover if you forget your login or password|Пошта мен Telegram байланыстыру — логин не құпиясөзді ұмытсаңыз, қалпына келтіру үшін
+Qanday ma'lumot saqlanadi, hisobni o'chirish|Какие данные хранятся, удаление аккаунта|What data is stored, deleting the account|Қандай деректер сақталады, аккаунтты жою
+Maxfiylik siyosati|Политика конфиденциальности|Privacy policy|Құпиялылық саясаты

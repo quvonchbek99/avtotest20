@@ -1,0 +1,312 @@
+# mavzu. Har mavzu uchun: rasmli dars, slaydlar (darsda ekranga chiqarish uchun), guruhga test berish va shu mavzuda jonli dars.|# тем. Для каждой: урок с картинками, слайды (для показа на экране), тест для группы и живой урок по теме.|# topics. For each: an illustrated lesson, slides (to show on screen), a test for the group and a live lesson on the topic.|# тақырып. Әрқайсысына: суретті сабақ, слайдтар (экранға шығару үшін), топқа тест және осы тақырыпта тікелей сабақ.
+Bilet (|Билет (|Ticket (|Билет (
+Bilet raqami|Номер билета|Ticket number|Билет нөмірі
+Butun guruhga (hammaga bir xil savollar)|Всей группе (одинаковые вопросы)|Whole group (same questions for all)|Бүкіл топқа (бәріне бірдей сұрақтар)
+Kimga|Кому|To whom|Кімге
+Mavzu|Тема|Topic|Тақырып
+Mavzu qidirish|Поиск темы|Search topics|Тақырып іздеу
+Mavzu tanlang…|Выберите тему…|Choose a topic…|Тақырып таңдаңыз…
+Mavzu testi (# savol)|Тест по теме (# вопросов)|Topic test (# questions)|Тақырып тесті (# сұрақ)
+Sarlavha|Заголовок|Title|Тақырыбы
+Tahlil sahifasidan tanlash →|Выбрать на странице анализа →|Pick from the analysis page →|Талдау бетінен таңдау →
+Tanlangan o'quvchilarga|Выбранным ученикам|Selected students|Таңдалған оқушыларға
+Test turi|Тип теста|Test type|Тест түрі
+Topshirilmadi|Не сдано|Not submitted|Тапсырылмады
+Topshiriq matni|Текст задания|Assignment text|Тапсырма мәтіні
+Yakuniy imtihon (aralash)|Итоговый экзамен (смешанный)|Final exam (mixed)|Қорытынды емтихан (аралас)
+tozalash|очистить|clear|тазалау
+APK fayl · internet sekin bo'lsa ham ishlaydi|APK-файл · работает даже при медленном интернете|APK file · works even on slow internet|APK файл · интернет баяу болса да жұмыс істейді
+Administrator tasdiqlagach, o'qituvchi menyusi ochiladi.|После подтверждения администратором откроется меню преподавателя.|Once the administrator approves, the teacher menu opens.|Әкімші растағаннан кейін оқытушы мәзірі ашылады.
+Android ilovani yuklab olish|Скачать приложение для Android|Download the Android app|Android қолданбасын жүктеу
+Avtotest tahlili|Анализ автотеста|Autotest analysis|Автотест талдауы
+Bahoni tanlang|Выберите оценку|Choose a grade|Бағаны таңдаңыз
+Belgi bor — keldi, belgisiz — NB.|Отмечен — пришёл, без отметки — Н/Б.|Checked — present, unchecked — absent.|Белгі бар — келді, белгісіз — келмеді.
+Bildirishnomalar|Уведомления|Notifications|Хабарландырулар
+Bildirishnomalar yoqildi ✓|Уведомления включены ✓|Notifications on ✓|Хабарландырулар қосылды ✓
+Boshlash|Начать|Start|Бастау
+Bu brauzer ovoz yozishni qo'llamaydi|Этот браузер не поддерживает запись звука|This browser does not support audio recording|Бұл браузер дыбыс жазуды қолдамайды
+Bu guruhga hali vazifa berilmagan.|Этой группе ещё не давали заданий.|No assignments have been given to this group yet.|Бұл топқа әлі тапсырма берілмеген.
+Bu oyda|В этом месяце|This month|Осы айда
+Bunday kodli guruh topilmadi|Группа с таким кодом не найдена|No group found with this code|Мұндай кодты топ табылмады
+Chiqarish|Исключить|Remove|Шығару
+Click, Payme, karta · ijtimoiy tarmoqlar|Click, Payme, карта · соцсети|Click, Payme, card · social media|Click, Payme, карта · әлеуметтік желілер
+Click, Payme, karta · ijtimoiy tarmoqlar · darajalar|Click, Payme, карта · соцсети · уровни|Click, Payme, card · social media · levels|Click, Payme, карта · әлеуметтік желілер · деңгейлер
+Dars kutilayotganda|Пока ждём урок|While waiting for the lesson|Сабақты күткенде
+Dars kutilayotganda · #-mavzu|Пока ждём урок · тема #|While waiting for the lesson · topic #|Сабақты күткенде · #-тақырып
+Darslar va biletlar|Уроки и билеты|Lessons and tickets|Сабақтар мен билеттер
+Darslar, slaydlar va testlar qaysi alifboda chiqsin.|На каком алфавите показывать уроки, слайды и тесты.|Which alphabet to use for lessons, slides and tests.|Сабақтар, слайдтар мен тесттер қай әліпбиде шықсын.
+Darsni takrorlash va testni qayta ishlash|Повторить урок и пройти тест заново|Review the lesson and retake the test|Сабақты қайталау және тестті қайта тапсыру
+Davom etish|Продолжить|Continue|Жалғастыру
+Davomatni saqlash|Сохранить посещаемость|Save attendance|Қатысуды сақтау
+Davomatni yangilash|Обновить посещаемость|Update attendance|Қатысуды жаңарту
+Endi yakuniy imtihonni topshiring|Теперь сдайте итоговый экзамен|Now take the final exam|Енді қорытынды емтиханды тапсырыңыз
+Guruh|Группа|Group|Топ
+Guruh ochildi · kod|Группа создана · код|Group created · code|Топ ашылды · код
+Guruh ochilgach # harfli kod chiqadi — o'quvchilar shu kod yoki havola bilan qo'shiladi.|После создания группы появится код из # букв — ученики присоединяются по нему или по ссылке.|Once the group is created, a #-letter code appears — students join with it or the link.|Топ ашылғаннан кейін # әріпті код шығады — оқушылар осы код немесе сілтеме арқылы қосылады.
+Guruh oching → # harfli kodni yoki «Havola»ni o'quvchilarga yuboring. Kirgan o'quvchi «Qo'shilish so'rovlari»da chiqadi — «✓ Qabul»ni bosing.|Создайте группу → отправьте ученикам код из # букв или «Ссылку». Вошедший ученик появится в «Заявках на вступление» — нажмите «✓ Принять».|Create a group → send students the #-letter code or the «Link». A student who joins appears in «Join requests» — press «✓ Accept».|Топ ашыңыз → # әріпті кодты немесе «Сілтемені» оқушыларға жіберіңіз. Кірген оқушы «Қосылу өтініштері» бөлімінде шығады — «✓ Қабылдау» батырмасын басыңыз.
+Guruh o'chirilsa, o'quvchilar undan chiqariladi. Vazifalar va natijalar saqlanib qoladi.|При удалении группы ученики будут исключены. Задания и результаты сохранятся.|If the group is deleted, students are removed from it. Assignments and results are kept.|Топ жойылса, оқушылар одан шығарылады. Тапсырмалар мен нәтижелер сақталады.
+Guruh qidirilmoqda…|Поиск группы…|Looking for the group…|Топ ізделуде…
+Guruhda o'quvchi yo'q|В группе нет учеников|No students in the group|Топта оқушы жоқ
+Guruhdan chiqasizmi?|Выйти из группы?|Leave the group?|Топтан шығасыз ба?
+Guruhga qanday qo'shilaman?|Как вступить в группу?|How do I join a group?|Топқа қалай қосыламын?
+Guruhga qo'shiling|Вступите в группу|Join a group|Топқа қосылыңыз
+Guruhga qo'shilish|Вступить в группу|Join a group|Топқа қосылу
+Guruhga yuborish|Отправить группе|Send to group|Топқа жіберу
+Guruhingiz yo'q. Guruhsiz dars ochilsinmi?|У вас нет группы. Открыть урок без группы?|You have no group. Start a lesson without a group?|Тобыңыз жоқ. Топсыз сабақ ашылсын ба?
+Guruhlar bo'yicha davomat, test va uy vazifa jadvali|Таблица посещаемости, тестов и домашних заданий по группам|Attendance, test and homework table by group|Топтар бойынша қатысу, тест және үй тапсырмасы кестесі
+Guruhlarim|Мои группы|My groups|Менің топтарым
+Guruhni tanlab darsni boshlang — shu guruh o'quvchilarida «Jonli dars boshlandi» tugmasi chiqadi.|Выберите группу и начните урок — у её учеников появится кнопка «Живой урок начался».|Choose a group and start the lesson — its students will see a «Live lesson started» button.|Топты таңдап, сабақты бастаңыз — сол топ оқушыларында «Тікелей сабақ басталды» батырмасы шығады.
+Guruhni tanlang — har o'quvchining davomati, test va uy vazifa natijalari bitta jadvalda.|Выберите группу — посещаемость, тесты и домашние задания каждого ученика в одной таблице.|Choose a group — each student's attendance, tests and homework in one table.|Топты таңдаңыз — әр оқушының қатысуы, тест және үй тапсырмасы нәтижелері бір кестеде.
+Guruhsiz dars ochish|Открыть урок без группы|Start a lesson without a group|Топсыз сабақ ашу
+Hali guruhga qo'shilmagansiz.|Вы ещё не в группе.|You haven't joined a group yet.|Сіз әлі топқа қосылмадыңыз.
+Guruhga qo'shilmagansiz|Вы не в группе|You are not in a group|Топқа қосылмағансыз
+Hali mavzu testi ishlanmagan.|Тесты по темам ещё не решались.|No topic tests taken yet.|Тақырып тесті әлі орындалмаған.
+Hali test ishlanmagan.|Тесты ещё не решались.|No tests taken yet.|Тест әлі орындалмаған.
+Hamma mavzular o'qildi!|Все темы прочитаны!|All topics read!|Барлық тақырып оқылды!
+Hammasini qabul qilish|Принять всех|Accept all|Барлығын қабылдау
+Haqiqiy imtihondek: #-xatoda to'xtaydi|Как на настоящем экзамене: останавливается на #-й ошибке|Like the real exam: stops at the #rd mistake|Нағыз емтихандағыдай: #-қатеде тоқтайды
+Hisob ochsangiz|Если создадите аккаунт|If you create an account|Аккаунт ашсаңыз
+Hisoblar tez orada ishlay boshlaydi.|Аккаунты скоро заработают.|Accounts will start working soon.|Аккаунттар жақында жұмыс істей бастайды.
+Hozircha faol test yo'q. Mustaqil mashq qilish uchun mavzularni oching.|Пока нет активных тестов. Откройте темы для самостоятельной практики.|No active tests right now. Open the topics to practise on your own.|Әзірге белсенді тест жоқ. Өз бетінше жаттығу үшін тақырыптарды ашыңыз.
+Ijtimoiy tarmoqlar · darajalar|Соцсети · уровни|Social media · levels|Әлеуметтік желілер · деңгейлер
+Ilova bir marta ochilgan sahifa va rasmlarni telefonda saqlab qoladi — keyin internet sust bo'lsa ham darslar ochiladi.|Приложение сохраняет открытые страницы и картинки на телефоне — потом уроки открываются даже при слабом интернете.|The app keeps pages and pictures you have opened on the phone — lessons then open even on weak internet.|Қолданба бір рет ашылған бет пен суреттерді телефонда сақтап қалады — кейін интернет әлсіз болса да сабақтар ашылады.
+Ilova haqida|О приложении|About the app|Қолданба туралы
+Ilova versiyasini tekshirish|Проверить версию приложения|Check app version|Қолданба нұсқасын тексеру
+Imtihon (# savol)|Экзамен (# вопросов)|Exam (# questions)|Емтихан (# сұрақ)
+Internet sekin bo'lsa?|Если интернет медленный?|What if the internet is slow?|Интернет баяу болса ше?
+Ishlagan mavzularingizning hammasidan #% va undan yuqori — barakalla! 💪|По всем пройденным темам #% и выше — отлично! 💪|#% or more in every topic you've done — well done! 💪|Орындаған барлық тақырыбыңыздан #% және одан жоғары — жарайсыз! 💪
+Ism kamida # harf|Имя — не меньше # букв|Name must be at least # letters|Аты кемінде # әріп
+Ism va familiya (o'quvchilar va ustoz shu ismni ko'radi)|Имя и фамилия (это имя видят ученики и преподаватель)|First and last name (students and the teacher will see it)|Аты-жөні (оқушылар мен ұстаз осы атты көреді)
+Javobni yozing|Напишите ответ|Write your answer|Жауапты жазыңыз
+Jonli dars|Живой урок|Live lesson|Тікелей сабақ
+Jonli dars boshlandi|Живой урок начался|Live lesson started|Тікелей сабақ басталды
+Jonli darsdan oldin takrorlang — # mavzu|Повторите перед живым уроком — тема #|Review before the live lesson — topic #|Тікелей сабақ алдында қайталаңыз — #-тақырып
+Jonli darsga qanday kiraman?|Как войти на живой урок?|How do I join a live lesson?|Тікелей сабаққа қалай кіремін?
+Jonli darsni qanday boshlayman?|Как начать живой урок?|How do I start a live lesson?|Тікелей сабақты қалай бастаймын?
+Juda uzun — # soniyagacha yozing|Слишком длинно — записывайте до # секунд|Too long — record up to # seconds|Тым ұзын — # секундқа дейін жазыңыз
+Kamida # ta o'quvchini belgilang|Отметьте хотя бы # ученика|Select at least # student|Кемінде # оқушыны белгілеңіз
+Kamida # ta savol tanlang|Выберите хотя бы # вопрос|Choose at least # question|Кемінде # сұрақ таңдаңыз
+Kod # ta harf bo'ladi|Код состоит из # букв|The code has # letters|Код # әріптен тұрады
+Kod bilan kirish|Войти по коду|Join with a code|Кодпен кіру
+Ko'pi bilan # ta savol|Не больше # вопросов|At most # questions|Ең көбі # сұрақ
+Ko'rinish|Оформление|Appearance|Көрініс
+Kurs|Курс|Course|Курс
+Kurs yozuvi|Письменность курса|Course alphabet|Курс жазуы
+Kurs — # mavzu|Курс — # тем|Course — # topics|Курс — # тақырып
+Kurs: YHQ #|Курс: ПДД #|Course: Road rules #|Курс: ЖҚЕ #
+Kursdagi barcha o'quvchilar|Все ученики курса|All students in the course|Курстағы барлық оқушылар
+Kursdagi o'quvchilar|Ученики курса|Students in the course|Курстағы оқушылар
+Kursni ko'rish|Открыть курс|View the course|Курсты көру
+Mavzular bo'yicha eng yaxshi natija|Лучший результат по темам|Best result by topic|Тақырыптар бойынша ең жақсы нәтиже
+Mavzular va slaydlar|Темы и слайды|Topics and slides|Тақырыптар мен слайдтар
+Mavzular, biletlar va imtihon|Темы, билеты и экзамен|Topics, tickets and exam|Тақырыптар, билеттер және емтихан
+Mavzular, slaydlar, biletlar|Темы, слайды, билеты|Topics, slides, tickets|Тақырыптар, слайдтар, билеттер
+Mavzuni oldindan o'qib qo'ying ▶|Прочитайте тему заранее ▶|Read the topic in advance ▶|Тақырыпты алдын ала оқып қойыңыз ▶
+Mehmon rejimidan chiqish|Выйти из гостевого режима|Leave guest mode|Қонақ режимінен шығу
+Mehmon rejimi|Гостевой режим|Guest mode|Қонақ режимі
+Mening natijam|Мой результат|My result|Менің нәтижем
+Mikrofonga ruxsat berilmadi|Доступ к микрофону не разрешён|Microphone access was denied|Микрофонға рұқсат берілмеді
+Muddat tugagan — javobni o'zgartirib bo'lmaydi.|Срок истёк — ответ нельзя изменить.|The deadline has passed — the answer can't be changed.|Мерзім өтті — жауапты өзгерту мүмкін емес.
+Mustaqil mashq|Самостоятельная практика|Practice on your own|Өз бетінше жаттығу
+Natija|Результат|Result|Нәтиже
+Natijalar|Результаты|Results|Нәтижелер
+Natijalar faqat shu telefonda saqlanadi|Результаты хранятся только на этом телефоне|Results are saved only on this phone|Нәтижелер тек осы телефонда сақталады
+Natijalar yuklanmoqda…|Загрузка результатов…|Loading results…|Нәтижелер жүктелуде…
+Natijalaringiz hamma qurilmada saqlanadi, ustozga boradi, guruhga qo'shilasiz va uy vazifa olasiz.|Результаты сохраняются на всех устройствах и видны преподавателю, вы вступаете в группу и получаете домашние задания.|Your results are saved on all devices and go to your teacher; you join a group and get homework.|Нәтижелеріңіз барлық құрылғыда сақталады, ұстазға барады, топқа қосыласыз және үй тапсырмасын аласыз.
+Nishonlarim|Мои значки|My badges|Менің белгілерім
+Nom mos kelmadi — guruh o'chirilmadi|Название не совпало — группа не удалена|The name didn't match — the group was not deleted|Атауы сәйкес келмеді — топ жойылмады
+Nusxa oling|Скопируйте|Copy it|Көшіріп алыңыз
+Oldingi davomatlar|Прошлые отметки посещаемости|Earlier attendance|Бұрынғы қатысулар
+Ovozli izoh yozish|Записать голосовой комментарий|Record a voice comment|Дауыстық түсініктеме жазу
+Oxirgi testlar|Последние тесты|Recent tests|Соңғы тесттер
+O'qituvchi (tasdiq kutilmoqda)|Преподаватель (ждёт подтверждения)|Teacher (awaiting approval)|Оқытушы (растау күтілуде)
+O'qituvchi so'rovingiz tasdiq kutmoqda.|Ваша заявка преподавателя ждёт подтверждения.|Your teacher request is awaiting approval.|Оқытушы өтінішіңіз растауды күтуде.
+O'qituvchilar ham shu yerda ro'yxatdan o'tadi — administrator tasdiqlagach o'qituvchi menyusi ochiladi.|Преподаватели тоже регистрируются здесь — после подтверждения администратором откроется меню преподавателя.|Teachers also sign up here — once the administrator approves, the teacher menu opens.|Оқытушылар да осында тіркеледі — әкімші растағаннан кейін оқытушы мәзірі ашылады.
+O'qituvchilarni tasdiqlash|Подтверждение преподавателей|Approve teachers|Оқытушыларды растау
+O'quvchi guruhdan chiqarilsinmi?|Исключить ученика из группы?|Remove the student from the group?|Оқушы топтан шығарылсын ба?
+O'quvchilar|Ученики|Students|Оқушылар
+O'quvchilar yuklanmoqda…|Загрузка учеников…|Loading students…|Оқушылар жүктелуде…
+O'quvchilarni qanday qo'shaman?|Как добавить учеников?|How do I add students?|Оқушыларды қалай қосамын?
+Pastdagi katta «Jonli dars» tugmasi → guruh yonidagi «Boshlash». Guruh o'quvchilarida «Jonli dars boshlandi» chiqadi.|Большая кнопка «Живой урок» внизу → «Начать» рядом с группой. У учеников группы появится «Живой урок начался».|The big «Live lesson» button below → «Start» next to the group. The group's students will see «Live lesson started».|Төмендегі үлкен «Тікелей сабақ» батырмасы → топ жанындағы «Бастау». Топ оқушыларында «Тікелей сабақ басталды» шығады.
+Qaysi guruh uchun? Raqamini yozing|Для какой группы? Напишите номер|For which group? Type its number|Қай топ үшін? Нөмірін жазыңыз
+Qayta urinish|Повторить|Try again|Қайта байқау
+Qayta yuborsangiz, baho qaytadan qo'yiladi.|Если отправите снова, оценка будет выставлена заново.|If you resubmit, it will be graded again.|Қайта жіберсеңіз, баға қайтадан қойылады.
+Qo'llab-quvvatlash|Поддержать|Support us|Қолдау көрсету
+Qo'shilish|Присоединиться|Join|Қосылу
+Qo'shilish kodi|Код для вступления|Join code|Қосылу коды
+Qo'shilish so'rovlari (|Заявки на вступление (|Join requests (|Қосылу өтініштері (
+Rad etish|Отклонить|Decline|Қабылдамау
+Ro'yxat yuklanmadi.|Список не загрузился.|The list did not load.|Тізім жүктелмеді.
+Ro'yxatdan o'tganlar, test natijalari, o'qigan mavzulari, faolligi|Зарегистрированные, результаты тестов, прочитанные темы, активность|Registered users, test results, topics read, activity|Тіркелгендер, тест нәтижелері, оқыған тақырыптары, белсенділігі
+Ruxsat yo'q|Нет доступа|No access|Рұқсат жоқ
+Sahifa to'liq yuklanmadi. Qayta oching.|Страница загрузилась не полностью. Откройте снова.|The page did not fully load. Open it again.|Бет толық жүктелмеді. Қайта ашыңыз.
+Sarlavhani yozing|Введите заголовок|Enter a title|Тақырыбын жазыңыз
+Savol + belgilar izohi + ovozli o'qish — darsda doskaga chiqaring|Вопрос + пояснение знаков + озвучка — выводите на доску на уроке|Question + sign notes + read aloud — show it on the board in class|Сұрақ + белгілер түсіндірмесі + дауыстап оқу — сабақта тақтаға шығарыңыз
+Savollar bazasi yuklanmadi. Internetni tekshiring.|База вопросов не загрузилась. Проверьте интернет.|The question bank did not load. Check your internet.|Сұрақтар базасы жүктелмеді. Интернетті тексеріңіз.
+Savollar yuklanmoqda…|Загрузка вопросов…|Loading questions…|Сұрақтар жүктелуде…
+Sayt sozlanmoqda.|Сайт настраивается.|The site is being set up.|Сайт бапталуда.
+Siz allaqachon shu guruhdasiz|Вы уже в этой группе|You are already in this group|Сіз бұл топтасыз
+So'rov yuborilgan — ustoz tasdiqlashini kuting|Заявка отправлена — ждите подтверждения преподавателя|Request sent — wait for the teacher to approve|Өтініш жіберілді — ұстаздың растауын күтіңіз
+Tarix bo'sh.|История пуста.|History is empty.|Тарих бос.
+Tasdiq kutilmoqda|Ждёт подтверждения|Awaiting approval|Растау күтілуде
+Tasdiqlash uchun guruh nomini yozing|Для подтверждения введите название группы|Type the group name to confirm|Растау үшін топ атауын жазыңыз
+Tasodifiy bilet|Случайный билет|Random ticket|Кездейсоқ билет
+Test|Тест|Test|Тест
+Test natijalari|Результаты тестов|Test results|Тест нәтижелері
+Test yoki uy vazifa qanday beriladi?|Как дать тест или домашнее задание?|How do I give a test or homework?|Тест немесе үй тапсырмасы қалай беріледі?
+Test yo'q.|Тестов нет.|No tests.|Тест жоқ.
+Testda #% dan past chiqqan mavzular — qayta o'qib, testni yana ishlang.|Темы с результатом ниже #% — перечитайте и пройдите тест снова.|Topics below #% on the test — reread them and take the test again.|Тестте #%-дан төмен шыққан тақырыптар — қайта оқып, тестті тағы орындаңыз.
+Testlar|Тесты|Tests|Тесттер
+Testlar → «Xatolarim». To'g'ri javob bergan savolingiz ro'yxatdan o'chadi.|Тесты → «Мои ошибки». Вопрос, на который вы ответили верно, исчезнет из списка.|Tests → «My mistakes». A question you answer correctly is removed from the list.|Тесттер → «Қателерім». Дұрыс жауап берген сұрағыңыз тізімнен өшеді.
+Topshirdi|Сдал(а)|Submitted|Тапсырды
+Topshiriq matnini yozing|Напишите текст задания|Write the assignment text|Тапсырма мәтінін жазыңыз
+Topshirmadi|Не сдал(а)|Not submitted|Тапсырмады
+Umumiy foiz — davomat, uy vazifa, testlar va o'qilgan mavzularning o'rtachasi.|Общий процент — среднее посещаемости, домашних заданий, тестов и прочитанных тем.|Overall percentage — the average of attendance, homework, tests and topics read.|Жалпы пайыз — қатысу, үй тапсырмасы, тесттер және оқылған тақырыптардың орташасы.
+Ustoz|Преподаватель|Teacher|Ұстаз
+Ustoz bergan # harfli xona kodini yozing — ismingizni kiritasiz, ustoz ruxsat bergach darsga qo'shilasiz.|Введите код комнаты из # букв от преподавателя — укажете имя и войдёте после его разрешения.|Enter the #-letter room code from your teacher — you'll type your name and join once the teacher lets you in.|Ұстаз берген # әріпті бөлме кодын жазыңыз — атыңызды енгізесіз, ұстаз рұқсат бергенде сабаққа қосыласыз.
+Ustoz darsni boshlaganda Bosh sahifada «Jonli dars boshlandi» chiqadi — bosing. Yoki «Jonli dars» bo'limida xona kodini yozing.|Когда преподаватель начнёт урок, на главной появится «Живой урок начался» — нажмите. Или введите код комнаты в разделе «Живой урок».|When the teacher starts, «Live lesson started» appears on the Home page — tap it. Or enter the room code in the «Live lesson» section.|Ұстаз сабақты бастағанда Басты бетте «Тікелей сабақ басталды» шығады — басыңыз. Немесе «Тікелей сабақ» бөлімінде бөлме кодын жазыңыз.
+Ustoz tasdiqlashini kuting|Ждите подтверждения преподавателя|Wait for the teacher to approve|Ұстаздың растауын күтіңіз
+Ustoz xona kodini aytgan bo'lsa|Если преподаватель назвал код комнаты|If the teacher gave you a room code|Ұстаз бөлме кодын айтса
+Ustoz xona kodini aytgan bo'lsa:|Если преподаватель назвал код комнаты:|If the teacher gave you a room code:|Ұстаз бөлме кодын айтса:
+Ustozingiz bergan # harfli kodni Profil → «Guruhga qo'shilish»ga yozing. Ustoz tasdiqlagach vazifalar ochiladi.|Введите код из # букв от преподавателя в Профиль → «Вступить в группу». После подтверждения откроются задания.|Enter the #-letter code from your teacher in Profile → «Join a group». Assignments open once the teacher approves.|Ұстазыңыз берген # әріпті кодты Профиль → «Топқа қосылу» бөліміне жазыңыз. Ұстаз растағаннан кейін тапсырмалар ашылады.
+Ustozingiz bergan # harfli kodni kiriting|Введите код из # букв от преподавателя|Enter the #-letter code from your teacher|Ұстазыңыз берген # әріпті кодты енгізіңіз
+Uy vazifaga ovozli izoh|Голосовой комментарий к домашнему заданию|Voice comment on homework|Үй тапсырмасына дауыстық түсініктеме
+Uy vazifa|Домашнее задание|Homework|Үй тапсырмасы
+Hozircha uy vazifa yo'q.|Пока домашних заданий нет.|No homework yet.|Әзірге үй тапсырмасы жоқ.
+Vazifa berish|Дать задание|Give an assignment|Тапсырма беру
+Vazifa o'chirilsinmi?|Удалить задание?|Delete the assignment?|Тапсырма жойылсын ба?
+Vazifalar|Задания|Assignments|Тапсырмалар
+Vazifalar → «＋ Yangi». Test turi, mavzu va muddatni tanlab «Guruhga yuborish»ni bosing.|Задания → «＋ Новое». Выберите тип теста, тему и срок и нажмите «Отправить группе».|Assignments → «＋ New». Choose the test type, topic and deadline, then press «Send to group».|Тапсырмалар → «＋ Жаңа». Тест түрін, тақырыпты және мерзімді таңдап, «Топқа жіберу» батырмасын басыңыз.
+Vazifani oching → o'quvchi javobi ostidagi 🎙 tugmasini bosib # soniyagacha gapiring, keyin «Saqlash».|Откройте задание → нажмите 🎙 под ответом ученика и говорите до # секунд, затем «Сохранить».|Open the assignment → press 🎙 under the student's answer and speak for up to # seconds, then «Save».|Тапсырманы ашыңыз → оқушы жауабының астындағы 🎙 батырмасын басып, # секундқа дейін сөйлеңіз, содан кейін «Сақтау».
+Vazifani o'chirish|Удалить задание|Delete assignment|Тапсырманы жою
+Versiya, yaratuvchi|Версия, автор|Version, creator|Нұсқа, жасаушы
+Video, kitob matni, kartochkalar va mavzu testlari|Видео, текст книги, карточки и тесты по темам|Video, book text, flashcards and topic tests|Бейне, кітап мәтіні, карточкалар және тақырып тесттері
+Xato qilgan savollarni qayta yechish|Перерешать вопросы с ошибками|Redo the questions you got wrong|Қате жіберген сұрақтарды қайта шешу
+Xato qilingan savollar|Вопросы с ошибками|Questions answered wrong|Қате жауап берілген сұрақтар
+Xatolar chegarasi bilan|С лимитом ошибок|With a mistake limit|Қате шегімен
+Xatolarim|Мои ошибки|My mistakes|Қателерім
+Xatolarimni qanday qayta yechaman?|Как перерешать мои ошибки?|How do I redo my mistakes?|Қателерімді қалай қайта шешемін?
+Xatolik: internetni tekshiring|Ошибка: проверьте интернет|Error: check your internet|Қате: интернетті тексеріңіз
+Xonada: kamera, mikrofon, elektron doska, slayd, ekran ulashish, test va so'rovnoma. # kishigacha barqaror ishlaydi.|В комнате: камера, микрофон, электронная доска, слайды, показ экрана, тест и опрос. Стабильно работает до # человек.|In the room: camera, microphone, whiteboard, slides, screen sharing, tests and polls. Works steadily for up to # people.|Бөлмеде: камера, микрофон, электрондық тақта, слайд, экранды бөлісу, тест және сауалнама. # адамға дейін тұрақты жұмыс істейді.
+Yangi guruh|Новая группа|New group|Жаңа топ
+Yangi qo'shilish so'rovi|Новая заявка на вступление|New join request|Жаңа қосылу өтініші
+Yangilanish|Обновление|Update|Жаңарту
+Yaratuvchi|Автор|Creator|Жасаушы
+Yaratuvchi:|Автор:|Created by:|Жасаушы:
+Yoqish|Включить|Turn on|Қосу
+Yo'l harakati qoidalari #: rasmli darslar, testlar, uy vazifa, davomat va jonli dars — bitta ilovada.|Правила дорожного движения #: уроки с картинками, тесты, домашние задания, посещаемость и живой урок — в одном приложении.|Road rules #: illustrated lessons, tests, homework, attendance and live lessons — in one app.|Жол жүрісі ережелері #: суретті сабақтар, тесттер, үй тапсырмасы, қатысу және тікелей сабақ — бір қолданбада.
+Zaif mavzular|Слабые темы|Weak topics|Әлсіз тақырыптар
+mavzu o'qildi|тем прочитано|topics read|тақырып оқылды
+oxirgi # kunda faol|активны за последние # дней|active in the last # days|соңғы # күнде белсенді
+o'quvchi|ученик(ов)|student(s)|оқушы
+o'rtacha|в среднем|average|орташа
+ro'yxatdan o'tgan|зарегистрировано|registered|тіркелген
+savol|вопрос(ов)|questions|сұрақ
+savol)|вопросов)|questions)|сұрақ)
+ta guruh|групп(ы)|groups|топ
+ta savol|вопросов|questions|сұрақ
+ta savol tanlandi|вопросов выбрано|questions selected|сұрақ таңдалды
+ta savol ▶|вопросов ▶|questions ▶|сұрақ ▶
+ta savolni qayta yechish|вопросов перерешать|questions to redo|сұрақты қайта шешу
+ta so'rov|заявок|requests|өтініш
+ta tekshirilmagan|не проверено|unchecked|тексерілмеген
+ta test (foiz)|тестов (процент)|tests (percent)|тест (пайыз)
+tekshirish kerak|нужно проверить|needs checking|тексеру керек
+test ishlagan|прошли тест|took a test|тест орындаған
+topshirdi|сдали|submitted|тапсырды
+«Saqlash»ni bosing — o'quvchi eshitadi|Нажмите «Сохранить» — ученик услышит|Press «Save» — the student will hear it|«Сақтау» батырмасын басыңыз — оқушы естиді
+— eng ko'p yordam beradi|— помогает больше всего|— helps the most|— ең көп көмектеседі
+— eng ko'p yordam beradi:|— помогает больше всего:|— helps the most:|— ең көп көмектеседі:
+← Guruhlar|← Группы|← Groups|← Топтар
+← Kurs|← Курс|← Course|← Курс
+← Vazifalar|← Задания|← Assignments|← Тапсырмалар
+⚙️ Guruh sozlamalari|⚙️ Настройки группы|⚙️ Group settings|⚙️ Топ баптаулары
+✋ Savollarni o'zim tanlayman|✋ Выберу вопросы сам|✋ I'll pick the questions myself|✋ Сұрақтарды өзім таңдаймын
+＋ Ochish|＋ Создать|＋ Create|＋ Ашу
+🎉 Maksimal natija!|🎉 Максимальный результат!|🎉 Top score!|🎉 Ең жоғары нәтиже!
+🎙 Ustozning ovozli izohi|🎙 Голосовой комментарий преподавателя|🎙 Teacher's voice comment|🎙 Ұстаздың дауыстық түсініктемесі
+🎥 Jonli dars|🎥 Живой урок|🎥 Live lesson|🎥 Тікелей сабақ
+🎥 Jonli darsga kod bilan kirish|🎥 Войти на живой урок по коду|🎥 Join a live lesson with a code|🎥 Тікелей сабаққа кодпен кіру
+🎥 Jonli darsga loginsiz kirish|🎥 Войти на живой урок без логина|🎥 Join a live lesson without a login|🎥 Тікелей сабаққа логинсіз кіру
+👀 Ro'yxatdan o'tmasdan kirish|👀 Войти без регистрации|👀 Enter without signing up|👀 Тіркелмей кіру
+👀 Ro'yxatdan o'tmasdan boshlash|👀 Начать без регистрации|👀 Start without signing up|👀 Тіркелмей бастау
+👀 Mehmon rejimi: natijalar faqat shu qurilmada saqlanadi.|👀 Гостевой режим: результаты хранятся только на этом устройстве.|👀 Guest mode: results are saved only on this device.|👀 Қонақ режимі: нәтижелер тек осы құрылғыда сақталады.
+📖 Dars|📖 Урок|📖 Lesson|📖 Сабақ
+📝 Test|📝 Тест|📝 Test|📝 Тест
+📝 Test berish|📝 Дать тест|📝 Give a test|📝 Тест беру
+🔴 Jonli dars boshlandi|🔴 Живой урок начался|🔴 Live lesson started|🔴 Тікелей сабақ басталды
+🖥️ Slaydlar|🖥️ Слайды|🖥️ Slides|🖥️ Слайдтар
+🗑 Guruhni o'chirish|🗑 Удалить группу|🗑 Delete group|🗑 Топты жою
+Bosh sahifa|Главная|Home|Басты бет
+Profil|Профиль|Profile|Профиль
+Davomat|Посещаемость|Attendance|Қатысу
+Faollik|Активность|Activity|Белсенділік
+Ilova|Приложение|App|Қолданба
+Onlayn dars|Онлайн-урок|Online lesson|Онлайн сабақ
+Onlayn kurs|Онлайн-курс|Online course|Онлайн курс
+Ustoz bilan onlayn|Онлайн с преподавателем|Online with a teacher|Ұстазбен онлайн
+Ustoz bergan kod|Код от преподавателя|Code from the teacher|Ұстаз берген код
+Xona kodi|Код комнаты|Room code|Бөлме коды
+Kod: ABCDEF|Код: ABCDEF|Code: ABCDEF|Код: ABCDEF
+Darsga kirish|Войти на урок|Join the lesson|Сабаққа кіру
+Dars ochish|Открыть урок|Start a lesson|Сабақ ашу
+Kamera|Камера|Camera|Камера
+Mikrofon|Микрофон|Microphone|Микрофон
+Kamera o'chiq|Камера выключена|Camera off|Камера өшірулі
+Salom, Ali 👋|Привет, Ali 👋|Hi, Ali 👋|Сәлем, Ali 👋
+Login: cr# · O'quvchi|Логин: cr# · Ученик|Login: cr# · Student|Логин: cr# · Оқушы
+Oldingi oy|Предыдущий месяц|Previous month|Алдыңғы ай
+Keyingi oy|Следующий месяц|Next month|Келесі ай
+Bu oyda # faol kun · Eng uzun seriya: # kun|В этом месяце # активных дней · Самая длинная серия: # дн.|# active days this month · Longest streak: # days|Осы айда # белсенді күн · Ең ұзын серия: # күн
+Umumiy natija # foiz|Общий результат # процентов|Overall result # percent|Жалпы нәтиже # пайыз
+#% natija|#% результат|#% result|#% нәтиже
+🏆 # kun ketma-ket|🏆 # дн. подряд|🏆 # days in a row|🏆 # күн қатарынан
+# kun ketma-ket|# дн. подряд|# days in a row|# күн қатарынан
+Yangi vazifa berilganda va dars boshlanganda xabar olish.|Получать уведомления о новых заданиях и начале урока.|Get notified about new assignments and when a lesson starts.|Жаңа тапсырма берілгенде және сабақ басталғанда хабар алу.
+☀️ Yorug'|☀️ Светлая|☀️ Light|☀️ Жарық
+🌙 Qorong'i|🌙 Тёмная|🌙 Dark|🌙 Қараңғы
+💻 Tizim|💻 Как в системе|💻 System|💻 Жүйе
+Lotin|Латиница|Latin|Латын
+Dekabr #|Декабрь #|December #|Желтоқсан #
+Du|Пн|Mo|Дс
+Se|Вт|Tu|Сс
+Ch|Ср|We|Ср
+Pa|Чт|Th|Бс
+Ju|Пт|Fr|Жм
+Sh|Сб|Sa|Сб
+Ya|Вс|Su|Жс
+Faol (#)|Активные (#)|Active (#)|Белсенді (#)
+Tarix|История|History|Тарих
+Hammasi|Все|All|Барлығы
+Yordam|Помощь|Help|Көмек
+Asosiy menyu|Главное меню|Main menu|Басты мәзір
+Telegram bot|Telegram-бот|Telegram bot|Telegram бот
+Ilovani ochish|Открыть приложение|Open the app|Қолданбаны ашу
+📱 Android ilova|📱 Приложение Android|📱 Android app|📱 Android қолданбасы
+O'quvchi va o'qituvchi uchun: testlar, uy vazifa, davomat, natijalar va jonli dars. Telegram bot orqali ham ochiladi.|Для учеников и преподавателей: тесты, домашние задания, посещаемость, результаты и живой урок. Открывается и через Telegram-бот.|For students and teachers: tests, homework, attendance, results and live lessons. Also opens via the Telegram bot.|Оқушы мен оқытушыға: тесттер, үй тапсырмасы, қатысу, нәтижелер және тікелей сабақ. Telegram бот арқылы да ашылады.
+❤️ Qo'llab-quvvatlash|❤️ Поддержать|❤️ Support us|❤️ Қолдау көрсету
+❤️ Qo'llab-quvvatlash va ijtimoiy tarmoqlar|❤️ Поддержка и соцсети|❤️ Support and social media|❤️ Қолдау және әлеуметтік желілер
+🏅 Ballar va darajalar|🏅 Баллы и уровни|🏅 Points and levels|🏅 Ұпайлар мен деңгейлер
+🎯 Keyingi maqsad:|🎯 Следующая цель:|🎯 Next goal:|🎯 Келесі мақсат:
+# ball|# баллов|# points|# ұпай
+# ball · keyingi daraja «@» — # ball|# баллов · следующий уровень «@» — # баллов|# points · next level «@» — # points|# ұпай · келесі деңгей «@» — # ұпай
+#-daraja: @|Уровень #: @|Level #: @|#-деңгей: @
+Piyoda|Пешеход|Pedestrian|Жаяу жүргінші
+Velosipedchi|Велосипедист|Cyclist|Велосипедші
+Mopedchi|Мопедист|Moped rider|Мопедші
+O'quvchi haydovchi|Водитель-ученик|Learner driver|Оқушы жүргізуші
+Haydovchi|Водитель|Driver|Жүргізуші
+Tajribali haydovchi|Опытный водитель|Experienced driver|Тәжірибелі жүргізуші
+Professional|Профессионал|Professional|Кәсіби
+Usta haydovchi|Мастер вождения|Master driver|Шебер жүргізуші
+Instruktor|Инструктор|Instructor|Нұсқаушы
+🚶 #-daraja: Piyoda|🚶 Уровень #: Пешеход|🚶 Level #: Pedestrian|🚶 #-деңгей: Жаяу жүргінші
+🚲 #-daraja: Velosipedchi|🚲 Уровень #: Велосипедист|🚲 Level #: Cyclist|🚲 #-деңгей: Велосипедші
+🛵 #-daraja: Mopedchi|🛵 Уровень #: Мопедист|🛵 Level #: Moped rider|🛵 #-деңгей: Мопедші
+🚗 #-daraja: O'quvchi haydovchi|🚗 Уровень #: Водитель-ученик|🚗 Level #: Learner driver|🚗 #-деңгей: Оқушы жүргізуші
+🚙 #-daraja: Haydovchi|🚙 Уровень #: Водитель|🚙 Level #: Driver|🚙 #-деңгей: Жүргізуші
+🚐 #-daraja: Tajribali haydovchi|🚐 Уровень #: Опытный водитель|🚐 Level #: Experienced driver|🚐 #-деңгей: Тәжірибелі жүргізуші
+🚌 #-daraja: Professional|🚌 Уровень #: Профессионал|🚌 Level #: Professional|🚌 #-деңгей: Кәсіби
+🏆 #-daraja: Usta haydovchi|🏆 Уровень #: Мастер вождения|🏆 Level #: Master driver|🏆 #-деңгей: Шебер жүргізуші
+🎓 #-daraja: Instruktor|🎓 Уровень #: Инструктор|🎓 Level #: Instructor|🎓 #-деңгей: Нұсқаушы
+#-daraja: Piyoda|Уровень #: Пешеход|Level #: Pedestrian|#-деңгей: Жаяу жүргінші

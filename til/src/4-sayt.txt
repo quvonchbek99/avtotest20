@@ -1,0 +1,85 @@
+avtotest# — YHQ kursi va onlayn dars|avtotest# — курс ПДД и онлайн-урок|avtotest# — road rules course and online lessons|avtotest# — ЖҚЕ курсы және онлайн сабақ
+YHQ # bo'yicha # mavzu, slaydlar, mavzu testlari va # ta imtihon bileti. Ustoz jonli dars o'tkazadi, natijangizni ko'rib boradi.|#{2} тем по ПДД #{1}, слайды, тесты по темам и #{3} экзаменационных билетов. Преподаватель проводит живые уроки и следит за результатами.|#{2} topics on the #{1} road rules, slides, topic tests and #{3} exam tickets. The teacher runs live lessons and follows your results.|ЖҚЕ # бойынша # тақырып, слайдтар, тақырып тесттері және # емтихан билеті. Ұстаз тікелей сабақ өткізіп, нәтижеңізді қадағалайды.
+🔐 Bu sayt alohida hisob bilan ishlaydi: login va parolni shu yerda ochasiz. Boshqa saytlardagi hisob bu yerda ishlamaydi.|🔐 У этого сайта свой аккаунт: логин и пароль создаются здесь. Аккаунты других сайтов здесь не работают.|🔐 This site has its own accounts: you create your login and password here. Accounts from other sites don't work here.|🔐 Бұл сайт жеке аккаунтпен жұмыс істейді: логин мен құпиясөзді осында ашасыз. Басқа сайттардағы аккаунт бұл жерде жұмыс істемейді.
+Ilova orqali to'lash|Оплата через приложение|Pay via an app|Қолданба арқылы төлеу
+Kartaga o'tkazish|Перевод на карту|Card transfer|Картаға аудару
+Click orqali|Через Click|Via Click|Click арқылы
+Payme orqali|Через Payme|Via Payme|Payme арқылы
+Karta raqami nusxalandi|Номер карты скопирован|Card number copied|Карта нөмірі көшірілді
+Karta raqami:|Номер карты:|Card number:|Карта нөмірі:
+Nusxalandi ✓|Скопировано ✓|Copied ✓|Көшірілді ✓
+Nusxalash|Копировать|Copy|Көшіру
+Telegram kanal|Telegram-канал|Telegram channel|Telegram арна
+Biz bilan · avtotest#|С нами · avtotest#|Stay with us · avtotest#|Бізбен бірге · avtotest#
+Qo'llab-quvvatlash · avtotest#|Поддержать · avtotest#|Support · avtotest#|Қолдау · avtotest#
+📣 Biz bilan|📣 Мы в сети|📣 Stay with us|📣 Бізбен бірге
+📣 Biz ijtimoiy tarmoqlarda|📣 Мы в соцсетях|📣 Find us on social media|📣 Біз әлеуметтік желілердеміз
+Miqdorni o'zingiz tanlaysiz.|Сумму выбираете сами.|You choose the amount.|Соманы өзіңіз таңдайсыз.
+Havolalar tez orada qo'shiladi.|Ссылки скоро появятся.|Links will be added soon.|Сілтемелер жақында қосылады.
+To'lov ma'lumotlari tez orada qo'shiladi.|Платёжные данные скоро появятся.|Payment details will be added soon.|Төлем деректері жақында қосылады.
+Click, Payme va karta raqamlari shu yerda paydo bo'ladi.|Здесь появятся Click, Payme и номера карт.|Click, Payme and card numbers will appear here.|Click, Payme және карта нөмірлері осында шығады.
+Kurs hamma uchun bepul. Xohlasangiz, istalgan miqdorda qo'llab-quvvatlashingiz mumkin — yangi videolar va testlar shu hisobdan tayyorlanadi.|Курс бесплатный для всех. Если хотите, можете поддержать любой суммой — на эти средства готовятся новые видео и тесты.|The course is free for everyone. If you wish, you can support it with any amount — new videos and tests are made with it.|Курс бәріне тегін. Қаласаңыз, кез келген сомамен қолдау көрсете аласыз — жаңа бейнелер мен тесттер осы қаражатқа дайындалады.
+Ball qanday yig'iladi: har to'g'ri javob — # ball, har yechilgan test — # ball, yodlangan kartochka — # ball, #% dan yuqori o'zlashtirilgan mavzu — # ball.|Как набираются баллы: каждый верный ответ — # балл., каждый пройденный тест — # балл., выученная карточка — # балл., тема, освоенная выше #% — # балл.|How points add up: each correct answer — # points, each test taken — # points, a learned card — # points, a topic mastered above #% — # points.|Ұпай қалай жиналады: әр дұрыс жауап — # ұпай, әр орындалған тест — # ұпай, жатталған карточка — # ұпай, #%-дан жоғары меңгерілген тақырып — # ұпай.
+Daraja|Уровень|Level|Деңгей
+Ball|Баллы|Points|Ұпай
+Ballar va darajalar|Баллы и уровни|Points and levels|Ұпайлар мен деңгейлер
+Kurs ma'lumotlari|Данные курса|Course data|Курс деректері
+Umumiy qoidalar va atamalar|Общие положения и термины|General rules and terms|Жалпы ережелер мен терминдер
+Haydovchining vazifalari, YTH|Обязанности водителя, ДТП|Driver's duties, road accidents|Жүргізушінің міндеттері, ЖКО
+Piyodalar va yo'lovchilar|Пешеходы и пассажиры|Pedestrians and passengers|Жаяу жүргіншілер мен жолаушылар
+Maxsus transport vositalari|Специальные транспортные средства|Special vehicles|Арнайы көлік құралдары
+Svetofor va tartibga soluvchi|Светофор и регулировщик|Traffic lights and traffic controller|Бағдаршам және реттеуші
+Ogohlantiruvchi va avariya ishoralari|Предупредительные и аварийные сигналы|Warning and hazard signals|Ескерту және апаттық белгі берулер
+Harakatni boshlash va manyovr|Начало движения и маневрирование|Starting off and manoeuvring|Қозғалысты бастау және маневр
+Qatnov qismida joylashuv|Расположение на проезжей части|Position on the carriageway|Жүріс бөлігінде орналасу
+Harakatlanish tezligi|Скорость движения|Speed|Қозғалыс жылдамдығы
+Quvib o'tish|Обгон|Overtaking|Басып озу
+To'xtash va to'xtab turish|Остановка и стоянка|Stopping and parking|Тоқтау және тұрақ
+Chorrahalardan o'tish|Проезд перекрёстков|Crossing intersections|Қиылыстардан өту
+Piyodalar o'tish joylari va bekatlar|Пешеходные переходы и остановки|Pedestrian crossings and stops|Жаяу жүргінші өткелдері мен аялдамалар
+Temir yo'l kesishmalari|Железнодорожные переезды|Railway crossings|Темір жол өткелдері
+Avtomagistral, turar joy dahasi, qiyaliklar|Автомагистраль, жилая зона, уклоны|Motorways, residential zones, slopes|Автомагистраль, тұрғын аймақ, еңістер
+Yo'nalishli transport imtiyozlari|Приоритет маршрутного транспорта|Priority for route vehicles|Бағыттағы көліктің басымдығы
+Tashqi yoritish asboblari|Внешние световые приборы|External lights|Сыртқы жарықтандыру құралдары
+Shatakka olish|Буксировка|Towing|Сүйретіп алу
+O'rgatish, odam va yuk tashish|Обучение вождению, перевозка людей и грузов|Driver training, carrying people and cargo|Оқыту, адам және жүк тасымалдау
+Velosiped, moped, aravalar|Велосипеды, мопеды, повозки|Bicycles, mopeds, carts|Велосипед, мопед, арбалар
+Texnik holat va taniqlik belgilari|Техническое состояние и опознавательные знаки|Technical condition and identification marks|Техникалық жағдай және тану белгілері
+Ogohlantiruvchi belgilar|Предупреждающие знаки|Warning signs|Ескерту белгілері
+Imtiyoz belgilari|Знаки приоритета|Priority signs|Басымдық белгілері
+Taqiqlovchi belgilar|Запрещающие знаки|Prohibitory signs|Тыйым белгілері
+Buyuruvchi belgilar|Предписывающие знаки|Mandatory signs|Нұсқау белгілері
+Axborot-ko'rsatkich belgilari|Информационно-указательные знаки|Information and direction signs|Ақпараттық-нұсқағыш белгілер
+Servis belgilari|Знаки сервиса|Service signs|Сервис белгілері
+Qo'shimcha axborot belgilari|Знаки дополнительной информации (таблички)|Additional information plates|Қосымша ақпарат белгілері
+Birinchi tibbiy yordam|Первая медицинская помощь|First aid|Алғашқы медициналық көмек
+🛣️ Yo'l va uning qismlari|🛣️ Дорога и её элементы|🛣️ The road and its parts|🛣️ Жол және оның бөліктері
+Yo'l va uning qismlari (#)|Дорога и её элементы (#)|The road and its parts (#)|Жол және оның бөліктері (#)
+🚗 Transport vositalari|🚗 Транспортные средства|🚗 Vehicles|🚗 Көлік құралдары
+Transport vositalari (#)|Транспортные средства (#)|Vehicles (#)|Көлік құралдары (#)
+🧍 Yo'ldagi odamlar|🧍 Люди на дороге|🧍 People on the road|🧍 Жолдағы адамдар
+Yo'ldagi odamlar (#)|Люди на дороге (#)|People on the road (#)|Жолдағы адамдар (#)
+🔀 Harakat va manyovrlar|🔀 Движение и манёвры|🔀 Movement and manoeuvres|🔀 Қозғалыс және маневрлер
+Harakat va manyovrlar (#)|Движение и манёвры (#)|Movement and manoeuvres (#)|Қозғалыс және маневрлер (#)
+✖️ Kesishmalar, o'tish joylari va yo'lkalar|✖️ Пересечения, переходы и дорожки|✖️ Intersections, crossings and paths|✖️ Қиылыстар, өткелдер және жолдар
+Kesishmalar, o'tish joylari va yo'lkalar (#)|Пересечения, переходы и дорожки (#)|Intersections, crossings and paths (#)|Қиылыстар, өткелдер және жолдар (#)
+⚠️ Xavf, hodisa va sharoitlar|⚠️ Опасность, происшествия и условия|⚠️ Hazards, incidents and conditions|⚠️ Қауіп, оқиға және жағдайлар
+Xavf, hodisa va sharoitlar (#)|Опасность, происшествия и условия (#)|Hazards, incidents and conditions (#)|Қауіп, оқиға және жағдайлар (#)
+🏛️ Vazn va yo'l harakatini tashkil etish|🏛️ Масса и организация дорожного движения|🏛️ Weight and traffic management|🏛️ Салмақ және жол жүрісін ұйымдастыру
+Vazn va yo'l harakatini tashkil etish (#)|Масса и организация дорожного движения (#)|Weight and traffic management (#)|Салмақ және жол жүрісін ұйымдастыру (#)
+🛵 Ikki g'ildiraklilar: velosipeddan mototsiklgacha|🛵 Двухколёсные: от велосипеда до мотоцикла|🛵 Two-wheelers: from bicycle to motorcycle|🛵 Екі дөңгелектілер: велосипедтен мотоциклге дейін
+Ikki g'ildiraklilar: velosipeddan mototsiklgacha (#)|Двухколёсные: от велосипеда до мотоцикла (#)|Two-wheelers: from bicycle to motorcycle (#)|Екі дөңгелектілер: велосипедтен мотоциклге дейін (#)
+#-mavzu. Svetofor va tartibga soluvchi|Тема #. Светофор и регулировщик|Topic #. Traffic lights and traffic controller|#-тақырып. Бағдаршам және реттеуші
+Kurs bepul. Hisob ochsangiz natijalaringiz saqlanadi va ustoz ularni ko'rib boradi; hisobsiz ham o'qish mumkin.|Курс бесплатный. С аккаунтом результаты сохраняются и видны преподавателю; можно учиться и без аккаунта.|The course is free. With an account your results are saved and your teacher can follow them; you can also study without one.|Курс тегін. Аккаунт ашсаңыз, нәтижелеріңіз сақталып, ұстаз оларды қадағалайды; аккаунтсыз да оқуға болады.
+Yo'l harakati qoidalari # bo'yicha to'liq kurs: # ta mavzu, # ta savol, # ta bilet va yakuniy imtihon. Ustoz: Axmad ustoz.|Полный курс по ПДД #: # тем, # вопросов, # билетов и итоговый экзамен. Преподаватель: Ахмад.|Full course on the # road rules: # topics, # questions, # tickets and a final exam. Teacher: Axmad.|Жол жүрісі ережелері # бойынша толық курс: # тақырып, # сұрақ, # билет және қорытынды емтихан. Ұстаз: Ахмад.
+# ta savol, # daqiqa. #-xatoda imtihon to'xtaydi — haqiqiy imtihondagidek.|# вопросов, # минут. На #-й ошибке экзамен останавливается — как на настоящем.|# questions, # minutes. The exam stops at the #rd mistake — just like the real one.|# сұрақ, # минут. #-қатеде емтихан тоқтайды — нағыз емтихандағыдай.
+Har biletda # ta savol. Ko'pi bilan # ta xato qilish mumkin.|В каждом билете # вопросов. Допускается не больше # ошибок.|Each ticket has # questions. At most # mistakes are allowed.|Әр билетте # сұрақ. Ең көбі # қате жіберуге болады.
+Bilganingiz kamroq, bilmaganingiz ko'proq chiqadi. Natija shu telefonda saqlanadi.|Знакомые карточки выпадают реже, незнакомые — чаще. Результат хранится на этом телефоне.|Cards you know come up less, cards you don't know come up more. Progress is saved on this phone.|Білетіндеріңіз сирек, білмейтіндеріңіз жиі шығады. Нәтиже осы телефонда сақталады.
+Hozir jonli dars yo'q. Ustoz darsni boshlaganda shu yerda «Qo'shilish» tugmasi chiqadi.|Сейчас живого урока нет. Когда преподаватель начнёт урок, здесь появится кнопка «Присоединиться».|There's no live lesson right now. When the teacher starts one, a «Join» button appears here.|Қазір тікелей сабақ жоқ. Ұстаз сабақты бастағанда осында «Қосылу» батырмасы шығады.
+Ismingizni va xona kodini yozing. Ustoz ruxsat bergach darsga qo'shilasiz.|Введите имя и код комнаты. Войдёте после разрешения преподавателя.|Enter your name and the room code. You'll join once the teacher lets you in.|Атыңыз бен бөлме кодын жазыңыз. Ұстаз рұқсат бергенде сабаққа қосыласыз.
+Onlayn kursga avtotest# hisobi (login va parol) bilan kiriladi. Hisobingiz bo'lmasa, shu yerning o'zida ochasiz.|В онлайн-курс входят с аккаунтом avtotest# (логин и пароль). Если аккаунта нет, создадите его прямо здесь.|You enter the online course with an avtotest# account (login and password). If you don't have one, create it right here.|Онлайн курсқа avtotest# аккаунтымен (логин және құпиясөз) кіріледі. Аккаунтыңыз болмаса, осы жерде ашасыз.
+Yo'l harakati qoidalarini ustoz bilan jonli darsda o'rganing: belgilar, chorrahalar, testlar va video darslar — hammasi bitta xonada.|Изучайте ПДД с преподавателем на живом уроке: знаки, перекрёстки, тесты и видеоуроки — всё в одной комнате.|Learn the road rules with a teacher in a live lesson: signs, intersections, tests and video lessons — all in one room.|Жол жүрісі ережелерін ұстазбен тікелей сабақта үйреніңіз: белгілер, қиылыстар, тесттер және бейне сабақтар — бәрі бір бөлмеде.
+Natija|Результат|Result|Нәтиже
+Til|Язык|Language|Тіл
+Ilova tili|Язык приложения|App language|Қолданба тілі
+Tarjima norasmiy: rasmiy matn — o'zbek tilida.|Перевод неофициальный: официальный текст — на узбекском языке.|Unofficial translation: the official text is in Uzbek.|Аударма бейресми: ресми мәтін — өзбек тілінде.
