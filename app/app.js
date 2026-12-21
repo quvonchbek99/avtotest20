@@ -97,6 +97,7 @@
     var gk = document.getElementById('gk'); if (gk) gk.onsubmit = function (e) { e.preventDefault(); var c = document.getElementById('gkc').value.trim().toUpperCase(); if (!/^[A-Z]{6}$/.test(c)) { toast('Kod 6 ta harf boʻladi'); return; } openDars('../dars/#' + c); };
   }
 
+  var PLAY = /avtotest20-app\/\S+ play/.test(navigator.userAgent);
   /* ---------- MEHMON (hisobsiz) ---------- */
   function guest() {
     NAV.hidden = true;
@@ -107,7 +108,7 @@
       '<a class="it" href="../kurs/#/imtihon"><span class="ico">📝</span><span class="tx"><b>Imtihon (20 savol)</b><span>Haqiqiy imtihondek: 3-xatoda toʻxtaydi</span></span><span class="ch">›</span></a>' +
       '<a class="it" href="../kurs/#/xatolar"><span class="ico">❗</span><span class="tx"><b>Xatolarim</b><span>Xato qilgan savollarni qayta yechish</span></span><span class="ch">›</span></a>' +
       '<div class="card"><h3>🎥 Jonli darsga kod bilan kirish</h3><form id="gk" class="row"><input id="gkc" maxlength="6" placeholder="ABCDEF" autocapitalize="characters" style="flex:1;text-transform:uppercase;letter-spacing:3px"><button class="btn p">Kirish</button></form></div>' +
-      '<a class="it" href="../qollab/"><span class="ico">❤️</span><span class="tx"><b>Qoʻllab-quvvatlash</b><span>Click, Payme, karta · ijtimoiy tarmoqlar</span></span><span class="ch">›</span></a>' +
+      '<a class="it" href="../qollab/"><span class="ico">❤️</span><span class="tx"><b>' + (PLAY ? 'Biz bilan' : 'Qoʻllab-quvvatlash') + '</b><span>' + (PLAY ? 'Ijtimoiy tarmoqlar · darajalar' : 'Click, Payme, karta · ijtimoiy tarmoqlar') + '</span></span><span class="ch">›</span></a>' +
       '<div class="card"><h3>Hisob ochsangiz</h3><p class="mut sm">Natijalaringiz hamma qurilmada saqlanadi, ustozga boradi, guruhga qoʻshilasiz va uy vazifa olasiz.</p><button class="btn p w" id="reg">Roʻyxatdan oʻtish</button><div style="height:8px"></div><button class="btn w" id="in">Kirish</button><div style="height:8px"></div><button class="btn w" id="out">Mehmon rejimidan chiqish</button></div>';
     document.getElementById('in').onclick = function () { window.kaAccount.open('in'); };
     document.getElementById('reg').onclick = function () { window.kaAccount.open('reg'); };
@@ -287,7 +288,8 @@
     } else { h += '<div class="qa"><a href="#/oquvchilar"><span>🎓</span>Oʻquvchilar</a><a href="#/natijalar"><span>📊</span>Natijalar</a><a href="#/vazifalar"><span>📝</span>Vazifalar</a><a href="../tahlil/"><span>🧑‍🏫</span>Tahlil</a></div>'; }
     if (isT() && (ST || D.st || {}).admin) h += '<a class="it" href="../admin.html"><span class="ico y">🛡️</span><span class="tx"><b>Oʻqituvchilarni tasdiqlash</b><span>Administrator sahifasi</span></span><span class="ch">›</span></a>';
     h += '<a class="it" href="#" id="sec"><span class="ico">🔐</span><span class="tx"><b>Hisob xavfsizligi</b><span>Pochta va Telegram bogʻlash — login yoki parolni unutsangiz tiklash uchun</span></span><span class="ch">›</span></a>';
-    h += '<a class="it" href="../qollab/"><span class="ico">❤️</span><span class="tx"><b>Qoʻllab-quvvatlash</b><span>Click, Payme, karta · ijtimoiy tarmoqlar · darajalar</span></span><span class="ch">›</span></a>';
+    h += '<a class="it" href="../qollab/"><span class="ico">❤️</span><span class="tx"><b>' + (PLAY ? 'Biz bilan' : 'Qoʻllab-quvvatlash') + '</b><span>' + (PLAY ? 'Ijtimoiy tarmoqlar · darajalar' : 'Click, Payme, karta · ijtimoiy tarmoqlar · darajalar') + '</span></span><span class="ch">›</span></a>';
+    h += '<a class="it" href="../maxfiylik/"><span class="ico">🛡️</span><span class="tx"><b>Maxfiylik siyosati</b><span>Qanday maʼlumot saqlanadi, hisobni oʻchirish</span></span><span class="ch">›</span></a>';
     var cy = localStorage.getItem('ato.cyr') === '1';
     h += '<div class="card"><h3>Kurs yozuvi</h3><p class="mut sm">Darslar, slaydlar va testlar qaysi alifboda chiqsin.</p>' + seg('al', [['lat', 'Lotin'], ['cyr', 'Кирилл']], cy ? 'cyr' : 'lat') + '</div>';
     var FAQ = isT() ? [['Oʻquvchilarni qanday qoʻshaman?', 'Guruh oching → 6 harfli kodni yoki «Havola»ni oʻquvchilarga yuboring. Kirgan oʻquvchi «Qoʻshilish soʻrovlari»da chiqadi — «✓ Qabul»ni bosing.'], ['Test yoki uy vazifa qanday beriladi?', 'Vazifalar → «＋ Yangi». Test turi, mavzu va muddatni tanlab «Guruhga yuborish»ni bosing.'], ['Jonli darsni qanday boshlayman?', 'Pastdagi katta «Jonli dars» tugmasi → guruh yonidagi «Boshlash». Guruh oʻquvchilarida «Jonli dars boshlandi» chiqadi.'], ['Uy vazifaga ovozli izoh', 'Vazifani oching → oʻquvchi javobi ostidagi 🎙 tugmasini bosib 60 soniyagacha gapiring, keyin «Saqlash».']]
