@@ -951,4 +951,4 @@ Y_.tibbiy = {
   tushuntir: ['Birinchi yordamning tartibini (xavfsizlik → chaqirish → hush → nafas)', 'Reanimatsiya sonlarini (30:2, 5–6 sm, 100–120)', 'Arterial va venoz qon ketish farqini']
 };
 
-window.TVID = {umumiy: 1, haydovchi: 1, piyoda: 1, maxsus: 1, svetofor: 1, ishora: 1, manyovr: 1, joylashuv: 1, tezlik: 1, quvish: 1, toxtash: 1, chorraha: 1, piyodaotish: 1, temiryol: 1, magistral: 1, yonalishli: 1, chiroqlar: 1, shatak: 1, tashish: 1, velosiped: 1, texnik: 1, belgi1: 1, belgi3: 1, belgi4: 1, belgi6: 1, chiziq: 1, jarima: 1, tibbiy: 1};
+window.TVID = {umumiy: 1, haydovchi: 1, piyoda: 1, maxsus: 1, svetofor: 1, ishora: 1, manyovr: 1, joylashuv: 1, tezlik: 1, quvish: 1, toxtash: 1, chorraha: 1, piyodaotish: 1, temiryol: 1, magistral: 1, yonalishli: 1, chiroqlar: 1, shatak: 1, tashish: 1, velosiped: 1, texnik: 1, belgi1: 1, belgi3: 1, belgi4: 1, belgi5: 1, belgi6: 1, chiziq: 1, jarima: 1, tibbiy: 1};
