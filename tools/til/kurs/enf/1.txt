@@ -1,0 +1,128 @@
+0|Breaking the rules on using vehicles
+1|Drivers breaking the rules on using seat belts when driving and carrying passengers, or motorcycle and moped riders breaking the rules on helmets
+2|brings an administrative warning or a fine of one half of the base calculation unit.
+3|Drivers driving vehicles that are not registered as required, have not passed the compulsory technical inspection or have a fault that bans their use, or that lack the hammer required by law for breaking a window in an emergency, a fire extinguisher, first-aid kit, warning triangle and reflective vest, or whose polluting emissions or noise exceed the set norms
+4|Drivers driving vehicles with faulty brakes, steering or coupling, or refitted without the proper permit
+5|brings a fine of one base calculation unit.
+6|Carrying out international road haulage, or intercity carriage of passengers and goods (over 400 km or more) in vehicles of categories M3 and N3, without digital monitoring equipment (without a tachograph, with a faulty or switched-off tachograph, or without the driver's tachograph card), or drivers breaking the regime of work and rest in international and intercity haulage
+7|brings a fine of seven base calculation units.
+8|Driving vehicles whose use has been banned in the established way, or whose number plate was removed without authority
+9|brings a fine of five base calculation units.
+10|Driving a vehicle with a number plate that does not belong to it
+11|brings a fine of ten base calculation units.
+12|Keeping vehicles of enterprises, institutions and organisations outside working hours in a place not specially equipped as their conditions of use require
+13|brings a fine of one base calculation unit for citizens and two for officials.
+14|Breaking the requirements on keeping consignment notes in goods transport, waybills in international haulage, or ticket records and waybills in passenger transport
+15|brings a fine of two base calculation units for citizens and three for officials.
+16|In articles 125 (except mopeds), 125^{1}, 126, 127, 128, 128^{1}, 128^{2}, 128^{3}, 128^{4}, 128^{5}, 128^{6}, 129, 130, 131, 133, 134, 135, 135^{1}, 136, 139 and 140 of this Code, vehicles mean all types of cars and tractors, agricultural, land-improvement, road-building and other self-propelled machines, trams and trolleybuses, and also motorcycles and other motor vehicles.
+17|Breaking the rules on carrying loads and on towing
+18|Breaking the rules on carrying loads or on towing
+19|Taking to the road in vehicles whose dimensions (loaded or not), total actual mass or axle load exceed the norm by up to ten percent
+20|Taking to the road in vehicles whose dimensions (loaded or not), total actual mass or axle load exceed the norm by ten to twenty percent
+21|brings a fine of fifteen base calculation units.
+22|Carrying heavy, oversized or dangerous loads without the proper permit, taking to the road in vehicles whose dimensions (loaded or not), total actual mass or axle load exceed the norm by more than twenty percent, or departing from the route shown in the permit
+23|brings a fine of twenty base calculation units.
+24|For the offences in parts two, three and four of this article, the penalty is applied after taking account of the total permissible error of the measuring device and deducting two percent from the dimensions and mass it recorded.
+25|Unlawful use of vehicles registered in other states and meant for carrying goods and (or) passengers
+26|Carrying passengers and goods between points in the Republic of Uzbekistan (cabotage) in vehicles of foreign carriers, including those brought in temporarily, unless international treaties of the Republic of Uzbekistan provide otherwise
+27|Carrying goods and passengers by road on international routes without a permit giving the vehicle the right to pass through the Republic of Uzbekistan and carry out that type of carriage, breaking the rules on filling in the permit, or not keeping to the routes set for transit through the Republic of Uzbekistan, unless international treaties of the Republic of Uzbekistan provide otherwise
+28|Breaking the safety rules when using vehicles that run on compressed natural gas, liquefied petroleum gas or a diesel-gas mixture
+29|brings a fine of five base calculation units for citizens and ten for officials.
+30|Breaking the rules on carrying passengers by road on regular routes
+31|Carrying passengers by road without the certificate for regular routes at hand, raising the set fares, not keeping to the approved timetable, or leaving the approved route
+32|brings a fine of three base calculation units.
+33|Using vehicles with mirrored and (or) tinted (darkened) windows or with coatings that limit the view around
+34|Using vehicles with mirrored and (or) tinted (darkened) windows that do not meet the technical regulation, or with extra objects or coatings that limit the view from the driver's seat, except vehicles with a proper window-tinting permit
+35|brings a fine of twenty-five base calculation units.
+36|The same offence committed again within a year after the administrative penalty was applied
+37|brings a fine of forty base calculation units.
+38|Breaking the rules on using and fitting sound, light and other devices of vehicles
+39|Sounding the horn without reason, or fitting or altering sound and light devices not provided for by the vehicle's manufacturer
+40|Fitting special sound and light devices without the proper permit, or fitting materials or coatings that limit the visibility of number plates or make them hard to read
+41|brings a fine of one to three base calculation units for citizens and three to five for officials, with confiscation of these devices.
+42|Drivers driving on pavements, footpaths, bicycle paths and green areas, or not obeying road signs and other traffic rules
+43|Drivers driving on pavements, footpaths, bicycle paths, shared paths or the green areas next to them (except special vehicles), not obeying road signs or carriageway markings (except in the cases of article 128^{3}, part one of article 128^{4}, and articles 128^{5}, 128^{6}, 128^{7} and 130 of this Code), driving lorries in the far left lane (except where allowed), breaking the rules on driving through route transport stops or pedestrian crossings or on using external lights, or splashing passengers or pedestrians with mud
+44|Drivers using a phone while driving
+45|Drivers using a phone while driving (except through an earpiece or other equipment that allows hands-free talking)
+46|brings an administrative warning or a fine of three base calculation units.
+47|Using a monitor (display) to watch TV or video while driving
+48|Using a monitor (display) in the front of the cabin to watch TV or video while driving
+49|brings an administrative warning or a fine of one base calculation unit.
+50|Drivers exceeding the speed limit
+51|Drivers exceeding the speed limit by no more than 20 kilometres per hour
+52|Drivers exceeding the speed limit by more than 20 but no more than 40 kilometres per hour
+53|Drivers exceeding the speed limit by more than 40 but no more than 60 kilometres per hour
+54|brings a fine of nine base calculation units.
+55|Drivers exceeding the speed limit by more than 60 kilometres per hour
+56|For the offences in parts one to four of this article, the penalty is applied after taking account of the total permissible error of speed-measuring equipment and speedometers and deducting 5 kilometres per hour from the speed they recorded.
+57|Drivers driving over the stop line and through a prohibiting signal of the traffic light or controller
+58|Driving over the stop line shown by markings or signs at a prohibiting signal of the traffic light or controller
+59|brings a fine of one half of the base calculation unit.
+60|Drivers passing through in disobedience to a prohibiting signal of the traffic light or controller
+61|Drivers hindering others, creating an emergency situation or entering the oncoming side or lane
+62|Drivers hindering the free passage of approaching emergency and special-service vehicles with a blue or red, or blue and red, beacon and the siren on
+63|Drivers entering the oncoming side or lane in breach of the traffic rules, or committing an offence that creates an emergency situation, that is, forces other road users to change speed or direction sharply or take other steps to keep themselves or others safe
+64|Drivers breaking the rules on stopping or parking
+65|brings an administrative warning or a fine of two base calculation units.
+66|Driving on a road with a lane set aside for route vehicles
+67|Driving in a lane set aside for route vehicles (except in permitted cases)
+68|The same offence as in part one of this article committed again within a year after the administrative penalty was applied
+69|Breaking the rules on carrying people in a vehicle
+70|Breaking the rules on carrying people
+71|brings a fine of two base calculation units.
+72|Carrying people in buses and minibuses without a police escort where such an escort is required
+73|Breaking the rules on overtaking
+74|Road hooliganism
+75|Road hooliganism, that is, drivers deliberately obstructing other vehicles, needlessly skidding a vehicle while keeping its angle and (or) speed (drifting), needlessly and sharply changing lanes three or more times in a row (except in specially provided places), or demonstratively committing other acts in a vehicle that threaten the safety of road users or show disrespect to them
+76|brings a fine of twenty-five base calculation units with loss of the right to drive for one to two years.
+77|The same offence committed by a person without the right to drive or deprived of it
+78|brings a fine of fifty base calculation units or administrative arrest for fifteen days.
+79|Drivers taking part in group driving that threatens road safety
+80|Drivers taking part in group driving that threatens road safety or creates an emergency situation
+81|Drivers breaking the rules on level crossings
+82|Driving while intoxicated
+83|Drivers driving while drunk or under the influence of narcotic drugs, psychotropic substances, their analogues or other substances that affect the mind
+84|brings a fine of forty base calculation units with loss of the right to drive for three years.
+85|The same offence committed by a person without the right to drive
+86|Drivers breaking the traffic rules and causing the victim minor bodily injury or considerable material damage
+87|Drivers breaking the traffic rules and causing the victim minor bodily injury or considerable material damage, except where the drivers involved completed an accident notice for an accident that caused no minor bodily injury
+88|brings a fine of five to seven base calculation units or loss of the right to drive for one to three years.
+89|Considerable material damage means damage of more than five base calculation units.
+90|Drivers breaking the traffic rules and causing damage to vehicles or other property
+91|Drivers breaking the traffic rules and damaging vehicles, traffic control devices or other property without causing considerable material damage, except where the drivers involved completed an accident notice for an accident that did not damage traffic control devices or other property
+92|brings a fine of two to four base calculation units or loss of the right to drive for six months to one year.
+93|Driving by persons without the documents required by the traffic rules
+94|Drivers driving without having at hand the documents giving the right to drive, the registration documents, the documents confirming the right to own, use or dispose of the vehicle in the owner's absence, the compulsory civil liability insurance policy, the window-tinting permit, the customs documents for a vehicle brought into the Republic of Uzbekistan from abroad and, where the law requires, a licence card or waybill and a certificate of further training for drivers of legal entities' vehicles, including those carrying passengers or goods (except during the two years after obtaining the licence, not counting its exchange or replacement if lost), or driving when the marked customs documents confirming the import of the vehicle have expired
+95|Driving by persons who have no right to drive or no documents giving the right to drive that particular vehicle, or handing a vehicle to a person without the right to drive
+96|Driving by persons deprived of the right to drive
+97|brings a fine of fifty base calculation units.
+98|If the driver has a biometric passport or ID card issued by the internal affairs bodies or consular offices of the Republic of Uzbekistan, they need not carry the document giving the right to drive, the registration documents, the documents confirming the right to own, use or dispose of the vehicle in the owner's absence, the compulsory civil liability insurance policy or the window-tinting permit.
+99|Breaking the law on compulsory civil liability insurance of vehicle owners
+100|Driving in a period not covered by the compulsory civil liability insurance policy, or breaking its condition that only the drivers named in it may drive the vehicle
+101|Drivers and other road users refusing an examination for intoxication
+102|Drivers refusing the established examination for drunkenness or the influence of narcotic drugs, psychotropic substances, their analogues or other substances that affect the mind
+103|brings a fine of thirty base calculation units with loss of the right to drive for three years.
+104|The same offence committed by a person who does not have the right to drive
+105|brings a fine of fifty base calculation units or administrative arrest for up to fifteen days.
+106|The offence in part one of this article committed by a person riding a scooter, moped, bicycle or personal mobility device or driving a cart
+107|Leaving the scene of a road accident
+108|Those involved in a road accident leaving the scene in breach of the rules
+109|Those involved in a road accident leaving the scene in breach of the rules, if the accident caused the victim minor bodily injury or considerable material damage
+110|brings a fine of thirty base calculation units, or loss of the right to drive for three years, or administrative arrest for up to fifteen days.
+111|Pedestrians and other road users breaking the traffic rules
+112|Pedestrians disobeying traffic signals, crossing the carriageway in places not meant for it, using a phone, reading books or periodicals, watching video, listening to audio or using other distracting electronic devices while moving on the carriageway, including at pedestrian crossings; and riders of scooters, mopeds, bicycles and personal mobility devices, cart drivers and other people using the road disobeying traffic signals or priority, prohibitory or mandatory signs
+113|brings an administrative warning or a fine of one third of the base calculation unit.
+114|People standing on the carriageway to offer drivers services, or grazing cattle in the roadside strip
+115|If the persons named in part one or two of this article create an emergency situation by breaking the traffic rules
+116|A passenger putting parts of the body (other than the hand) out of a moving vehicle
+117|Riding personal mobility devices, scooters, mopeds, bicycles or carts not fitted with the required reflectors and lights, or riders of personal mobility devices and scooters carrying people
+118|brings a fine of one half of a base calculation unit.
+119|Breaking the traffic rules on a scooter, moped, bicycle, personal mobility device or cart while under the influence of alcohol or drugs or otherwise intoxicated
+120|Sending out faulty vehicles and otherwise breaking the rules on using vehicles
+121|The person responsible for vehicles' technical condition and use sending out vehicles that are not registered as required or have not passed the compulsory technical inspection
+122|The person responsible for vehicles' technical condition and use sending out vehicles that are faulty, banned from use under certain conditions, or refitted without the proper permit
+123|Allowing an intoxicated person to drive or handing them the vehicle
+124|The person responsible for using vehicles allowing drivers who are drunk or under the influence of narcotic drugs, psychotropic substances, their analogues or other substances that affect the mind, or persons without the right to drive, to drive vehicles
+125|brings a fine of thirty base calculation units.
+126|The owner or lawful user of a vehicle knowingly handing it to a person who is drunk or under the influence of narcotic drugs, psychotropic substances, their analogues or other substances that affect the mind
+127|brings a fine of thirty base calculation units with loss of the right to drive for two to three years.

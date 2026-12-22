@@ -8,7 +8,7 @@ for i,t in json.load(open(L+'-all-y.json')).items():
         a,b=s.split(' | ',1);c,d=t.split(' | ',1);o[n(a)]=c.strip();o[n(b)]=d.strip()
 N=lambda s:sorted(re.findall(r'\d+',s))
 import glob,os
-for src,dr in (('sidx.json',L+'s'),('vidx.json',L+'v')):
+for src,dr in (('sidx.json',L+'s'),('vidx.json',L+'v'),('fidx.json',L+'f'),('ridx.json',L+'r')):
     if not os.path.exists(src) or not glob.glob(dr+'/*.txt'): continue
     ix=json.load(open(src));got=set()
     for f in sorted(glob.glob(dr+'/*.txt')):
