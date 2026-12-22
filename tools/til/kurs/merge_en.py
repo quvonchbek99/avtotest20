@@ -17,5 +17,6 @@ for src,dr in (('sidx.json',L+'s'),('vidx.json',L+'v')):
                 i,t=l.rstrip('\n').split('|',1);i=int(i);got.add(i);o[n(ix[i])]=t
                 if N(ix[i])!=N(t): print('NUM',i,ix[i][:150],'=>',t[:150])
     print(src,len(got),'/',len(ix),[i for i in range(len(ix)) if i not in got][:20])
+if os.path.exists(L+'-auto.json'): o.update(json.load(open(L+'-auto.json')))
 if os.path.exists(L+'-extra.json'): o.update(json.load(open(L+'-extra.json')))
 json.dump(o,open(L+'-all.json','w'),ensure_ascii=False);print(len(o))

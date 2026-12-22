@@ -1,0 +1,533 @@
+2200|a fine of thirty BCU, or loss of the right to drive for three years, or administrative arrest for up to fifteen days
+2201|Under rule 2, vehicles on the roads of Uzbekistan drive on the right.
+2202|Rule 4: whoever creates an obstruction takes steps to clear it and, if that is impossible, warns road users of the danger and reports it to the police.
+2203|Rule 4: persons without authority may not install or block road signs and traffic lights or install artificial speed bumps.
+2204|Rule 6: a motorway is a road marked with sign 5.1 whose carriageways are separated by a dividing strip (or barriers) and which does not cross other roads, railways or paths at the same level.
+2205|Rule 6: a road with a hard surface is the main road in relation to a dirt or gravel road.
+2206|Rule 6: a paved section of a minor road next to the junction does not make it equal to the main road.
+2207|Rule 6: vehicles leaving adjacent territory must give way to all road users.
+2208|Rule 6: a built-up area is a territory whose entry and exit roads are marked with signs 5.22 — 5.25.
+2209|Rule 6: carrying eight or more children in an organised way in a non-route bus is called organised transport of a group of children.
+2210|Rule 6: a bicycle may have a motor with a rated power of up to 0.25 kW and a speed of up to 25 km/h.
+2211|Rule 6: insufficient visibility means that the road is visible for less than 300 metres in rain, snow, fog or twilight.
+2212|Rule 6: priority is the right to go before other road users in the intended direction.
+2213|Rule 6: a passenger is a person in a vehicle (other than the driver), or getting into or out of it.
+2214|Rule 6: giving way is the requirement not to continue, start or manoeuvre if this could force the one with priority to change direction or speed.
+2215|Rule 6: the shoulder is the part of the road next to the carriageway at the same level, with a different surface or separated by line 1.1.
+2216|Rule 6: route vehicles are public trolleybuses, trams, buses and fixed-route taxis with a set route and stops.
+2217|Rule 6: a road accident is an incident with a vehicle moving on the road in which people died or were injured or material damage was caused.
+2218|Rule 6: a road user is a person taking part directly as a driver, passenger or pedestrian.
+2219|Rule 6: the maximum design speed of light powered two-wheelers is no more than 25 km/h.
+2220|Rule 6: a forced stop is stopping because of a technical fault, the load, people's condition, an obstacle or the weather; it is a last resort and not a violation.
+2221|Rule 6: a motor vehicle is a vehicle moved by an engine; the term also covers all tractors and self-propelled machines.
+2222|Rule 6: a moped is a vehicle with an engine of 25 cm³ or more but no more than 50 cm³ and a design speed of 25–50 km/h.
+2223|Rule 6: a motorcycle is a vehicle with an engine of 50 cm³ or more and a design speed of 50 km/h or more.
+2224|Rule 6: a scooter is a vehicle with an electric motor of 0.25 kW or more but no more than 4 kW and a design speed of 25–50 km/h.
+2225|Rule 6: an electric motorcycle is a vehicle with an electric motor of 4 kW or more and a design speed of 50 km/h or more.
+2226|Rule 6: people pushing a bicycle, moped, motorcycle and so on are equated with pedestrians; a person driving a cart is equated with a driver.
+2227|Rule 6: people driving a cart or riding an animal are equated with drivers.
+2228|Rule 6: if there are no markings, the width of a pedestrian crossing is set by the distance between signs 5.16.1 and 5.16.2.
+2229|Rule 6: reversible traffic uses the part of the carriageway marked with signs 5.35 — 5.37 and line 1.9, with a reversible traffic light above it.
+2230|Rule 6: the dark time of day is from the end of evening twilight to the start of morning twilight.
+2231|Rule 6: a traffic controller must have special clothing and (or) a distinctive sign (armband, baton, red reflector, red light or flag).
+2232|Rule 6: vehicles of emergency and special services are marked with a blue or red, or blue and red, flashing beacon, special colour schemes and lettering.
+2233|Rule 6: an organised convoy is a group of three or more motor vehicles with dipped headlights on, escorted by a vehicle with a flashing beacon in front.
+2234|Rule 6: a vehicle that has stopped in its lane because of a jam or as the Rules require is not an obstacle.
+2235|Rule 6: parking is deliberately stopping for more than 10 minutes for reasons not connected with letting passengers in or out or with loading or unloading.
+2236|Rule 6: stopping is halting a vehicle for up to 10 minutes.
+2237|Rule 6: on two-way roads, refuge islands separating opposite directions are passed on the right.
+2238|Rule 6: exits from adjacent territory do not count as junctions.
+2239|Rule 6: overtaking is passing that involves moving into the oncoming lane and then returning to your own lane.
+2240|Rule 6: passing is moving in the same direction faster than another vehicle.
+2241|Rule 6: changing lane is moving from your lane to another while keeping the original direction.
+2242|Rule 6: while someone is being taught to drive, the instructor counts as the driver.
+2243|Rule 6: the carriageway is the part of the road meant for trackless vehicles.
+2244|Rule 6: a traffic lane is any lengthwise strip of the carriageway, marked or not, wide enough for one row of vehicles.
+2245|Rule 6: the border of a junction is set by imaginary lines joining, from its centre, the farthest curve points of the opposite sides at the ends of the carriageways.
+2246|Rule 6: a paid parking place is a parking place used for payment.
+2247|Rule 7: with an ID card or biometric passport, the licence, registration and ownership documents and insurance policy are not required (they are checked on a tablet), except for a power of attorney or waybill issued by a legal entity and documents for the load.
+2248|Rule 7: the policy of compulsory civil liability insurance of the vehicle owner may also be in electronic form.
+2249|Rule 7: a notarised power of attorney, a window-tinting permit and data on passing technical inspection are checked on a tablet.
+2250|Rule 8: close relatives are parents, husband or wife, children, brothers and sisters.
+2251|Rule 8: category “A1” — mopeds, scooters and light powered two-wheelers (except personal mobility devices).
+2252|Rule 8: category “A” — motorcycles and electric motorcycles.
+2253|Rule 8: category “B” — motor vehicles with a permissible maximum mass up to 3 500 kg.
+2254|Rule 8: category “B” — motor vehicles with no more than eight seats besides the driver's.
+2255|Rule 8: category “B” vehicles with a trailer whose permissible maximum mass is no more than 750 kg belong to category “B”.
+2256|Rule 8: category “DE” — category “D” vehicles with a trailer over 750 kg, and articulated buses.
+2257|Rule 8: category “D” — vehicles for carrying passengers with more than eight seats besides the driver's.
+2258|Rule 8: a tram driver may drive only a tram, and a trolleybus driver only a trolleybus.
+2259|Rule 9: in a vehicle designed with seat belts, the driver and front passengers must fasten them before moving off.
+2260|Rule 9: an instructor in a training vehicle driven by a learner, pregnant women, patients with a medical certificate, children under 12 in the back seat and staff of special vehicles on duty may ride without a belt.
+2261|Rule 9: children under 12 in the back seat of a car (under rule 159) may ride without a belt.
+2262|Rule 9: the driver and passengers of a motorcycle, electric motorcycle, moped, scooter or light powered two-wheeler must wear fastened helmets.
+2263|Rule 11, item “e”: a driver forced to stop in the dark or in insufficient visibility must put on a special reflective vest before stepping onto the carriageway.
+2264|Rule 11, item “a”: before setting off the driver must check that the vehicle is in working order, clean and fully equipped.
+2265|Rule 11, item “d”: the driver warns passengers that putting parts of the body (other than the hand) outside is forbidden and that belts (helmets) must be worn.
+2266|Rule 11, item “z”: the vehicle is provided to medical workers going the same way to give urgent help and to take people who need immediate help.
+2267|Rule 11: vehicles of foreign missions, international organisations, and fire, convoy and cash-collection services may not be used.
+2268|Rule 11: if the driver asks, the person who used the vehicle must write in the waybill the time, distance, their name, position and place of work.
+2269|Rule 12: while driving it is forbidden to use a phone (except through an earpiece or hands-free device) or to watch video on a monitor in the front.
+2270|Rule 12: it is forbidden to drive with faulty brakes, steering or coupling, with headlights or rear side lights not working in the dark, or with wipers not working in rain or snow.
+2271|Rule 12: a vehicle may not be handed to anyone who is intoxicated, tired or ill, or who has no licence or is not named in the policy.
+2272|Rule 12: special technical equipment (two-way radio, siren and the like) may not be fitted to vehicles without the proper permit.
+2273|Rule 12: in built-up areas it is forbidden to play tape recorders and other audio equipment, or to make engine noise, louder than the norm.
+2274|Rule 12: it is forbidden to hinder organised convoys of vehicles and groups of pedestrians or to enter between them.
+2275|Rule 12: if a fault from Annex 3 appears, the driver fixes it or, if impossible, takes the vehicle with care, by tow truck or in tow to a place of repair or parking.
+2276|Rule 12: driving with parts of the body (other than the hand) outside the car is forbidden.
+2277|Rule 12¹: on personal mobility devices it is forbidden to carry people, tow, use a phone, hold the handlebars with one hand and so on.
+2278|Rule 12¹: it is forbidden to carry loads that stick out more than 0.5 metres in length or width or hinder control.
+2279|Rule 12¹: riding a personal mobility device over a pedestrian crossing is forbidden (walking it across is allowed).
+2280|Rule 12¹: persons under 14 may not ride them (except in residential zones, parks, playgrounds and closed areas).
+2281|Rule 12²: they move at no more than 10 km/h on pavements and paths and, where there are none, at no more than 20 km/h along the right edge of the road.
+2282|Rule 12³: where personal mobility devices and pedestrians share the way, pedestrians have priority in every case.
+2283|Rule 12³: in a cyclists' lane or on a pedestrian and bicycle path, riders of personal mobility devices have priority over motor vehicles.
+2284|Rule 13: a driver involved must stop at once, switch on hazard lights, place the warning triangle under rule 51 and not move the vehicle or objects.
+2285|Rule 13: a driver who has taken the injured person there must give their name and number plate and return to the scene.
+2286|Rule 13: first the position of the vehicles, traces and objects is recorded on photo or video in front of witnesses, then the carriageway is cleared.
+2287|Rule 13: the incident is reported to the police, the witnesses' names and addresses are written down, and the driver waits for the police.
+2288|Rule 14: it need not be reported if an accident notice has been completed as the insurance law provides.
+2289|Rule 15: pedestrians at the edge of the carriageway must walk in single file against the direction of traffic.
+2290|Rule 15: people in wheelchairs and those pushing a motorcycle, moped, bicycle or personal mobility device must go in the direction of traffic.
+2291|Rule 15: pedestrians with bulky loads who hinder others on the pavement may walk along the edge of the carriageway.
+2292|Rule 16: an organised group of pedestrians may walk on the carriageway no more than four abreast.
+2293|Rule 16: the group may move only on the right, in the direction of traffic.
+2294|Rule 16: in front of and behind the group, on the left, there must be escorts with a red flag or, in the dark, a white light in front and a red one behind.
+2295|Rule 16: a group of children may be led on pavements and paths or, if there are none, on the shoulder, only in daylight and accompanied by adults.
+2296|Rule 17: if no crossing or junction is in sight, on roads without a dividing strip or barriers you may cross at right angles where it is clearly visible both ways.
+2297|Rule 18: pedestrians obey the controller or the pedestrian light or, if there are none, the vehicle traffic light.
+2298|Rule 19: pedestrians must cross behind a standing bus or trolleybus, and in front of a tram.
+2299|Rule 19: you must cross in front of a standing tram.
+2300|Rule 19: on the carriageway and at crossings pedestrians may not use a phone, watch video, listen to audio, read books or use other distracting devices.
+2301|Rule 19: at uncontrolled crossings pedestrians step onto the carriageway after judging distance and speed and making sure it is safe.
+2302|Rule 20: pedestrians who have not finished crossing must stop on the refuge island or, if there is none, on the line dividing opposite flows.
+2303|Rule 21: when such a vehicle approaches, pedestrians must not cross, and those already on the carriageway must give way and clear it at once.
+2304|Rule 22: at stops without a raised platform you may step onto the carriageway to board after the route vehicle has fully stopped.
+2305|Rule 23: passengers must get in and out after the vehicle has fully stopped, from the pavement or shoulder side.
+2306|Rule 23: if it is impossible to get out on the pavement side, it may be done on the carriageway side if it is not dangerous and hinders no one.
+2307|Rule 24: passengers may not distract the driver, open doors while moving, stand in an open lorry or sit on its sides, or put parts of the body outside.
+2308|Rule 24: in moving open lorries it is forbidden to stand or to sit on the sides or on a load higher than them.
+2309|Rule 24: the driver must see that passengers meet the requirements.
+2310|Rule 23: a passenger must fasten a helmet before riding on a motorcycle, moped or scooter.
+2311|Rule 19: pedestrians must not step out from behind a parked vehicle or obstacle that limits the view without making sure no vehicles are coming.
+2312|Rule 25: to have priority, a blue or red (blue and red) flashing beacon and the special siren must be on.
+2313|Rule 25: while keeping it safe, they may depart from chapter 7 (except the controller's signals), chapters 9–16, 19–20 and 22, and Annexes 1 and 2.
+2314|Rule 25: they may use priority only after making sure that others are giving way.
+2315|Rule 25: escorted vehicles must have dipped headlights on.
+2316|Rule 26: overtaking vehicles with a blue beacon and siren on, and the vehicles they escort, is forbidden.
+2317|Rule 26: drivers must give way to a vehicle with a blue beacon and siren on — A gives way to B even though A is on the main road.
+2318|Rule 27: drivers approaching a standing special vehicle with its beacon on must slow down enough to be able to stop at once if necessary.
+2319|Rule 28: an orange or yellow beacon is switched on during road construction, repair and cleaning, when carrying broken-down vehicles, escorting oversized and dangerous loads, and in other cases.
+2320|Rule 28: an orange and (or) yellow beacon gives no priority and only warns other road users of danger.
+2321|Rule 28: an orange or yellow beacon must be on when escorting an organised group of cyclists on public roads.
+2322|Rule 28: an orange or yellow beacon is on when carrying explosive, highly flammable, radioactive and highly toxic substances.
+2323|Rule 29: they may depart from road signs (except 2.2, 2.4–2.6, 3.11–3.14, 3.17.2, 3.20), markings and rules 67–71 and 121.
+2324|Rule 26: drivers must give way to a special vehicle and to the vehicles it escorts with dipped headlights on.
+2325|Rule 30: traffic lights use green, yellow, red and white signals.
+2326|Rule 31: a flashing green signal also allows movement and shows that its time is running out.
+2327|Rule 31: a flashing yellow signal allows careful movement and tells you of an uncontrolled junction or pedestrian crossing.
+2328|Rule 31: red and yellow together forbid movement and show that green will soon come on.
+2329|Rule 31: a red signal, including a flashing one, forbids movement.
+2330|Rule 31: a yellow signal forbids movement (except in the cases of rule 42) and warns that the signals are about to change.
+2331|Rule 31: a digital display may be used to show the time left before green goes out.
+2332|Rule 32: an arrow allowing a left turn also allows a U-turn unless a sign forbids it.
+2333|Rule 32: if the signal in the extra section is off, movement in the direction it controls is forbidden.
+2334|Rule 32: if the signal in the extra section of a traffic light is off, movement in the direction it controls is forbidden.
+2335|Rule 31: red and yellow on at the same time forbid movement and show that green will soon come on.
+2336|Rule 33: an arrow outline on the main green signal shows that there is an extra section and which directions the main green allows.
+2337|Rule 34: a traffic light with a pedestrian figure applies only to pedestrians.
+2338|Rule 34: a traffic light with a bicycle figure applies to cyclists and riders of personal mobility devices.
+2339|Rule 35: the X-shaped red signal of a reversible light forbids movement in the lane it is above; a green arrow pointing down allows it.
+2340|Rule 35: a reversible light whose signals are off forbids entering that lane.
+2341|Rule 36: if the lower signal is off and the three upper ones are on together, movement is forbidden.
+2342|Rule 37: a flashing white signal at a level crossing allows movement over it.
+2343|Rule 37: if the flashing white and red signals are off and no train is within sight, movement is allowed.
+2344|Rule 38: with arms held out or lowered, from the left and right sides trams may go straight on, trackless vehicles straight on and right, and pedestrians may cross the carriageway.
+2345|Rule 38: with arms held out, a tram may go only straight on from the left and right sides.
+2346|Rule 38: with arms held out or lowered, movement of all vehicles and pedestrians from the front and back is forbidden.
+2347|Rule 38: with the right arm stretched forward, from the left side trams may go left and trackless vehicles in all directions.
+2348|Rule 38: with the right arm stretched forward, a tram may go left from the left side.
+2349|Rule 38: with the right arm stretched forward, all vehicles from the front may go only right.
+2350|Rule 38: with the right arm stretched forward, movement of all vehicles from the back and right side is forbidden.
+2351|Rule 38: with the right arm stretched forward, pedestrians may cross the carriageway behind the controller's back.
+2352|Rule 38: with the arm raised, movement of vehicles and pedestrians is forbidden in all directions except in the cases of rule 42.
+2353|Rule 39: if a controller or police officer orders a stop, the driver must stop at the place shown.
+2354|Rule 40: an extra signal is given with a whistle to attract the attention of road users.
+2355|Rule 41: at a prohibiting signal you must stop before the stop line (sign 5.33), and the front of the vehicle must not go over the line.
+2356|Rule 41: if there is no stop line, at a junction you must stop where the carriageway is crossed, without hindering pedestrians.
+2357|Rule 42: drivers who cannot stop without hard braking when yellow comes on or the controller raises an arm may continue.
+2358|Rule 42: at such signals pedestrians on the carriageway must clear it or, if impossible, stop on the dividing line.
+2359|Rule 43: if the controller's signals contradict lights, signs and markings, the controller is obeyed.
+2360|Rule 43: if the traffic light contradicts priority signs, drivers obey the light.
+2361|Rule 43: if the light is not working, the driver makes sure that the light in the crossing direction is not working either and then continues while keeping it safe.
+2362|Rule 44: warning signals are turn indicators or hand signals, brake lights, the horn, flashing the headlights, and dipped headlights by day.
+2363|Rule 45: the left turn signal is the left arm out to the side, or the right arm bent up at a right angle at the elbow.
+2364|Rule 45: the right turn signal is the right arm out to the side, or the left arm bent up at a right angle at the elbow.
+2365|Rule 45: the stop signal is given by raising the left or right arm.
+2366|Rule 45: before moving off, changing lane, turning (making a U-turn) or stopping, the matching light signal must be switched on.
+2367|Rule 46: the signal must be given ahead of the manoeuvre and stopped as soon as it is finished.
+2368|Rule 46: giving a warning signal gives the driver no right to go first and does not free them from taking care.
+2369|Rule 47: before signalling, the driver must make sure that a vehicle behind has not started to overtake or pass them and that no one is hindered.
+2370|Rule 48: the horn is used only to warn of overtaking outside built-up areas and, when necessary, to prevent a road accident.
+2371|Rule 48: the horn may warn of overtaking only outside built-up areas, and may be used when necessary to prevent an accident; otherwise it is forbidden.
+2372|Rule 49: you may warn of overtaking by flashing the headlights instead of or together with the horn.
+2373|Rule 50: all turn indicators flashing at the same time are hazard lights.
+2374|Rule 50: hazard lights are switched on after a road accident, at a forced stop where stopping is forbidden, when dazzled by headlights, when towing, and when children get on and off.
+2375|Rule 50: when towing, hazard lights are switched on in the towed motor vehicle.
+2376|Rule 50: hazard lights must be on while children get into and out of a vehicle with the “Children” sign.
+2377|Rule 51: the warning triangle is placed at least 15 metres from the vehicle in built-up areas and at least 30 metres outside them.
+2378|Rule 51: outside built-up areas the warning triangle is placed at least 30 metres from the vehicle.
+2379|Rule 51: if a vehicle suddenly stops, hazard lights are switched on at once; if they do not work, the warning triangle is placed at once.
+2380|Rule 51: the warning triangle is used after a road accident and at a forced stop where stopping is forbidden and visibility is limited.
+2381|Rule 52: if the towed vehicle has no hazard lights or they do not work, a warning triangle is fixed to its rear.
+2382|Rule 45: before moving off, the signal for the direction concerned must be switched on — the left indicator when leaving the roadside.
+2383|Rule 53: before moving off, manoeuvring or stopping, the manoeuvre must not endanger other road users.
+2384|Rule 54: a driver coming onto the road from adjacent territory must give way to pedestrians and vehicles moving on it.
+2385|Rule 54: when leaving the road, the driver must give way to pedestrians and cyclists whose path they cross.
+2386|Rule 55: when changing lane, the driver must give way to vehicles going the same way without changing direction.
+2387|Rule 55: when vehicles going the same way change lane at the same time, the driver must give way to the vehicle on the right.
+2388|Rule 56: before turning or making a U-turn, the driver must take in advance the outermost position on the carriageway meant for that direction.
+2389|Rule 56: unless signs or marking 1.18 set another order, you may turn left and make a U-turn from tram tracks going your way that lie in the middle, level with the carriageway.
+2390|Rule 57: the turn must be made so that the vehicle does not end up on the oncoming side when leaving the intersection.
+2391|Rule 57: when turning right, a vehicle must keep as close as possible to the right edge of the carriageway.
+2392|Rule 58: if a vehicle cannot turn as rule 56 requires because of its size or for other reasons, it may depart from it while keeping it safe and hindering no one.
+2393|Rule 59: when turning left or making a U-turn away from a junction, you must give way to oncoming vehicles and to trams going your way.
+2394|Rule 59: when making a U-turn away from a junction, the driver must give way to oncoming vehicles.
+2395|Rule 59: if the carriageway is not wide enough, the U-turn may be made from the right edge (from the right shoulder), giving way to vehicles in both directions.
+2396|Rule 60: where the Rules do not set the order, the driver must give way to a vehicle approaching from the right.
+2397|Rule 61: on a road with a deceleration lane, a driver about to turn off must move into it in good time and slow down only there.
+2398|Rule 61: drive along the acceleration lane and merge, giving way to vehicles in the next lane.
+2399|Rule 62: U-turns are forbidden where the road is visible for less than 100 metres in any direction.
+2400|Rule 62: U-turns are forbidden at pedestrian crossings, in tunnels, on and under bridges and overpasses, at level crossings and where visibility is under 100 m.
+2401|Rule 62: U-turns are forbidden on and under bridges, overpasses and flyovers (except where signs allow them).
+2402|Rule 63: reversing is forbidden at junctions and wherever rule 62 does not allow a U-turn.
+2403|Rule 63: reversing must be safe; if necessary, the driver uses the help of other people.
+2404|Rule 54: a driver leaving adjacent territory must give way to pedestrians and vehicles moving on the road; A turning right crosses B's path.
+2405|Rule 64: on a two-way road the left half of the carriageway is meant for the opposite direction.
+2406|Rule 64: entering the oncoming side is forbidden on roads divided by tram tracks, a dividing strip, solid lines 1.1, 1.3, or line 1.11 with its broken side on the left.
+2407|Rule 64: crossing line 1.11 with its broken side on the left is forbidden; for A the broken line is on the near (right) side, so A may cross it.
+2408|Rule 64: entering the oncoming side is forbidden on a road divided by line 1.11 with its broken side on the left.
+2409|Rule 65: on two-way roads with four or more lanes, entering the oncoming lanes is forbidden.
+2410|Rule 66: on a three-lane road (except with line 1.9) the middle lane is entered only to overtake, go round, turn left or make a U-turn; taking the far left lane is forbidden.
+2411|Rule 66: taking the far left lane, which is meant for oncoming traffic, is forbidden.
+2412|Rule 67: outside built-up areas vehicles keep as close as possible to the right edge; taking the left lanes while the right ones are free is forbidden.
+2413|Rule 67: in built-up areas drivers may use the lane that suits them, observing rules 69, 123 and 161.
+2414|Rule 67: on a road with three or more lanes in one direction, lorries may take the far left lane only to turn left or make a U-turn.
+2415|Rule 68: vehicles that cannot go faster than 40 km/h must use only the far right lane except for manoeuvres.
+2416|Rule 69: driving on oncoming tram tracks is forbidden.
+2417|Rule 69: tram tracks going your way may be used when the other lanes are full, and to go round, turn left or make a U-turn, but trams must not be hindered.
+2418|Rule 69: if signs 5.8.1 or 5.8.2 stand before a junction, driving on tram tracks across the junction is forbidden.
+2419|Rule 70: if the carriageway is divided into lanes, movement is strictly within them; broken lines may be crossed only when changing lane.
+2420|Rule 71: when turning onto a road with reversible traffic, take the far right lane on leaving the intersection; change lane only after making sure that the other lanes are open to you.
+2421|Rule 72: except in the cases of rules 88 and 166, motor vehicles may not drive on dividing strips, shoulders, pavements and paths.
+2422|Rule 72: road and utility vehicles, and vehicles delivering goods to shops by the pavement when there is no other way, may drive in by the shortest way.
+2423|Rule 73: the driver must keep a distance that guarantees no collision if the vehicle ahead brakes hard, and a safe side gap.
+2424|Rule 74: on a two-lane road outside built-up areas, drivers of vehicles that go no faster than 50 km/h and are longer than 7 metres leave a gap for overtakers to move in.
+2425|Rule 74: this applies to vehicles that cannot go faster than 50 km/h and are longer than 7 metres.
+2426|Rule 75: if an obstacle makes it hard to pass oncoming traffic, the driver who has the obstacle on their side must give way.
+2427|Rule 75: the driver who has the obstacle on their side (A) must give way to oncoming vehicles.
+2428|Rule 76: unless signs and markings say otherwise, refuge islands, posts and parts of road structures are passed on the right.
+2429|Rule 70: movement is strictly within the marked lanes; you may change lane only over broken lines. Crossing a solid line is forbidden.
+2430|Rule 77: the driver must keep within the limit and choose a speed that is safe for the conditions.
+2431|Rule 77: when a danger that can be detected arises, the driver must slow down to a full stop or go safely round the obstacle.
+2432|Rule 78: in built-up areas you may drive at no more than 70 km/h.
+2433|Rule 78: in Nukus and Tashkent, regional and district centres and cities you may drive at no more than 60 km/h.
+2434|Rule 78: 30 km/h within 300 metres before and after signposted schools and preschools.
+2435|Rule 78: in residential zones and adjacent territory you may drive at no more than 20 km/h.
+2436|Rule 79: outside built-up areas 100 km/h for cars and lorries with a total mass up to 3.5 tonnes.
+2437|Rule 79: lorries with a permissible maximum mass up to 3.5 tonnes drive at no more than 100 km/h outside built-up areas.
+2438|Rule 79: 90 km/h for intercity buses and minibuses.
+2439|Rule 79: 80 km/h for other buses, cars with trailers, motorcycles and lorries over 3.5 tonnes.
+2440|Rule 79: 80 km/h for motorcycles and electric motorcycles outside built-up areas.
+2441|Rule 79: 80 km/h outside built-up areas for lorries with a total mass over 3.5 tonnes.
+2442|Rule 79: 70 km/h for lorries with trailers.
+2443|Rule 80: on any road, lorries carrying people in the cargo bed may drive at no more than 60 km/h.
+2444|Rule 80: vehicles carrying a group of children in an organised way may drive at no more than 60 km/h.
+2445|Rule 80: vehicles towing motor vehicles may drive at no more than 50 km/h.
+2446|Rule 80: vehicles carrying dangerous, heavy and oversized loads drive no faster than the speed agreed with the traffic police.
+2447|Rule 81: it is forbidden to hinder other vehicles by driving needlessly slowly.
+2448|Rule 81: hard braking is forbidden unless it is necessary to prevent a road accident.
+2449|Rule 81: it is forbidden to exceed the speed shown on the “Speed limited” identification sign fitted to the vehicle.
+2450|Rule 81: it is forbidden to exceed the maximum speed in the vehicle's technical specification.
+2451|Rule 82: before starting to overtake, the driver switches on the left turn signal.
+2452|Rule 82: the driver must make sure that the lane is free for long enough, that the vehicle behind has not started to overtake, that the one ahead is not signalling left, and that they can return without hindrance.
+2453|Rule 82: before overtaking, the driver must make sure that the vehicle ahead is not signalling to overtake or turn left.
+2454|Rule 83: a vehicle that has signalled left and begun to turn is passed on the right.
+2455|Rule 83: trackless vehicles going the same way may be passed on either side.
+2456|Rule 84: the driver of a vehicle being overtaken must not hinder it by speeding up or by other actions.
+2457|Rule 85: after overtaking, the driver must return to the lane they were in before.
+2458|Rule 86: overtaking is forbidden at controlled junctions, on bridges, at pedestrian crossings, near level crossings, at the end of a climb and in other places.
+2459|Rule 86: overtaking is forbidden on level crossings and within 100 metres before them.
+2460|Rule 86: overtaking is forbidden at uncontrolled junctions when you are not on the main road.
+2461|Rule 86: overtaking vehicles that are themselves overtaking or going round something is forbidden.
+2462|Rule 86: overtaking is forbidden within the zone of signs 3.20 and 3.22.
+2463|Rule 86: overtaking is forbidden at the end of a climb and where the view of the road is limited.
+2464|Rule 86: overtaking on pedestrian crossings is forbidden.
+2465|Rule 86: overtaking is forbidden within the zone of sign 3.20 “No overtaking”.
+2466|Rule 87: the driver of such a vehicle must keep as far right as possible and, if necessary, stop to let the vehicles behind pass.
+2467|Rule 86: overtaking is forbidden on and under bridges, overpasses and flyovers.
+2468|Rule 88: vehicles may stop and park on the right side of the road on the shoulder or, if there is none, at the edge of the carriageway.
+2469|Rule 88: in built-up areas you may stop on the left on roads with one lane each way and no tram tracks in the middle, and on one-way roads.
+2470|Rule 88: goods vehicles with a total mass over 3.5 tonnes may stop on the left of a one-way road only to load or unload.
+2471|Rule 89: vehicles may be placed on the carriageway in one row, parallel to its edge.
+2472|Rule 89: two-wheelers without a sidecar may be placed in two rows.
+2473|Rule 89: only cars, motorcycles, mopeds, scooters, bicycles and personal mobility devices may park at the edge of the pavement, where sign 5.15 is used with one of plates 7.6.x.
+2474|Rule 90: outside built-up areas, long parking for the night or to rest is allowed only in special areas or off the road.
+2475|Rule 91: stopping is forbidden where the distance between the stopped vehicle and a solid lengthwise line, dividing strip or opposite edge is less than 3 metres.
+2476|Rule 91: stopping is forbidden on pedestrian crossings and within 10 metres before them.
+2477|Rule 91: stopping is forbidden at a crossing with a bicycle path and within 10 metres before it.
+2478|Rule 91: stopping is forbidden at intersections of carriageways and within 30 metres of the edge of the crossing carriageway.
+2479|Rule 91: if there is no marking 1.17, stopping is forbidden within 15 metres before and after the sign of a route transport stop.
+2480|Rule 91: the exception is stopping to let passengers in or out if it does not hinder route transport.
+2481|Rule 91: stopping is forbidden at U-turn places and within 30 metres before or after them.
+2482|Rule 91: stopping is forbidden near hilltops with visibility under 100 metres and at dangerous bends.
+2483|Rule 91: stopping is forbidden on bridges, overpasses and flyovers with fewer than three lanes in one direction.
+2484|Rule 91: stopping is forbidden on tram tracks, level crossings, in tunnels and in other places.
+2485|Rule 92: outside built-up areas, parking is forbidden on the carriageway of roads marked with sign 2.1.
+2486|Rule 92: parking is forbidden within 50 metres on both sides of level crossings.
+2487|Rule 92: parking is forbidden within the zone of signs 3.27 — 3.30 or markings 1.4, 1.10; 1.10 forbids only parking, while 1.4 forbids stopping too.
+2488|Rule 91: stopping is forbidden within the zone of sign 3.27 or marking 1.4.
+2489|Rule 92: within marking 1.10 parking is forbidden, but stopping (up to 10 minutes) is allowed.
+2490|Rules 91, 92: within the joint zone of signs 5.15 and 7.17 or marking 1.24, only vehicles driven by persons with disabilities may stop and park.
+2491|Rule 93: when forced to stop where stopping is forbidden, the driver must take every step to move the vehicle to the roadside and have it removed.
+2492|Rule 94: it is forbidden to open vehicle doors if this hinders or endangers other road users.
+2493|Rule 95: the driver may leave the vehicle only after taking steps so that it cannot move by itself or be used in their absence.
+2494|Rule 91: stopping is forbidden on tram tracks and close to them where it hinders trams.
+2495|Rule 96: a turning driver gives way to pedestrians crossing the carriageway of the road being entered and to cyclists and riders of personal mobility devices on a bicycle path.
+2496|Rule 96: a driver turning left or right must give way to pedestrians crossing the carriageway of the road being entered.
+2497|Rule 97: entering a junction is forbidden if a jam would make you stop and block cross traffic.
+2498|Rule 98: a junction with a flashing yellow signal, with lights not working or without a controller counts as uncontrolled.
+2499|Rule 98: vehicles driving on a roundabout have priority over vehicles entering it.
+2500|Rule 98: at a roundabout junction, vehicles driving on the roundabout have priority over those entering it.
+2501|Rule 99: at a permitting signal, the driver of a trackless vehicle turning left or making a U-turn gives way to oncoming traffic going straight on and right.
+2502|Rule 99: A, turning left on green, must give way to B coming straight on from the opposite side.
+2503|Rule 99: a driver making a U-turn must also give way to oncoming vehicles going straight on and right.
+2504|Rule 100: a driver moving in the direction of the extra-section arrow lit together with red must give way to vehicles from other directions.
+2505|Rule 100: a driver moving in the direction of the green arrow of the extra section must give way to vehicles from other directions.
+2506|Rule 101: if the signals let a tram and a trackless vehicle go at the same time, the tram has the right to go first whatever its direction.
+2507|Rule 101: if the traffic light lets a tram and a trackless vehicle go at the same time, the tram has the right to go first whatever its direction.
+2508|Rule 102: a driver who entered the junction on a permitting signal leaves it in the intended direction whatever the lights show (if there are stop lines before the lights inside, they are obeyed).
+2509|Rule 103: when the permitting signal comes on, the driver must give way to vehicles finishing crossing the junction and to pedestrians finishing crossing.
+2510|Rule 103: when the permitting signal comes on, give way to vehicles clearing the junction and to pedestrians finishing crossing.
+2511|Rule 104: a driver on the minor road gives way to vehicles approaching on the main road, whatever their further direction.
+2512|Rule 104: by sign 2.4 “Give way”, A on the minor road must give way to B on the main road.
+2513|Rule 104: B on the minor road must give way to A on the main road even though A is turning left.
+2514|Rules 104, 107: C on the minor road gives way to those on the main road; A, turning left on the main road, gives way to B coming straight on from the opposite side.
+2515|Rule 104: vehicles on the minor road, including trams, give way to those approaching on the main road. The tram's priority applies only over trackless vehicles moving on the same road as the tram.
+2516|Rule 104: at a junction of unequal roads a tram has priority over trackless vehicles moving in the same or the opposite direction, whatever its direction.
+2517|Rule 105: at a junction of equal roads, the driver of a trackless vehicle must give way to vehicles approaching from the right.
+2518|Rule 105: at a junction of equal roads A must give way to B approaching from the right.
+2519|Rule 105: give way to the one approaching from the right: nobody is on C's right, so C goes first; then A (its right is now clear); B is last (A is on its right).
+2520|Rule 105: B is on A's right and nobody is on B's right — A gives way.
+2521|Rule 105: B is approaching from A's right and their paths cross — A gives way.
+2522|Rule 105: at a junction of equal roads a tram has the right to go before trackless vehicles whatever its further direction.
+2523|Rule 105: at a junction of equal roads a tram has the right to go before trackless vehicles, whatever its further direction.
+2524|Rule 106: when the main road changes direction at a junction, drivers on it follow the rule for equal roads among themselves; so do those on the minor road.
+2525|Rule 107: when turning left or making a U-turn from an equal road, the driver must give way to oncoming traffic going straight on or right.
+2526|Rule 107: A, turning left, must give way to B coming straight on from the opposite side.
+2527|Rule 107: A, turning left, must also give way to B turning right from the opposite side.
+2528|Rule 108: if the driver cannot tell the road surface and there are no priority signs, they must assume they are on the minor road.
+2529|Rules 98, 104: with a flashing yellow signal the junction counts as uncontrolled and priority signs are followed — by sign 2.4 A gives way.
+2530|Rule 43: if the traffic light contradicts priority signs, drivers obey the traffic light.
+2531|Rule 105: at a T-junction of equal roads B is approaching from A's right — A gives way.
+2532|Rule 105: B is on A's right — A gives way. Nobody is on B's right (from the east).
+2533|Rule 104: by sign 2.5, A must stop at the stop line and give way to B on the main road — B's path leads into the lane A is turning into.
+2534|Rule 109: a driver approaching an uncontrolled crossing must slow down or stop to let a pedestrian crossing their path pass.
+2535|Rule 109: at an uncontrolled pedestrian crossing the driver must slow down or stop to let a crossing pedestrian pass.
+2536|Rule 110: if a vehicle slows down or stops before a crossing, drivers in the next lane may continue only after making sure there is no pedestrian in front of it.
+2537|Rule 111: at controlled crossings the driver must let a pedestrian finish crossing even when the permitting signal is on.
+2538|Rule 112: entering a crossing is forbidden if a jam beyond it would force the driver to stop on it.
+2539|Rule 113: in every case, including away from crossings, the driver must let blind pedestrians signalling with a white cane pass.
+2540|Rule 114: if passengers get on or off on the carriageway, the driver must give way to pedestrians going to or from the doors of the vehicle at the stop.
+2541|Rule 115: when a vehicle with the “Transport of a group of children” sign and hazard lights on has stopped, an approaching driver must slow down and, if necessary, stop to let the children pass.
+2542|Rule 115¹: route public transport moves in the dedicated lane; other vehicles are forbidden, except emergency and special services.
+2543|Rule 115²: vehicles banned from the lane may enter it only to get into or out of adjacent territory, at a broken line 50 metres away, and must give way to route transport.
+2544|Rule 110: B stopped to let a pedestrian pass; A in the next lane keeps driving without making sure there is no pedestrian in front of it — this is a violation.
+2545|Rule 116: drivers must cross railways only at level crossings, giving way to trains.
+2546|Rule 117: the driver must obey the attendant, lights, signs, markings and position of the gate, and make sure that no train is approaching.
+2547|Rule 118: entering the crossing is forbidden when the gate is closed or has begun to close, whatever the light shows.
+2548|Rule 118: entering the crossing on a prohibiting signal is forbidden whatever the position or presence of a gate.
+2549|Rule 118: entering the crossing is forbidden if the attendant, facing or with their back to you, raises a baton, red light or flag or holds the arms out to the sides.
+2550|Rule 118: entering the crossing is forbidden if a jam beyond it would force the driver to stop on it.
+2551|Rule 118: going round vehicles waiting at a crossing by using the oncoming lane is forbidden.
+2552|Rule 118: vehicles slower than 8 km/h may not cross without the permission of the railway section head.
+2553|Rule 118: agricultural, road-building and other machines not put into transport position may not be taken over a crossing.
+2554|Rule 119: if there is no stop line, sign 2.5 or light, stop at least 5 metres before the gate.
+2555|Rule 119: if there is no gate, stop at least 10 metres before the first rail.
+2556|Rule 120: a driver forced to stop on a level crossing must at once get people out and take steps to clear the crossing.
+2557|Rule 120: if possible, two people are sent 1000 metres along the railway in both directions (if there is one, towards the side with the poorer view).
+2558|Rule 120: one long and three short blasts are the general alarm signal.
+2559|Rule 120: the stop signal is given by circling an arm (with a piece of bright cloth by day, a torch or lamp at night).
+2560|Rule 118: entering the crossing is forbidden if a train within sight is approaching it.
+2561|Rule 121: on motorways pedestrians, domestic animals, carts, bicycles, mopeds, scooters, tractors and vehicles slower than 40 km/h are forbidden.
+2562|Rule 121: vehicles whose speed is below 40 km/h by technical specification or condition may not use a motorway.
+2563|Rule 121: on a motorway lorries may not drive in the far left lane.
+2564|Rule 121: on a motorway stopping is forbidden except in special areas marked with sign 5.15 or 6.11.
+2565|Rule 121: on a motorway it is forbidden to enter technological gaps in the dividing strip and make a U-turn there.
+2566|Rule 121: reversing and driving lessons are forbidden on a motorway.
+2567|Rule 122: at a forced stop the driver marks the vehicle as chapter 8 requires and takes steps to move it to the lane to the right of the line marking the edge of the carriageway.
+2568|Rule 123: in residential zones pedestrians may walk on pavements and on the carriageway; they have priority but must not hinder others without reason.
+2569|Rule 123: residential zones are areas whose entry and exit are marked with signs 5.38 and 5.39.
+2570|Rule 124: in residential zones it is forbidden to teach driving, to park with the engine running, and to park heavy lorries in unmarked places.
+2571|Rule 124: teaching people to drive motor vehicles is forbidden in residential zones.
+2572|Rule 124: lorries over 3.5 tonnes may not park outside specially provided and marked places.
+2573|Rule 126: when leaving a residential zone drivers must give way to other road users.
+2574|Rule 127: the requirements of chapter 20 also apply to residential blocks and yards.
+2575|Rule 128: if there is an obstacle on a slope, the driver of the vehicle going down must give way.
+2576|Rule 129: on a steep descent or mountain pass, a vehicle whose brakes have failed must be steered onto the escape lane marked with sign 5.40.
+2577|Rule 130: on a section marked with sign 1.13 it is forbidden to drive with the gear and clutch disengaged.
+2578|Rule 131: where tram tracks cross the carriageway away from a junction, the tram has priority over trackless vehicles (except at exits from the depot).
+2579|Rule 132: other vehicles may not drive or stop in a lane set aside for route transport.
+2580|Rule 132: if a lane with sign 5.9 is separated by a broken line, vehicles about to turn must move into it.
+2581|Rule 133: in built-up areas drivers must give way to buses and trolleybuses moving off from a stop.
+2582|Rule 133: bus and trolleybus drivers may move off only after making sure that others are giving way.
+2583|Rule 133: route vehicles may not pick up and set down passengers away from stops (fixed-route taxis are an exception).
+2584|Rule 132: in such places you may move into this lane to join the road or to let passengers in or out at the right edge, provided route transport is not hindered.
+2585|Rule 134: in the dark, in insufficient visibility and in tunnels, all motor vehicles must have main beam or dipped headlights on.
+2586|Rule 134: vehicles moving in tunnels must have their lights on whether or not the road is lit.
+2587|Rule 134: trailers and towed motor vehicles must have side lights on.
+2588|Rule 135: dipped headlights are switched on at least 150 metres from an oncoming vehicle.
+2589|Rule 135: if the road is lit, dipped headlights must be used instead of main beam.
+2590|Rule 135: a dazzled driver must switch on hazard lights, slow down without changing lane, and stop.
+2591|Rule 136: a vehicle stopped or parked in the dark on an unlit section or in insufficient visibility must have side lights on.
+2592|Rule 137: fog lights may be used in insufficient visibility alone or with the main lights, in the dark on an unlit road with the main lights, and instead of dipped headlights in the cases of rule 138.
+2593|Rule 138: by day dipped headlights are on in an organised convoy, in buses with passengers, when carrying a group of children or dangerous and large loads, when towing, in heavy rain or snow, and on motorcycles, scooters and mopeds.
+2594|Rule 138: when towing motor vehicles by day, dipped headlights are on in the towing vehicle.
+2595|Rule 138: motorcycles, electric motorcycles, scooters and mopeds must have dipped headlights on by day too.
+2596|Rule 138: buses and route vehicles carrying passengers must have dipped headlights on by day.
+2597|Rule 139: spotlights and searchlights are used outside built-up areas when there is no oncoming traffic; in built-up areas they are allowed only for the vehicles in rules 25 and 28.
+2598|Rule 140: rear fog lights may be used only in insufficient visibility.
+2599|Rule 140: it is forbidden to wire rear fog lights to the brake lights.
+2600|Rule 141: the “Road train” sign is lit while moving, and also when stopping and parking in the dark and in insufficient visibility.
+2601|Rule 135: dipped headlights are used whenever drivers of oncoming vehicles or vehicles going the same way may be dazzled.
+2602|Rule 142: towing with a rigid or flexible coupling is allowed only with a driver at the wheel of the towed vehicle, unless the rigid coupling makes it follow the same track.
+2603|Rule 143: people may not be carried in a bus, trolleybus or cargo bed of a lorry towed with a rigid or flexible coupling.
+2604|Rule 143: when towing by partial loading, people may not be in the cab and cargo bed of the towed vehicle or in the cargo bed of the towing vehicle.
+2605|Rule 144: when towing with a flexible coupling, the distance must be 4 — 6 metres.
+2606|Rule 144: when towing with a rigid coupling, the distance must be no more than 4 metres.
+2607|Rule 145: towing vehicles whose steering does not work is forbidden (except by partial loading).
+2608|Rule 145: towing is forbidden if the total length with the coupling is over 20 metres.
+2609|Rule 145: towing is forbidden if a vehicle whose service brake does not work weighs more than half the actual mass of the towing vehicle; if less, only with a rigid coupling or partial loading.
+2610|Rule 145: towing with a flexible coupling is forbidden when the road is icy or slippery.
+2611|Rule 145: towing two or more vehicles is forbidden.
+2612|Rule 145: towing with two-wheeled motorcycles, electric motorcycles, mopeds, scooters and the like, and towing them, is forbidden.
+2613|Rules 80, 50, 142: the towing vehicle goes no faster than 50 km/h, hazard lights are on in the towed vehicle, and there is a driver at its wheel.
+2614|Rule 146: initial training must take place on closed grounds or driving ranges.
+2615|Rule 147: training on roads is allowed only in the presence of a driving instructor, for a learner with initial skills.
+2616|Rule 148: the instructor must have a document giving the right to teach and a licence of the category concerned.
+2617|Rule 149: for categories “B” and “C” — 18 years.
+2618|Rule 149: for category “A” — 16 years.
+2619|Rule 149: for categories “D” and “DE” and for trams and trolleybuses — 21 years.
+2620|Rule 149: for categories “BE” and “CE” — 19 years.
+2621|Rule 150: a training vehicle is fitted with the “Driving training vehicle” sign, extra clutch and brake pedals for the instructor, a rear-view mirror and a GPS device.
+2622|Rule 151: training routes are agreed with the traffic police under rule 183; training on other roads is forbidden.
+2623|Rule 152: people are carried in a cargo bed by a driver who has category “C” and has driven in that category for at least 3 years.
+2624|Rule 152: if there are more than 8 people, the driver must also have category “D”.
+2625|Rule 153: the sides of the cargo bed must be at least 1.3 metres high and the seats fixed 0.3 — 0.5 metres above its floor.
+2626|Rule 153: the sides of a lorry's cargo bed meant for carrying people must be no lower than 1.3 metres.
+2627|Rule 154: in such a cargo bed there may be only people going to collect the load or accompanying it, on seats below the level of the sides.
+2628|Rule 156: during organised transport of a group of children there must be an adult escort (escorts) in the bus.
+2629|Rule 156: the “Transport of a group of children” sign is fitted to the front and rear of such buses.
+2630|Rule 158: the driver must move off after closing the doors and not open them until the vehicle has fully stopped.
+2631|Rule 159: carrying children in the cargo bed of a lorry is forbidden.
+2632|Rule 159: children under 12 may not be carried on the back seat of a motorcycle, moped or scooter, or in the front seat without a special device.
+2633|Rule 159: children under 12 may not be carried in the front seat of a vehicle without a special child restraint.
+2634|Rule 159: people may not be carried on tractors and self-propelled machines or in the beds of goods trailers, cargo motorcycles and mopeds.
+2635|Rule 159: carrying more people than the technical specification allows is forbidden.
+2636|Rule 160: the mass of the load and the axle load must not exceed the amounts set by law and the manufacturer.
+2637|Rule 161: the driver must make sure that the load is correctly placed and secured and watch its condition while driving.
+2638|Rule 162: a load on a car's roof rack must be no higher than 1 metre and stick out no more than 0.5 metres beyond the car.
+2639|Rule 162: a load on a roof rack must stick out no more than 0.5 metres beyond the car.
+2640|Rule 162: loose loads are carried no higher than the sides, with the surface fully covered by a tarpaulin firmly fastened to the sides.
+2641|Rule 162: if the load is not placed as required, the driver must correct it or, if impossible, stop driving any further.
+2642|Rule 163: a load that sticks out more than 1 metre at the front or rear or more than 0.4 metres at the side is marked with the “Oversized load” sign.
+2643|Rule 163: in the dark and in poor visibility the front of the load is marked with a white and the rear with a red light or reflector.
+2644|Rule 164: journeys of vehicles wider than 2.55 metres (2.6 for refrigerated bodies), higher than 4 metres, or longer than 12 metres for a single vehicle and 20 metres for a road train are agreed with the traffic police.
+2645|Rule 164: journeys of vehicles higher than 4 metres above the road must be agreed with the traffic police.
+2646|Rule 164: journeys are agreed with the traffic police if the length is over 12 metres for a single motor vehicle or 20 metres for a road train.
+2647|Rule 164: it is forbidden to fit goods racks to the roofs of buses and minibuses and to carry loads in places not meant for them.
+2648|Rule 165: riding a bicycle or personal mobility device, driving a cart or herding animals on the road is allowed from the age of 14.
+2649|Rule 165: riding mopeds, scooters and light powered two-wheelers is allowed from the age of 16.
+2650|Rule 165: driving a cart and leading riding or pack animals is allowed from the age of 14.
+2651|Rule 166: bicycles, mopeds and carts move in the far right lane, as far right as possible, in single file.
+2652|Rule 166: moving along the shoulder is also allowed if pedestrians are not hindered.
+2653|Rule 167: a bicycle has a white reflector or light in front, a red one behind and orange or red ones on the sides.
+2654|Rule 167: a red reflector or light must be fitted to the rear of a bicycle.
+2655|Rule 167: where there is no bicycle path, cyclists on the carriageway in the dark must wear a reflective vest or clothing with reflective elements.
+2656|Rule 167: bicycles and personal mobility devices must have a sound signal device and a working brake system.
+2657|Rule 168: cyclists may not ride without holding the handlebars or with one hand (except to signal a manoeuvre), carry people and so on.
+2658|Rule 168: people may not be carried on a bicycle, except a child under 7 in an extra seat with secure footrests.
+2659|Rule 168: carrying loads that stick out more than 0.5 metres in length or width or hinder control is forbidden.
+2660|Rule 168: riding on the carriageway where there is a bicycle path is forbidden.
+2661|Rule 168: cyclists may not turn left or make a U-turn on roads with trams or with more than one lane in that direction.
+2662|Rule 168: riding a bicycle across the carriageway, including at a pedestrian crossing, is forbidden (except on bicycle paths).
+2663|Rule 169: at an uncontrolled intersection of a bicycle path and a road away from a junction, bicycles and personal mobility devices give way to vehicles on the road.
+2664|Rule 169: where a bicycle path and a footpath (pavement) cross, bicycles and personal mobility devices must give way to pedestrians.
+2665|Rule 170: in the dark a cart has a white light or two reflectors in front and a red light or two reflectors behind.
+2666|Rule 170: a cart driver leaving adjacent territory or a minor road where visibility is limited must not let go of the animals' reins.
+2667|Rule 171: animals are driven mainly in daylight, and herders keep them on the shoulder where possible.
+2668|Rule 173: it is forbidden to leave animals unattended on the road, drive them across a railway in the dark, drive them along well-surfaced roads or graze them on green areas.
+2669|Rule 173: driving a herd across in the dark and in insufficient visibility is forbidden even in permitted places.
+2670|Rule 175: the number must be at least 300 mm high and 120 mm wide, with lines at least 30 mm thick.
+2671|Rule 176: “Road train” — three orange lamps in a row on the front of the cab roof or an illuminated yellow triangle with sides of 250 mm.
+2672|Rule 176: “Studded tyres” — a white equilateral triangle pointing up with a red border and a black letter “T” inside.
+2673|Rule 176: “Deaf driver” — three black dots in a yellow circle 160 mm in diameter.
+2674|Rule 176: “Motor vehicle for driving training” — a white triangle with a red border and a black letter “O'” inside.
+2675|Rule 176: the “Speed limited” sign (a reduced image of sign 3.24) is fitted on the left of the rear of the body.
+2676|Rule 176: the “Novice driver” sign is fitted to the rear of vehicles whose drivers have less than 2 years' experience.
+2677|Rule 176: the “Long vehicle” sign is fitted to vehicles over 20 metres long with or without a load and to road trains with two or more trailers.
+2678|Rule 176: the “Doctor”, “Person with a disability” and “Novice driver” signs are fitted if the driver wishes.
+2679|Rule 176: “Oversized load” — a reflective 400x400 mm square with red and white diagonal stripes 50 mm wide.
+2680|Rule 177: at least two flags or signs of 200x200 mm with red and white diagonal stripes are put on a flexible coupling.
+2681|Rule 179: a vehicle may not be used if its condition does not meet Annex 3, if it has not passed the state technical inspection, if it was refitted without a permit, and in other cases.
+2682|Rule 179: vehicles with a flashing beacon and (or) special siren fitted without traffic police permission may not be used.
+2683|Rule 180: tracked tractors and other self-propelled machines may not be sent onto roads with an asphalt or cement-concrete surface.
+2684|Annex 3, item 7.4: a vehicle may not be used if its front and side windows let through less than 70 percent of light (except the sunroof and windows tinted under a permit).
+2685|Annex 3, item 5.1: 1.6 mm for categories M1, N1, O1, O2; 1.0 mm for N2, N3, O3, O4; 2.0 mm for M2, M3; 0.8 mm for motorcycles and mopeds.
+2686|Annex 3, item 5.1: 2.0 mm for vehicles of categories M2, M3.
+2687|Annex 3, item 5.1: 0.8 mm for motorcycles, mopeds, scooters and light powered two-wheelers.
+2688|Annex 3, item 5.1: 1.0 mm for categories N2, N3, O3, O4.
+2689|Annex 3, item 2.1: total play must not exceed 10° for M1, 20° for M2, M3, N1 and 25° for N2, N3.
+2690|Annex 3, item 2.1: total steering play for categories N2, N3 must not exceed 25°.
+2691|Annex 3, item 1.6: the parking brake must hold cars and buses on a slope of at least 25%, and lorries and road trains on at least 31%.
+2692|Annex 3, item 1.6: a slope of at least 31% for lorries and road trains.
+2693|Annex 3, item 7.2: a vehicle may not be used if the horn does not work.
+2694|Annex 3, item 3.6: fog lights of any colour other than white or yellow may not be fitted at the front.
+2695|Annex 3, item 3.6: reversing lights of any colour other than white or yellow are forbidden at the rear.
+2696|Annex 3, item 7.10: vehicles of categories M1, N1, N2, N3, minibuses and wheeled tractors carry a first-aid kit, fire extinguisher, warning triangle and reflective vest.
+2697|Annex 3, item 7.10: categories M2, M3 carry a hammer, first-aid kit, 2 fire extinguishers and a warning triangle.
+2698|Annex 3, item 5.5: tyres of different size, construction and tread pattern may not be fitted on one axle.
+2699|Annex 3, item 7.13: a vehicle may not be used without the seat belts and head restraints provided in its design.
+2700|Annex 3: a minibus is a class V motor vehicle with up to 16 passenger seats besides the driver's.
+2701|Annex 3, item 4.1: a vehicle may not be used if the windscreen wipers do not work as required.
+2702|First aid basics: before helping, make the scene safe (rules 13, 51 require this too), then assess the injured.
+2703|103 — ambulance, 101 — fire service, 102 — police, 104 — gas service.
+2704|102 — police, 101 — fire service, 103 — ambulance, 104 — gas service.
+2705|101 — fire service.
+2706|First aid basics: to check consciousness, speak loudly to the injured person and gently shake the shoulder.
+2707|First aid basics: breathing is checked for up to 10 seconds by “look, listen, feel”.
+2708|First aid basics: the recovery position keeps the airway open and stops vomit from getting into it.
+2709|International resuscitation guidelines: in adults 30 compressions and 2 rescue breaths alternate.
+2710|International resuscitation guidelines: in adults the chest is pressed to a depth of 5 — 6 cm.
+2711|International resuscitation guidelines: compressions are given at 100 — 120 a minute.
+2712|First aid basics: the palms are placed on the centre of the chest — the lower half of the breastbone.
+2713|First aid basics: resuscitation continues until the ambulance arrives, the person breathes normally or the helper is completely exhausted.
+2714|First aid basics: for external bleeding, first press directly on the wound or apply a pressure bandage.
+2715|In arterial bleeding bright red blood spurts out fast; venous blood is dark red and flows steadily.
+2716|First aid basics: the tourniquet goes above the wound with cloth under it, and the time it was applied is written down.
+2717|First aid basics: the time the tourniquet was applied must be written down and the tourniquet must stay visible — this matters to doctors.
+2718|First aid basics: tilt the head forward and pinch the soft part of the nose; tilting it back makes blood run into the throat.
+2719|First aid basics: a broken limb is immobilised, and the splint must cover the joints on both sides of the fracture.
+2720|First aid basics: in an open fracture the protruding bone is not put back; stop the bleeding, apply a clean dressing and immobilise the limb.
+2721|First aid basics: if a spinal injury is suspected, the person is not moved (except in immediate danger such as fire or explosion), and the head and neck are kept still.
+2722|First aid basics: it is better not to move an injured person unless there is immediate danger; if there is a risk of fire or explosion or resuscitation is needed, get them out at once.
+2723|First aid basics: a burn is cooled at once under cool running water for 15 — 20 minutes; oil and ice are not used.
+2724|First aid basics: blisters are not burst — they protect against infection.
+2725|First aid basics: clothing stuck to the skin is not torn off but cut round.
+2726|First aid basics: a helmet is removed only when necessary (airway, resuscitation), keeping the head and neck still.
+2727|First aid basics: first make yourself safe, then cut the power or separate the person with a dry non-conducting object.
+2728|First aid basics: in shock the person is laid down, kept warm and calmed, and an ambulance is called.
+2729|First aid basics: an unconscious person is given nothing to drink — it gets into the airway and causes choking.
+2730|First aid basics: an eye with a chemical in it is rinsed for a long time with plenty of clean water, and a doctor is seen.
+2731|First aid basics: 5 back blows and 5 abdominal thrusts are repeated in turn.
+2732|First aid basics: a sterile pad is put on the wound and bandaged firmly without cutting off circulation; cotton wool is not put directly on the wound.

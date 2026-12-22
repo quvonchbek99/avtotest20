@@ -1,0 +1,110 @@
+2733|1.11.1 — “Dangerous bend (right)”. Signs 1.11.1 (right) and 1.11.2 (left) mark a bend with a small radius or limited visibility.
+2734|1.11.2 — “Dangerous bend (left)”. Signs 1.11.1 (right) and 1.11.2 (left) mark a bend with a small radius or limited visibility.
+2735|1.12.1 — “Dangerous bends (first bend to the right)”. Signs 1.12.1 (first bend to the right) and 1.12.2 (first bend to the left) mark a section of road with dangerous bends.
+2736|1.12.2 — “Dangerous bends (first bend to the left)”. Signs 1.12.1 (first bend to the right) and 1.12.2 (first bend to the left) mark a section of road with dangerous bends.
+2737|1.18.1 — “Road narrows (both sides)”. 1.18.1 — narrows on both sides; 1.18.2 — narrows on the right; 1.18.3 — narrows on the left.
+2738|1.18.2 — “Road narrows (on the right)”. 1.18.1 — narrows on both sides; 1.18.2 — narrows on the right; 1.18.3 — narrows on the left.
+2739|1.18.3 — “Road narrows (on the left)”. 1.18.1 — narrows on both sides; 1.18.2 — narrows on the right; 1.18.3 — narrows on the left.
+2740|1.33 — “Box junction area”. Announces a junction marked with horizontal marking 1.30. If a jam ahead would force you to stop and block vehicles on the crossing road, you may not enter the junction; a driver who has already passed the stop line or sign 5.33 may not enter the intersection of the carriageways.
+2741|1.35 — “Area where pedestrians may walk on the shoulder”. Warning signs 1.1, 1.2, 1.5 — 1.32 are placed 50 — 100 metres before the dangerous place in built-up areas and 150 — 300 metres before it outside them. If necessary they may be placed at another distance shown on plate 7.1.1.
+2742|2.3.2 — “Minor road joins (from the right)”. 2.3.2 — joins from the right, 2.3.3 — joins from the left. Signs 2.3.1 — 2.3.3 are placed 50 — 100 metres before the intersection in built-up areas and 150 — 300 metres before it outside them.
+2743|2.3.3 — “Minor road joins (from the left)”. 2.3.2 — joins from the right, 2.3.3 — joins from the left. Signs 2.3.1 — 2.3.3 are placed 50 — 100 metres before the intersection in built-up areas and 150 — 300 metres before it outside them.
+2744|2.5 — “No passing without stopping”. It is forbidden to pass without stopping at the stop line or, if there is none, at the edge of the carriageway being crossed. The driver must give way to vehicles on the road being crossed or, where plate 7.13 is present, on the main road.
+2745|3.4 — “No lorries”. Forbidden to lorries and vehicle combinations with a permissible maximum mass over 3.5 tonnes (if no mass is shown on the sign) or over the mass shown on the sign, and to tractors and self-propelled machines.
+2746|3.27 — “No stopping”. Stopping and parking are forbidden (except vehicles assigned to an officer on duty that have a blue or red, or blue and red, flashing beacon and are marked with special colour schemes and lettering).
+2747|3.28 — “No parking”. Parking is forbidden (except vehicles assigned to an officer on duty that have a blue or red, or blue and red, flashing beacon and are marked with special colour schemes and lettering).
+2748|3.30 — “No parking on even days of the month”. (except vehicles assigned to an officer on duty that have a blue or red, or blue and red, flashing beacon and are marked with special colour schemes and lettering). When signs 3.29 and 3.30 are used together on opposite sides of the carriageway, parking is allowed on both sides from 19:00 to 21:00 (changeover time).
+2749|3.35 — “In the ecological zone, motor vehicles of the “medium” and “harmful” ecological categories are forbidden”. Sign 3.35 is placed 150 — 300 metres before the entrance to the ecological zone. Signs 3.1 — 3.3, 3.18.1, 3.18.2, 3.19, 3.27 do not apply to route vehicles; signs 3.2 — 3.8 do not apply to vehicles serving enterprises within the signs' zone, or to vehicles that serve or belong to people living or working there. In these cases vehicles must enter and leave the place at the nearest junction.
+2750|4.1.6 — “Right or left”. Movement is allowed only in the directions of the arrows. Signs that allow a left turn also allow a U-turn. (Signs 4.1.1 — 4.1.6 may be used with arrows shaped to match the directions required at a given intersection).
+2751|4.4 — “Cars only”. Allowed for cars, buses, motorcycles, mopeds, scooters, light powered two-wheelers, route vehicles and lorries with a permissible maximum mass up to 3.5 tonnes.
+2752|4.9.1 — “Direction for vehicles carrying dangerous goods (straight ahead)”. Vehicles with the “Dangerous load” sign may move in the directions shown: 4.9.1 — straight ahead, 4.9.2 — left, 4.9.3 — right.
+2753|4.9.2 — “Direction for vehicles carrying dangerous goods (left)”. Vehicles with the “Dangerous load” sign may move in the directions shown: 4.9.1 — straight ahead, 4.9.2 — left, 4.9.3 — right.
+2754|4.9.3 — “Direction for vehicles carrying dangerous goods (right)”. Vehicles with the “Dangerous load” sign may move in the directions shown: 4.9.1 — straight ahead, 4.9.2 — left, 4.9.3 — right.
+2755|5.8.2 — “Direction for the lane”. The direction allowed from the lane. Other directions are forbidden. Signs 5.8.1 and 5.8.2 that allow a left turn from the far left lane also allow a U-turn from that lane. Leaving the junction
+2756|5.8.3 — “Start of lane”. The start of a deceleration lane or an extra uphill lane. If the sign also shows sign 4.7 “Minimum speed”, a driver whose vehicle cannot reach the speed shown must move from the main lane into the extra lane.
+2757|5.8.7 — “Direction of traffic by lane”. If sign 5.8.7 shows a sign banning a type of vehicle, that type may not use the lane concerned. Signs 5.8.7 and 5.8.8 may also be used on roads with four or more lanes, according to the number of directions. Signs 5.8.7, 5.8.8 with changing pictures may be used to organise reversible traffic.
+2758|5.8.8 — “Direction of traffic by lane”. If sign 5.8.7 shows a sign banning a type of vehicle, that type may not use the lane concerned. Signs 5.8.7 and 5.8.8 may also be used on roads with four or more lanes, according to the number of directions. Signs 5.8.7, 5.8.8 with changing pictures may be used to organise reversible traffic.
+2759|5.9 — “Lane for route vehicles”. A lane for route vehicles moving in the same direction as the traffic flow. The sign applies to the lane above which it is placed. A sign on the right of the road applies to the right lane.
+2760|5.18 — “Recommended speed”. Shows the recommended speed on this section of road. The sign applies up to the nearest junction. When sign 5.18 is used with a warning sign, its zone is set by the length of the dangerous section. It must be placed on streets and roads that have sign 5.48.
+2761|5.20.1 — “Advance direction sign”. Shows the direction to the built-up areas and other places named. It may carry sign 5.29.1 and symbols for a motorway, airport and others. Sign 5.20.1 may also carry other signs informing about traffic arrangements. The lower part of sign 5.20.1 shows the distance from the sign to the junction. Sign 5.20.1 is also used to show the way round road sections with one of prohibitory signs 3.11 — 3.15.
+2762|5.20.2 — “Advance direction sign”. Shows the direction to the built-up areas and other places named. It may carry sign 5.29.1 and symbols for a motorway, airport and others. Sign 5.20.1 may also carry other signs informing about traffic arrangements. The lower part of sign 5.20.1 shows the distance from the sign to the junction. Sign 5.20.1 is also used to show the way round road sections with one of prohibitory signs 3.11 — 3.15.
+2763|5.29.1 — “Road number (number given to the road)”. 5.29.1 — the number given to the road, 5.29.2 — the road number and direction.
+2764|5.29.2 — “Road number (road number and direction)”. 5.29.1 — the number given to the road, 5.29.2 — the road number and direction.
+2765|5.41 — “Photo and video recording”. Shows that electronic devices monitor drivers' compliance with the Rules. The sign is placed where compliance is monitored by fixed electronic devices.
+2766|5.42 — “Right turn on red”. If sign 5.42 is fitted to the right of the red signal of a traffic light, drivers may turn right while the prohibiting signal is on, taking every safety measure. They must give way to pedestrians and other vehicles moving in their direction and crossing the street they are turning into.
+2767|5.43 — “Radar”. Shows that radars monitor drivers' compliance with the speed limit. This sign is placed no less than 250 metres and no more than 500 metres before places where fixed radars monitor speed.
+2768|5.47.2 — “Tourist information centre”. Outside built-up areas, green or blue on signs 5.20.1, 5.20.2, 5.21.1 and 5.21.2 means that the place or site named is reached by a motorway or another road. White means that the site named is in this built-up area.
+2769|7.2.2 — “Zone of effect”. 7.2.2 — shows the zone in which prohibitory signs 3.27 — 3.30 apply. 7.2.3 — shows the end of the zone of prohibitory signs 3.27 — 3.30. 7.2.4 — tells drivers that they are within the zone of signs 3.27 — 3.30.
+2770|7.2.3 — “Zone of effect”. 7.2.2 — shows the zone in which prohibitory signs 3.27 — 3.30 apply. 7.2.3 — shows the end of the zone of prohibitory signs 3.27 — 3.30. 7.2.4 — tells drivers that they are within the zone of signs 3.27 — 3.30.
+2771|7.2.4 — “Zone of effect (tells drivers they are within the zone)”. 7.2.2 — shows the zone in which prohibitory signs 3.27 — 3.30 apply. 7.2.3 — shows the end of the zone of prohibitory signs 3.27 — 3.30. 7.2.4 — tells drivers that they are within the zone of signs 3.27 — 3.30.
+2772|7.2.5 — “Zone of effect”. 7.2.2 — shows the zone in which prohibitory signs 3.27 — 3.30 apply. 7.2.3 — shows the end of the zone of prohibitory signs 3.27 — 3.30. 7.2.4 — tells drivers that they are within the zone of signs 3.27 — 3.30.
+2773|7.2.6 — “Zone of effect (square, building front)”. 7.2.2 — shows the zone in which prohibitory signs 3.27 — 3.30 apply. 7.2.3 — shows the end of the zone of prohibitory signs 3.27 — 3.30. 7.2.4 — tells drivers that they are within the zone of signs 3.27 — 3.30.
+2774|7.4.1 — “Type of vehicle”. Shows the types of vehicle to which the sign applies. With plate 7.4.1 the sign applies to goods vehicles, including those with trailers, over 3.5 tonnes total mass; with 7.4.3 to cars; with 7.4.9 to electric vehicles; with 7.4.10 to taxis, and also to goods vehicles up to 3.5 tonnes total mass.
+2775|7.4.2 — “Type of vehicle”. Shows the types of vehicle to which the sign applies. With plate 7.4.1 the sign applies to goods vehicles, including those with trailers, over 3.5 tonnes total mass; with 7.4.3 to cars; with 7.4.9 to electric vehicles; with 7.4.10 to taxis, and also to goods vehicles up to 3.5 tonnes total mass.
+2776|7.4.3 — “Type of vehicle”. Shows the types of vehicle to which the sign applies. With plate 7.4.1 the sign applies to goods vehicles, including those with trailers, over 3.5 tonnes total mass; with 7.4.3 to cars; with 7.4.9 to electric vehicles; with 7.4.10 to taxis, and also to goods vehicles up to 3.5 tonnes total mass.
+2777|7.4.4 — “Type of vehicle”. Shows the types of vehicle to which the sign applies. With plate 7.4.1 the sign applies to goods vehicles, including those with trailers, over 3.5 tonnes total mass; with 7.4.3 to cars; with 7.4.9 to electric vehicles; with 7.4.10 to taxis, and also to goods vehicles up to 3.5 tonnes total mass.
+2778|7.4.5 — “Type of vehicle”. Shows the types of vehicle to which the sign applies. With plate 7.4.1 the sign applies to goods vehicles, including those with trailers, over 3.5 tonnes total mass; with 7.4.3 to cars; with 7.4.9 to electric vehicles; with 7.4.10 to taxis, and also to goods vehicles up to 3.5 tonnes total mass.
+2779|7.4.6 — “Type of vehicle”. Shows the types of vehicle to which the sign applies. With plate 7.4.1 the sign applies to goods vehicles, including those with trailers, over 3.5 tonnes total mass; with 7.4.3 to cars; with 7.4.9 to electric vehicles; with 7.4.10 to taxis, and also to goods vehicles up to 3.5 tonnes total mass.
+2780|7.4.7 — “Type of vehicle”. Shows the types of vehicle to which the sign applies. With plate 7.4.1 the sign applies to goods vehicles, including those with trailers, over 3.5 tonnes total mass; with 7.4.3 to cars; with 7.4.9 to electric vehicles; with 7.4.10 to taxis, and also to goods vehicles up to 3.5 tonnes total mass.
+2781|7.4.8 — “Type of vehicle”. Shows the types of vehicle to which the sign applies. With plate 7.4.1 the sign applies to goods vehicles, including those with trailers, over 3.5 tonnes total mass; with 7.4.3 to cars; with 7.4.9 to electric vehicles; with 7.4.10 to taxis, and also to goods vehicles up to 3.5 tonnes total mass.
+2782|7.4.9 — “Type of vehicle”. Shows the types of vehicle to which the sign applies. With plate 7.4.1 the sign applies to goods vehicles, including those with trailers, over 3.5 tonnes total mass; with 7.4.3 to cars; with 7.4.9 to electric vehicles; with 7.4.10 to taxis, and also to goods vehicles up to 3.5 tonnes total mass.
+2783|7.4.10 — “Type of vehicle”. Shows the types of vehicle to which the sign applies. With plate 7.4.1 the sign applies to goods vehicles, including those with trailers, over 3.5 tonnes total mass; with 7.4.3 to cars; with 7.4.9 to electric vehicles; with 7.4.10 to taxis, and also to goods vehicles up to 3.5 tonnes total mass.
+2784|7.6.1 — “Way of parking the vehicle”. 7.6.1 shows how vehicles of all types are placed for parking on the carriageway by the pavement; 7.6.2 — 7.6.9 show how cars, motorcycles, mopeds, scooters and light powered two-wheelers are placed at a parking place by the pavement.
+2785|7.6.2 — “Way of parking the vehicle”. 7.6.1 shows how vehicles of all types are placed for parking on the carriageway by the pavement; 7.6.2 — 7.6.9 show how cars, motorcycles, mopeds, scooters and light powered two-wheelers are placed at a parking place by the pavement.
+2786|7.6.3 — “Way of parking the vehicle”. 7.6.1 shows how vehicles of all types are placed for parking on the carriageway by the pavement; 7.6.2 — 7.6.9 show how cars, motorcycles, mopeds, scooters and light powered two-wheelers are placed at a parking place by the pavement.
+2787|7.6.4 — “Way of parking the vehicle”. 7.6.1 shows how vehicles of all types are placed for parking on the carriageway by the pavement; 7.6.2 — 7.6.9 show how cars, motorcycles, mopeds, scooters and light powered two-wheelers are placed at a parking place by the pavement.
+2788|7.6.5 — “Way of parking the vehicle”. 7.6.1 shows how vehicles of all types are placed for parking on the carriageway by the pavement; 7.6.2 — 7.6.9 show how cars, motorcycles, mopeds, scooters and light powered two-wheelers are placed at a parking place by the pavement.
+2789|7.6.6 — “Way of parking the vehicle”. 7.6.1 shows how vehicles of all types are placed for parking on the carriageway by the pavement; 7.6.2 — 7.6.9 show how cars, motorcycles, mopeds, scooters and light powered two-wheelers are placed at a parking place by the pavement.
+2790|7.6.7 — “Way of parking the vehicle”. 7.6.1 shows how vehicles of all types are placed for parking on the carriageway by the pavement; 7.6.2 — 7.6.9 show how cars, motorcycles, mopeds, scooters and light powered two-wheelers are placed at a parking place by the pavement.
+2791|7.6.8 — “Way of parking the vehicle”. 7.6.1 shows how vehicles of all types are placed for parking on the carriageway by the pavement; 7.6.2 — 7.6.9 show how cars, motorcycles, mopeds, scooters and light powered two-wheelers are placed at a parking place by the pavement.
+2792|7.6.9 — “Way of parking the vehicle”. 7.6.1 shows how vehicles of all types are placed for parking on the carriageway by the pavement; 7.6.2 — 7.6.9 show how cars, motorcycles, mopeds, scooters and light powered two-wheelers are placed at a parking place by the pavement.
+2793|7.19 — “Photo and video recording”. Shows that special automated photo and video devices record the actions of road users. Used with warning, priority, prohibitory, mandatory and information signs.
+2794|Line 1.1: separates opposite traffic flows; marks lane borders in dangerous places and the border of a cyclists' lane; marks the border of a part of the road that may not be entered; marks the borders of parking places and the edge of the carriageway on roads that are not motorways;
+2795|Line 1.2: marks the edge of the carriageway on motorways.
+2796|Line 1.3: separates opposite traffic flows on roads with four or more lanes;
+2797|Line 1.4: marks a place where stopping is forbidden. Used alone or with sign 3.27 “No stopping” and drawn at the edge of the carriageway or along the top of the kerb (except vehicles assigned to an officer on duty that have a blue or red, or blue and red, flashing beacon and are marked with special colour schemes and lettering).
+2798|Line 1.5: separates opposite traffic flows on roads with two or three lanes; marks lane borders where two or more lanes go the same way, and the border between a traffic lane and a bicycle lane in the same direction;
+2799|Line 1.6: warns that line 1.1 or 1.11 separating flows in opposite directions or the same direction is ahead;
+2800|Line 1.7: marks traffic lanes within a junction;
+2801|Line 1.8: marks the border between an acceleration or deceleration lane and the main lane of the carriageway (at junctions, grade-separated crossings, bus stops and so on);
+2802|Line 1.9: marks the borders of lanes with reversible traffic; separates opposite flows on roads with reversible traffic (when the reversible light is off);
+2803|Line 1.10: marks a place where parking is forbidden; used alone or with sign 3.28 and drawn at the edge of the carriageway or along the top of the kerb (except vehicles assigned to an officer on duty that have a blue or red, or blue and red, flashing beacon and are marked with special colour schemes and lettering).
+2804|Line 1.11: separates flows in the same or opposite directions on sections where changing lane is allowed from one side only; at U-turn places, entrances to parking areas and the like it shows that movement is allowed in one direction only;
+2805|Line 1.12: shows where the driver must stop at sign 2.5 or at a prohibiting signal of the traffic light (controller);
+2806|Line 1.13: shows where the driver should stop when necessary to give way to vehicles on the crossing road;
+2807|Line 1.14.1: marks a pedestrian crossing.
+2808|Line 1.14.2: marks a pedestrian crossing;
+2809|Line 1.14.4: white-and-red marking for a pedestrian crossing near schools and preschools;
+2810|Line 1.15: marks the place where a bicycle path crosses the road;
+2811|Line 1.16.1: marks guiding islands where traffic flows split or merge;
+2812|Line 1.17: marks stops of route vehicles and taxi ranks;
+2813|Line 1.18: shows the directions allowed from each lane at a junction. Used alone or with signs 5.8.1, 5.8.2; a marking with a dead-end image shows that turning into the nearest side carriageway is forbidden; an arrow that allows a left turn from the far left lane also allows a U-turn from it;
+2814|Line 1.19: warns that the carriageway is about to narrow (fewer lanes in this direction) or that line 1.1 or 1.11 separating opposite flows is ahead. In the first case it may be used with signs 1.18.1 — 1.18.3;
+2815|Line 1.20: warns the driver that line 1.13 is ahead;
+2816|Line 1.21: used with sign 2.5, warns the driver that line 1.12 is ahead;
+2817|Line 1.22: shows the number of the road (route);
+2818|Line 1.23: marks a lane for route vehicles only.
+2819|Line 1.24: a parking place for vehicles of persons with disabilities;
+2820|Line 1.25: marks a footpath or the pedestrian side of a path shared by pedestrians and cyclists;
+2821|Line 1.26: marks a bicycle path or a lane for bicycles;
+2822|Line 1.27: marking that repeats warning signs;
+2823|Line 1.28: marking that repeats prohibitory signs;
+2824|Line 1.29: marks an artificial bump;
+2825|Line 1.30: drawn near schools because pupils may run onto the carriageway;
+2826|Line 1.31: “Rumble strips” of thermoplastic may be used outside built-up areas at dangerous bends with fast traffic, and on the approach to pedestrian crossings in built-up areas, to keep drivers alert;
+2827|Line 1.32: announces a box junction area. If a jam ahead would force you to stop and block vehicles on the crossing road, you may not enter the junction; a driver who has already passed the stop line or sign 5.33 may not enter the intersection of the carriageways;
+2828|Line 2.1: marks vertical elements of road structures that endanger moving vehicles (bridges, overpasses and flyovers, pillars and so on);
+2829|Line 2.2: marks the lower edge of tunnels, bridges, overpasses and flyovers;
+2830|Line 2.3: marks round posts on dividing strips or refuge islands;
+2831|Line 2.4: marks guide posts, concrete or reinforced concrete posts, barrier supports and so on;
+2832|Line 2.5: marks the side surfaces of road barriers at small-radius bends, steep descents and other dangerous places;
+2833|Line 2.6: marks the side surfaces of barriers in other places;
+2834|Line 2.7: marks kerbs in dangerous places and raised refuge islands.
+2835|Rule 176: Warning triangle (identification sign).
+2836|Rule 176: “Vehicle for driving training” (identification sign).
+2837|Rule 34: Controls only pedestrian movement.
+2838|Rule 34: Controls cyclists and personal mobility devices.
+2839|Rule 35: Controls movement in reversible lanes.
+2840|Rule 36: Controls trams and route transport in a dedicated lane.
+2841|Rule 37: Controls traffic at a level crossing.
+2842|Rule 30: Traffic light with an extra section: gives separate permission in the direction of the arrow.

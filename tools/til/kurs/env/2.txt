@@ -1,0 +1,954 @@
+1246|Only to vehicles
+1247|To pedestrians and vehicles moving on the road
+1248|To nobody, if the indicator is on
+1249|Only to oncoming vehicles
+1250|To pedestrians and cyclists crossing its path
+1251|Only to vehicles coming from behind
+1252|To nobody
+1253|Only to lorries
+1254|To vehicles going the same way without changing direction
+1255|Only to vehicles on the left
+1256|To nobody, if the indicator is on
+1257|A — to B on its right
+1258|B — to A on its left
+1259|The faster one gives way
+1260|Both go at the same time
+1261|Any free lane
+1262|Always the far right lane
+1263|The middle of the carriageway
+1264|The outermost position on the carriageway meant for movement in that direction
+1265|Only if the tram tracks are higher than the carriageway
+1266|If signs 5.8.1, 5.8.2 or marking 1.18 do not set another order, without hindering trams
+1267|Come close to the right edge
+1268|Switch off the indicator
+1269|End up on the side for oncoming traffic
+1270|Slow down
+1271|Moving into the oncoming lane
+1272|As close as possible to the right edge of the carriageway
+1273|In a wide curve through the left lane
+1274|Turn only with the controller's permission
+1275|Must go straight on without turning
+1276|Must reverse and try again
+1277|Depart from rule 56 while keeping it safe and not hindering others
+1278|To oncoming vehicles and to trams going the same way
+1279|Only to those coming from behind
+1280|B must slow down
+1281|Turn round while sounding the horn
+1282|Give way to oncoming B
+1283|Turn first — the left indicator is on
+1284|A U-turn is completely forbidden
+1285|Turn round over the pavement
+1286|Make the U-turn from the right edge of the carriageway (from the shoulder), giving way to traffic in both directions
+1287|Reverse out of the oncoming lane to turn round
+1288|Give way to the one approaching from the left
+1289|Give way to the larger vehicle
+1290|Give way to the faster one
+1291|Give way to the vehicle approaching from the right
+1292|Move into the deceleration lane in good time and slow down only there
+1293|Sharply at the turning point
+1294|On the shoulder
+1295|In the main lane before the turn
+1296|Stop and wait at the end of the acceleration lane
+1297|Merge, giving way to vehicles in the next lane
+1298|Merge at once, having priority
+1299|Merge while sounding the horn
+1300|In a wide two-way street
+1301|At a junction with good visibility
+1302|Where the shoulder is wide
+1303|In a tunnel
+1304|Yes, always
+1305|No, unless signs allow it
+1306|At a parking place
+1307|At junctions and where U-turns are forbidden
+1308|Inside a yard
+1309|Drive by the mirror without looking back
+1310|Sound the horn and move quickly
+1311|Use the help of other people
+1312|Only to the pedestrian
+1313|To the pedestrian and to car B
+1314|Only to car B
+1315|The whole carriageway is shared
+1316|The left half (not counting local widenings)
+1317|The left third
+1318|The driver decides
+1319|Approach line 1.6
+1320|Broken line 1.5
+1321|Solid line 1.1 or 1.3
+1322|Short broken line 1.7
+1323|Only while sounding the horn
+1324|No — there is a solid line on the road
+1325|Yes — the broken side of line 1.11 is on A's side
+1326|Only if B has stopped
+1327|Yes — part of the line is broken
+1328|Yes, if there is no oncoming traffic
+1329|No — for A the broken side of line 1.11 is on the left
+1330|Yes, to go round something
+1331|Yes, to overtake
+1332|Only to overtake, go round, turn left or make a U-turn
+1333|Always — it is a shared lane
+1334|Only to stop
+1335|Only if it is free
+1336|Yes, to turn left
+1337|Yes, if speed is over 90 km/h
+1338|Yes, at any speed
+1339|Only cars may
+1340|The lane that suits them (observing rules 69, 123 and 161)
+1341|Only the far left lane
+1342|Only the middle lane
+1343|Only the far right lane
+1344|When there is no jam
+1345|To overtake
+1346|Only to turn left or make a U-turn
+1347|In the far right lane (except for manoeuvres and permitted stops)
+1348|In any lane
+1349|In the middle lane
+1350|In the far left lane
+1351|Yes, when turning left
+1352|Yes, if there is no tram
+1353|Only in a jam
+1354|Always
+1355|When the other lanes in that direction are full, and also to go round, turn left or make a U-turn (without hindering trams)
+1356|Only when going straight on
+1357|Only when turning left
+1358|Yes, if there is no tram
+1359|At any time
+1360|Only when changing lane
+1361|The reversible lane
+1362|The far right lane
+1363|The far left lane
+1364|Any lane
+1365|No (except in the cases of rules 88 and 166)
+1366|Yes, at low speed
+1367|Yes, in a jam
+1368|A taxi
+1369|A car avoiding a jam
+1370|A vehicle delivering goods to a shop by the pavement when there is no other way
+1371|A car that wants to set a passenger down close to home
+1372|One car length
+1373|Metres equal to half the speed
+1374|Always 10 metres
+1375|A distance that guarantees no collision if the vehicle ahead brakes hard
+1376|The driver of the larger vehicle
+1377|The driver on the side without the obstacle
+1378|The driver who arrived first
+1379|The driver who has the obstacle on their side
+1380|A — to B
+1381|B — to A
+1382|Whoever arrives first goes
+1383|Both must stop
+1384|The driver chooses
+1385|May move to the left lane
+1386|May change lane only while sounding the horn
+1387|May change lane because the lane is free
+1388|May not change lane — there is a solid line between the lanes
+1389|The speed of the fastest vehicle in the flow
+1390|Always the maximum speed allowed
+1391|Only the speed shown on a sign
+1392|A safe speed within the limit that takes account of traffic, road and weather conditions and visibility
+1393|Speed up and get past the dangerous place faster
+1394|Sound the horn and keep the same speed
+1395|Switch on hazard lights and keep driving
+1396|Slow down enough to be able to stop completely, or go safely round the obstacle
+1397|No faster than the speed agreed with the traffic police
+1398|No faster than 40 km/h
+1399|At the speed shown on a sign
+1400|No faster than 60 km/h
+1401|Slowing down when approaching a pedestrian crossing
+1402|Slowing down in rain
+1403|Driving safely below the speed limit
+1404|Hindering others by driving needlessly slowly
+1405|Anywhere, to test the brakes
+1406|To warn the driver behind
+1407|Always when the light turns yellow
+1408|10 km/h faster than the sign shows
+1409|The sign applies only outside built-up areas
+1410|No faster than the speed shown on the sign
+1411|By the general speed limit of the road
+1412|Yes, if the road is empty
+1413|Yes, when overtaking
+1414|Yes, on a motorway
+1415|The right turn signal
+1416|Hazard lights
+1417|The left turn signal
+1418|Main beam
+1419|That there are pedestrians on the road
+1420|That the vehicle ahead is speeding up
+1421|That a vehicle behind in the same lane has not started to overtake
+1422|That the light is green
+1423|Yes, while sounding the horn
+1424|Yes, if the oncoming lane is free
+1425|Passing is forbidden
+1426|Only on the left
+1427|On either side
+1428|Only on the right
+1429|Hindering the overtaking by speeding up or by other actions
+1430|Keeping close to the right edge
+1431|Slowing down
+1432|Keeping on in the same lane
+1433|Stay in the oncoming lane
+1434|Slow down sharply
+1435|Return to the lane they were in before
+1436|Stop and switch on hazard lights
+1437|On a straight road outside built-up areas
+1438|At a controlled junction
+1439|On a level road with good visibility
+1440|On a one-way road with four lanes
+1441|When driving on a road that is not the main one
+1442|When driving on the main road
+1443|Yes, if the road is empty
+1444|Yes, while sounding the horn
+1445|Yes, with care
+1446|Only by day
+1447|Yes — there is a broken line on the road
+1448|Yes, if they sound the horn
+1449|No — overtaking on a pedestrian crossing is forbidden
+1450|Yes, if there is no pedestrian
+1451|No — overtaking is forbidden within the zone of sign 3.20
+1452|Yes — the line is broken
+1453|Only a lorry may be overtaken
+1454|Yes, if C is far away
+1455|No — overtaking a vehicle that is itself overtaking is forbidden
+1456|Yes, passing B on the right
+1457|Yes, if it is fast enough
+1458|No — less than 100 metres remain before the level crossing
+1459|Only while sounding the horn
+1460|Yes — there is no traffic light at the crossing
+1461|Yes, if no train is in sight
+1462|Speed up
+1463|Keep as far right as possible and, if necessary, stop to let them pass
+1464|Nothing — the others must wait
+1465|Only lorries may not be overtaken
+1466|No, it is forbidden on and under bridges, overpasses and flyovers
+1467|Yes, only by day
+1468|Yes, if the bridge is wide
+1469|Only on the pavement
+1470|On either side of the road
+1471|On the right side of the road on the shoulder or, if there is none, at the edge of the carriageway
+1472|In the middle of the carriageway
+1473|On roads with one lane in each direction and no tram tracks in the middle, or on one-way roads
+1474|On any road
+1475|Only to load or unload
+1476|Only for the driver to rest
+1477|For any purpose
+1478|In any position
+1479|At an angle to the carriageway
+1480|In two rows
+1481|In one row, parallel to the edge of the carriageway
+1482|Only in one row
+1483|They may not be placed on the carriageway
+1484|In three rows
+1485|Only lorries
+1486|Only buses
+1487|All vehicles
+1488|Cars, motorcycles, mopeds, bicycles and the like
+1489|At the edge of the carriageway with hazard lights on
+1490|In areas provided for this or off the road
+1491|Under a bridge
+1492|Anywhere on the shoulder
+1493|Only for taxis
+1494|Always, for up to 5 minutes
+1495|To let passengers in or out, if it does not hinder route transport
+1496|If there are fewer than three lanes in one direction
+1497|In an area marked with sign 5.15
+1498|At the left edge of a one-way road in a built-up area
+1499|On the shoulder where visibility is good
+1500|Parking
+1501|Speeding up
+1502|Overtaking
+1503|Stopping
+1504|Driving
+1505|Yes, with hazard lights on
+1506|No — stopping is forbidden within marking 1.4
+1507|Yes, for a short time
+1508|No — stopping along a yellow line is forbidden
+1509|Yes — marking 1.10 forbids only parking
+1510|No, only unloading is allowed
+1511|Only drivers with disabilities
+1512|All cars
+1513|Taxis
+1514|Vehicles driven by persons with disabilities
+1515|Lorries
+1516|Nothing — a forced stop is not a violation
+1517|Leave the vehicle behind
+1518|Move the vehicle to the roadside and take steps to have it removed from there
+1519|Switch on hazard lights and wait for help
+1520|It is not forbidden
+1521|If it hinders or endangers other road users
+1522|Always when standing
+1523|Only on the pavement side
+1524|Leave the engine running
+1525|Only close the doors
+1526|Take steps so that the vehicle cannot move by itself or be used by a stranger
+1527|Yes, if no tram is in sight
+1528|Only to let passengers out
+1529|No, and it is also forbidden close enough to them to hinder trams
+1530|Yes, for a short time
+1531|To nobody, if the light is green
+1532|Only to a tram
+1533|To pedestrians crossing the carriageway of the road being entered and to cyclists on a bicycle path
+1534|Sound the horn to stop the pedestrian
+1535|Give way to the pedestrian crossing the road they are turning into
+1536|The pedestrian must stop and give way to vehicles
+1537|Turn quickly before the pedestrian
+1538|Enter the junction and wait for the jam to clear
+1539|Not enter the junction
+1540|Enter in any case if the light is green
+1541|Enter with hazard lights on
+1542|A junction where the green signal is on
+1543|A junction where the red signal is on
+1544|A junction where the light is flashing yellow or not working
+1545|A junction with a traffic controller
+1546|Larger vehicles
+1547|Vehicles entering the roundabout
+1548|Vehicles on the roundabout — over those entering it
+1549|Those coming from the right
+1550|B — it is on the roundabout
+1551|A — it is on the right
+1552|At the same time
+1553|To oncoming vehicles going straight on and right
+1554|Only to those coming from the right
+1555|To nobody — green allows everyone to go
+1556|To vehicles moving from other directions
+1557|Only to trams
+1558|The tram, whatever its direction
+1559|The vehicle going straight on
+1560|Whoever reached the junction first
+1561|The vehicle coming from the right
+1562|A (tram)
+1563|Go back
+1564|Stop inside the junction and wait for green
+1565|Switch on hazard lights and stop
+1566|Continue in the intended direction and leave the junction
+1567|Give way to B, which is finishing crossing the junction
+1568|Sound the horn
+1569|B must stop because it has red
+1570|Go at once — it has green
+1571|Only to those on the right
+1572|To vehicles finishing crossing the junction and pedestrians finishing crossing the carriageway
+1573|To vehicles approaching on the main road, whatever their further direction
+1574|Only to those approaching from the right
+1575|Only to those going straight on
+1576|To vehicles approaching from the left
+1577|To larger vehicles
+1578|To oncoming vehicles
+1579|To vehicles approaching from the right
+1580|B (tram)
+1581|A — the tram is coming from the left
+1582|It has priority only if it comes from the right
+1583|It gives way to trackless vehicles
+1584|The right to go first whatever its direction
+1585|The one going straight on goes first
+1586|The rule for junctions of equal roads
+1587|They wait for a controller
+1588|Whoever is on the main road goes first
+1589|To oncoming vehicles going straight on or right
+1590|On a minor road
+1591|On a main road
+1592|On an equal road
+1593|On a motorway
+1594|Sound the horn and pass with care
+1595|Give way to B according to sign 2.4
+1596|Wait for the light to go out
+1597|Obey the traffic light and go
+1598|Slow down or stop to let the pedestrian pass
+1599|Sound the horn and drive through
+1600|Drive round the pedestrian
+1601|Speed up and pass before the pedestrian arrives
+1602|The pedestrian must stop and give way to vehicles
+1603|Go round the pedestrian in the oncoming lane
+1604|Slow down or stop to let the pedestrian pass
+1605|Speed up and pass B
+1606|B's stopping is its own business — A continues in its lane
+1607|Continue only after making sure there is no pedestrian in front of B
+1608|It has green — move off
+1609|Let the pedestrian finish crossing
+1610|Sound the horn to hurry the pedestrian
+1611|Go round on the shoulder
+1612|Drive onto the crossing and wait for the jam to clear
+1613|Not drive onto the pedestrian crossing
+1614|Stand on the crossing with hazard lights on
+1615|Only where there is a traffic light
+1616|Only at a pedestrian crossing
+1617|In every case, including away from crossings
+1618|Only in a built-up area
+1619|Only keep the same speed
+1620|Give way to pedestrians going to its doors or coming from them
+1621|Speed up and go round the pedestrians
+1622|Only switch on dipped headlights
+1623|Speed up and pass the bus faster
+1624|Slow down and, if necessary, stop to let the children pass
+1625|Route public transport and vehicles of emergency and special services
+1626|Only taxis
+1627|You may not enter such a lane at all
+1628|At a broken line 50 metres before the entrance to the adjacent territory, without hindering route transport
+1629|From 100 metres away while sounding the horn
+1630|Anywhere
+1631|Nobody
+1632|Only at level crossings, giving way to trains
+1633|Only at places with a boom gate
+1634|Anywhere, if there is no train
+1635|Only where there is an attendant
+1636|The attendant's directions, the light, signs, markings and position of the gate, and make sure that no train is coming
+1637|Only the sound of a train
+1638|Only the position of the gate
+1639|Only the traffic light
+1640|If the boom gate is fully open
+1641|By day
+1642|If there is no attendant at the crossing
+1643|If the boom gate is closed or has begun to close
+1644|Yes, if the boom gate is open
+1645|Only on condition of passing quickly
+1646|No — entering on a prohibiting signal is forbidden whatever the position of the gate
+1647|Only cars may cross
+1648|You must cross faster
+1649|You may cross with care
+1650|Entering the crossing is forbidden
+1651|Drive onto the crossing and wait for the jam to clear
+1652|Not enter the crossing
+1653|Enter if the boom gate is open
+1654|No — it is forbidden to go round vehicles waiting at a crossing in the oncoming lane
+1655|Yes, if no train is in sight
+1656|Yes, if there is no attendant
+1657|Yes, by day
+1658|Start repairing the vehicle
+1659|At once get people out and take steps to clear the crossing
+1660|Wait in the vehicle until help comes
+1661|One long and three short blasts
+1662|Three long blasts
+1663|Flashing the headlights three times
+1664|A continuous sound
+1665|By raising both arms
+1666|By holding an arm out to the side
+1667|Only by switching a light on and off
+1668|By circling an arm (with a bright cloth by day, a torch or lamp at night)
+1669|Yes, if you pass quickly
+1670|Yes, if the traffic light is off
+1671|Yes, if the train is far away
+1672|Cars
+1673|Mopeds
+1674|Buses
+1675|Driving in the far right lane
+1676|Driving in the far left lane
+1677|In the left lane with hazard lights on
+1678|On the dividing strip
+1679|Only in special parking areas marked with sign 5.15 or 6.11
+1680|Yes, if there are no vehicles
+1681|Yes, only cars may
+1682|No, entering them and making a U-turn there is forbidden
+1683|Reversing and driving lessons
+1684|Overtaking in the left lane
+1685|Using dipped headlights by day
+1686|Switch on hazard lights and wait in the vehicle
+1687|Move it onto the dividing strip
+1688|Mark the vehicle as chapter 8 requires and take steps to move it to the right of the line marking the edge of the carriageway
+1689|Reverse to the nearest exit
+1690|Both on pavements and on the carriageway — they have priority but must not hinder vehicles without reason
+1691|Only on a footpath
+1692|At the edge of the carriageway, giving way to vehicles
+1693|Only on pavements
+1694|Parking in a marked place
+1695|Giving way to pedestrians
+1696|Parking with the engine running
+1697|Yes, with an instructor
+1698|Yes, at 10 km/h
+1699|Yes, at night
+1700|At the edge of the pavement
+1701|In a yard, close to the entrance
+1702|Only in specially provided places marked with signs and (or) markings
+1703|In any free place
+1704|Leave while sounding the horn
+1705|Use their priority
+1706|Give way only to those coming from the right
+1707|Give way to other road users
+1708|No, only to places with sign 5.38
+1709|Yes — they also apply to yards between residential blocks and buildings
+1710|Only to yards of multi-storey buildings
+1711|Always the driver on the side of the obstacle
+1712|The driver of the vehicle going down the slope
+1713|The driver of the vehicle going up
+1714|Onto the emergency escape lane marked with sign 5.40
+1715|Into the vehicle ahead, to stop against it
+1716|Into the trees by the roadside
+1717|Into the oncoming lane
+1718|Driving in a low gear
+1719|Braking with the engine
+1720|Driving with the gear or clutch disengaged (in neutral)
+1721|Whoever arrives first
+1722|A vehicle coming from the right
+1723|Trackless vehicles
+1724|The tram (except at exits from the depot)
+1725|Only overtaking
+1726|Driving and stopping
+1727|Nothing is forbidden
+1728|Only parking
+1729|Move into this lane
+1730|Turning is forbidden
+1731|Turn from the left lane
+1732|Turn straight across the lane
+1733|B (bus)
+1734|After making sure that others are giving way
+1735|As soon as the indicator is switched on
+1736|Always — others must give way
+1737|Only when the lane is free, without signalling
+1738|No (fixed-route taxis are an exception)
+1739|Yes, if the driver wishes
+1740|To join the road or to let passengers in or out at the right edge, without hindering route transport
+1741|Always, if speed is below 40 km/h
+1742|To get round a jam
+1743|Only side lights
+1744|Only hazard lights
+1745|Main beam or dipped headlights
+1746|Only fog lights
+1747|No, not if the tunnel is lit
+1748|Yes — in a tunnel they must be on whether or not the road is lit
+1749|Only on lorries
+1750|Side lights
+1751|No lights are needed
+1752|Fog lights
+1753|On main beam
+1754|Only on side lights
+1755|Without lights
+1756|On dipped headlights
+1757|Answer by switching on their main beam
+1758|Move to the left lane and stop
+1759|Speed up and get past faster
+1760|Switch on hazard lights, slow down without changing lane, and stop
+1761|Only the cabin light
+1762|Only when parked
+1763|Only in built-up areas
+1764|In insufficient visibility — alone or together with main beam (dipped headlights)
+1765|Always by day
+1766|At a filling station
+1767|In town in clear weather
+1768|In heavy rain or snow
+1769|In a car on a motorway
+1770|On the towing vehicle
+1771|On the towed vehicle
+1772|Only out of town
+1773|Only when carrying children
+1774|Always in a built-up area
+1775|Outside built-up areas when there are no oncoming vehicles
+1776|Only in fog
+1777|Only in insufficient visibility
+1778|When parked in town
+1779|Always at night
+1780|At any time to warn the driver behind
+1781|Only on trailers
+1782|Only when driving at night
+1783|When the road train is moving, and also when stopping and parking in the dark or in poor visibility
+1784|When they may dazzle the driver ahead going the same way
+1785|On an empty road outside built-up areas
+1786|When the road is unlit and there is no oncoming traffic
+1787|Any passenger
+1788|A driver (unless the rigid coupling makes it follow the same track)
+1789|Only the owner of the vehicle
+1790|Nobody should be there
+1791|In a towed bus or trolleybus and in the cargo bed of a lorry
+1792|Nowhere
+1793|In the cab of the towing vehicle
+1794|In the driver's seat of a towed car
+1795|In the cab and cargo bed of the towed vehicle and in the cargo bed of the towing vehicle
+1796|Only in the cab of the towing vehicle
+1797|Only in the cargo bed of the towed vehicle
+1798|A vehicle whose steering does not work, on a flexible coupling
+1799|A car that has run out of fuel
+1800|A car with a flat battery, on a flexible coupling
+1801|A car whose engine does not work, on a rigid coupling
+1802|If they are equal
+1803|A quarter
+1804|Half
+1805|A third
+1806|With a flexible coupling
+1807|With a rigid coupling
+1808|By partial loading
+1809|None is forbidden
+1810|Two or more
+1811|Towing even one is forbidden
+1812|There is no limit
+1813|Three or more
+1814|No — towing with two-wheeled motorcycles, mopeds and scooters, and towing them, is forbidden
+1815|Yes, with a flexible coupling
+1816|Yes, for a short distance
+1817|A may drive at up to 70 km/h
+1818|A, which is towing, drives no faster than 50 km/h, and B has its hazard lights on
+1819|Nobody must be at the wheel of B
+1820|No signals are switched on in B
+1821|In residential zones
+1822|On city streets
+1823|On closed grounds or driving ranges
+1824|A person without a licence and without an instructor
+1825|A learner with initial driving skills, in the presence of an instructor
+1826|Any person who has reached 16
+1827|Only a driving school graduate
+1828|Only a driving school certificate
+1829|Only a passport
+1830|Only a medical certificate
+1831|A document giving the right to teach and a licence of the category concerned
+1832|Only an extra mirror
+1833|Only a sign with the letter “U”
+1834|An identification sign, extra clutch and brake pedals for the instructor, a mirror and a GPS device
+1835|Only a dash camera
+1836|With the traffic police
+1837|With the head of the driving school
+1838|With the neighbourhood committee
+1839|With nobody
+1840|Category “C” and 1 year of experience
+1841|Category “B” and 1 year of experience
+1842|Category “C” and at least 3 years' experience in that category
+1843|Any category
+1844|No extra category is needed
+1845|At the height of the sides
+1846|0.3 — 0.5 metres above the floor of the bed
+1847|Any passengers
+1848|Only children
+1849|Only people going to collect the load or accompanying it (on seats below the level of the sides)
+1850|An adult escort (escorts)
+1851|A police officer
+1852|A medical worker
+1853|On the roof
+1854|Only at the front
+1855|Only at the rear
+1856|At the front and rear
+1857|The doors may open while slowing down
+1858|Only at a stop, in any case
+1859|You may move off with the doors open
+1860|The doors open after a full stop, and the vehicle moves off after they are closed
+1861|In the cargo bed of a lorry
+1862|In the back seat of a car
+1863|In the front seat in a child seat
+1864|In a bus with an escort
+1865|In a bus with adults
+1866|On the back seat of a motorcycle or moped
+1867|In a child seat
+1868|In the back seat of a car
+1869|If a seat belt is fastened
+1870|If a special child restraint is fitted
+1871|Yes, if there is somewhere to sit
+1872|Yes, in rural areas
+1873|Children are not counted
+1874|Such carriage is forbidden
+1875|It is allowed for a short distance
+1876|It is allowed if everyone wears a belt
+1877|Unlimited, if the load does not go beyond the sides
+1878|It must not exceed the amount set by law and the manufacturer
+1879|The driver decides
+1880|The axle load does not matter as long as the total is not exceeded
+1881|Only check the documents for the load
+1882|Nothing — that is the business of the owner of the load
+1883|Make sure it is correctly placed and secured, and watch its condition while driving
+1884|Only check it once before setting off
+1885|Above the sides, sprinkled with water
+1886|No higher than the sides, fully covered with a tarpaulin and firmly fastened
+1887|Uncovered, at low speed
+1888|Stop driving any further
+1889|Continue with hazard lights on
+1890|Continue at low speed
+1891|Drive to the nearest post
+1892|More than 1 metre at the front or rear, or more than 0.4 metres at the side
+1893|0.5 metres at the front or rear
+1894|If it sticks out at all
+1895|1 metre at the side
+1896|Front — a white light or reflector, rear — a red light or reflector
+1897|Only the rear, red
+1898|Front — red, rear — white
+1899|Both yellow
+1900|2.55 metres (2.6 metres for refrigerated and insulated bodies)
+1901|Yes, for a load up to 1 metre high
+1902|Yes, with traffic police permission
+1903|Yes, only on intercity buses
+1904|In the far right lane, as far right as possible, in single file
+1905|At the left edge, against the traffic
+1906|In any lane
+1907|Two abreast in the middle
+1908|Only pushing the bicycle
+1909|Yes, if it does not hinder pedestrians
+1910|White
+1911|Red
+1912|Blue
+1913|Yellow
+1914|Green
+1915|Only a helmet
+1916|Nothing — a light is enough
+1917|A reflective vest or outer clothing with reflective elements
+1918|White clothing
+1919|Only with a mirror
+1920|Only with a basket
+1921|Only with an extra seat
+1922|With a sound signal device and a working brake system
+1923|Signalling by hand before a manoeuvre
+1924|Riding in the far right lane
+1925|Riding on the shoulder without hindering pedestrians
+1926|Riding without holding the handlebars
+1927|A child in a basket on the handlebars
+1928|Any passenger on the rear rack
+1929|A child under 7 in an extra seat with secure footrests
+1930|Nobody may be carried
+1931|More than 0.5 metres in length or width
+1932|Yes, at any time
+1933|Yes, to go faster
+1934|Only if there is a traffic light
+1935|Yes, signalling by hand
+1936|Yes, from the left lane
+1937|Riding, only on green
+1938|Riding, while sounding a signal
+1939|Riding slowly
+1940|Get off the bicycle and walk it across
+1941|Vehicles — to the cyclist
+1942|Whoever comes from the right
+1943|The cyclist — to vehicles moving on the road
+1944|The cyclist to the pedestrian
+1945|They have equal rights
+1946|Whoever is faster
+1947|The pedestrian to the cyclist
+1948|Nothing
+1949|A red light or two reflectors
+1950|A yellow beacon
+1951|A white light
+1952|Not let go of the animals' reins
+1953|Need not lead the cart out
+1954|Only at night, in the middle of the carriageway
+1955|Only along a motorway
+1956|At any time, anywhere
+1957|Mainly in daylight, on the shoulder where possible
+1958|Driving animals along the shoulder
+1959|Driving them by day
+1960|Dividing the herd into groups
+1961|Leaving animals unattended on the road
+1962|Yes, at a special place
+1963|Yes, with a light
+1964|Yes, if there is no train
+1965|A red cross in a blue square
+1966|A “!” in a yellow square
+1967|Three orange lamps in a row on the cab roof or an illuminated yellow triangle
+1968|A letter “T” in a white triangle with a red border
+1969|Three black dots in a yellow circle
+1970|A black letter “T” in a white triangle with a red border
+1971|The letter “O'” in a white triangle with a red border
+1972|A white triangle with a red border
+1973|A red cross in a blue square
+1974|A black letter “O'” in a white triangle with a red border
+1975|The letter “U” in a blue square
+1976|On the left of the rear of the body
+1977|On the cab roof
+1978|On the windscreen
+1979|On the right of the rear of the body
+1980|“Studded tyres”
+1981|A red triangle
+1982|Three orange lamps
+1983|A reflective 400x400 mm square with red and white diagonal stripes
+1984|One
+1985|Four
+1986|If the cabin light does not work
+1987|If the vehicle has not passed the state technical inspection as required
+1988|If there is a small scratch on the body
+1989|Yes, in a private car
+1990|Yes, if it is switched off
+1991|Onto roads with an asphalt or cement-concrete surface
+1992|Onto dirt roads
+1993|Onto field roads
+1994|Onto no road
+1995|If the rear seat heater does not work
+1996|If the horn does not work
+1997|Only white
+1998|White or yellow
+1999|Orange
+2000|Only a fire extinguisher
+2001|A first-aid kit, fire extinguisher, warning triangle and reflective vest
+2002|A chock and winch
+2003|Only a spare wheel
+2004|2 — one in the driver's cab, the other in the passenger cabin
+2005|Yes, if the pressure is the same
+2006|Yes, in winter
+2007|Yes, only on the rear axle
+2008|Yes, in town
+2009|Yes, if they are missing from the back seats
+2010|A vehicle with up to 8 seats besides the driver's
+2011|A bus with up to 30 seats
+2012|A cargo-passenger van
+2013|A class V vehicle with up to 16 passenger seats besides the driver's
+2014|Yes, in dry weather
+2015|Only in town
+2016|Film the incident
+2017|Make yourself and the injured safe: hazard lights, warning triangle, engine off
+2018|Drag the injured person out of the car at once
+2019|Give the injured person water
+2020|By splashing water on the face
+2021|By holding smelling salts to the nose
+2022|By slapping the face
+2023|By speaking loudly and gently shaking the shoulder
+2024|Up to 10 seconds — watching the chest, listening and feeling for breath
+2025|2 seconds
+2026|30 seconds
+2027|1 minute
+2028|Lying on the stomach with the head hanging down
+2029|On the back with the head raised
+2030|In the recovery position on the side
+2031|In a sitting position
+2032|No more than 3 cm
+2033|On the left side of the chest
+2034|Under the neck
+2035|On the centre of the chest (the lower half of the breastbone)
+2036|On the stomach
+2037|If the injured person's eyes are closed
+2038|After the first 30 compressions
+2039|When medical workers arrive and take over, or the injured person begins to breathe normally
+2040|After 2 minutes if there is no result
+2041|Walking the injured person around
+2042|Washing the wound with water
+2043|Pressing hard directly on the wound (pressure bandage)
+2044|Pouring iodine on the wound
+2045|Bright red blood spurting out (pulsating)
+2046|Dark red blood flowing slowly
+2047|No bleeding
+2048|Blood oozing from the surface of the wound
+2049|Above the wound (towards the heart), protecting the skin with cloth
+2050|On the neck
+2051|Below the wound
+2052|Directly on the wound
+2053|Pour cold water over it
+2054|Loosen it every 5 minutes
+2055|Write down the time it was applied and put the note under the tourniquet or in a visible place
+2056|Cover the tourniquet with a bandage
+2057|Tilt the head slightly forward and pinch the nostrils for 10 — 15 minutes
+2058|Lay the person on the back
+2059|Tilt the head back
+2060|Blow the nose hard
+2061|Immobilise the injured limb with a splint covering the joints above and below the fracture
+2062|Put the bone back in place
+2063|Apply heat to the injured place
+2064|Massage the injured place
+2065|Push the bone back into the wound
+2066|Encourage the injured person to walk
+2067|Wash the wound and straighten the bone
+2068|Stop the bleeding, put a clean (sterile) dressing on the wound, then immobilise the limb
+2069|Sit them up at once
+2070|Ask them to try walking
+2071|Unless life is in immediate danger, do not move them and keep the head and neck still
+2072|Raise the head and put a pillow under it
+2073|If there is a fire, explosion or other immediate danger to life, or resuscitation is needed
+2074|Only if the ambulance service allows it
+2075|At once in every case
+2076|Burst the blisters
+2077|Cool the burn under cool running water for 15 — 20 minutes
+2078|Put oil on the burn
+2079|Put ice on the burn
+2080|Wipe it with alcohol
+2081|Do not burst them and cover them with a clean dressing
+2082|Remove their skin
+2083|Prick them with a needle
+2084|Tear the clothing off quickly
+2085|Put oil over the clothing
+2086|Soak the clothing in water and pull it off
+2087|Do not tear off clothing that has stuck; cut round it
+2088|Only if the injured person asks
+2089|Only when the airway must be opened or resuscitation is needed, holding the head and neck, with two people if possible
+2090|Never, even if the person is not breathing
+2091|Always at once
+2092|Pull the injured person away by hand
+2093|Splash water on the injured person
+2094|Give rescue breaths at once
+2095|Safely cut the power or separate the person with a dry non-conducting object
+2096|Sit them up and bend the head down
+2097|Give them alcohol
+2098|Walk them out into the fresh air
+2099|Lay them down, keep them warm, calm them and call an ambulance
+2100|Yes, a painkiller
+2101|No — they may choke
+2102|Yes, little by little
+2103|Yes, sweet tea
+2104|Put drops of oil in the eye
+2105|Rinse the eye with plenty of clean water for at least 15 minutes
+2106|Rub the eye
+2107|Close the eye and do nothing
+2108|Lay them on the back and wait
+2109|5 blows between the shoulder blades, then 5 abdominal thrusts (Heimlich manoeuvre)
+2110|Search the throat blindly with a finger
+2111|Give them water
+2112|First fill the wound with iodine
+2113|Put on a clean (sterile) pad and bandage it firmly without stopping the circulation
+2114|Put cotton wool directly on the wound
+2115|Leave the wound open
+2116|Dangerous bend (left)
+2117|Road narrows (on the right)
+2118|Road narrows (on the left)
+2119|Dangerous bend (right)
+2120|Road narrows (both sides)
+2121|Dangerous bends (first bend to the right)
+2122|Dangerous bends (first bend to the left)
+2123|Minor road joins (from the left)
+2124|Minor road joins (from the right)
+2125|Direction for vehicles carrying dangerous goods (left)
+2126|Direction for vehicles carrying dangerous goods (right)
+2127|Direction for vehicles carrying dangerous goods (straight ahead)
+2128|Road number (road number and direction)
+2129|Road number (number given to the road)
+2130|Zone of effect (tells drivers they are within the zone)
+2131|Zone of effect (square, building front)
+2132|Marking that repeats a prohibitory sign
+2133|Broken line: separates flows or lanes on a road with 2–3 lanes
+2134|Yellow solid line: stopping forbidden
+2135|Solid line: separates opposite flows
+2136|Solid and broken double line: may be crossed from one side only
+2137|Letter “A”: route transport lane
+2138|Wide solid line: edge of the carriageway
+2139|Guiding island
+2140|Double solid line: separates flows on a road with 4 or more lanes
+2141|“MAKTAB” (school) marking
+2142|White-and-yellow “zebra”: pedestrian crossing
+2143|Approach line: a solid line is ahead
+2144|Yellow zigzag: route transport stop and taxi rank
+2145|Short broken line: lanes within a junction
+2146|White “zebra”: pedestrian crossing
+2147|Rumble strips
+2148|Wide broken line: border of an acceleration or deceleration lane
+2149|Row of triangles: place to stop to give way
+2150|Double broken line: reversible lanes
+2151|Yellow broken line: parking forbidden
+2152|Marking that repeats a warning sign
+2153|White-and-red “zebra”: crossing near a school
+2154|Bicycle path crossing the carriageway
+2155|Yellow grid: box junction (do not enter in a jam)
+2156|Triangle: approaching line 1.13
+2157|Arrows for directions by lane
+2158|Arrow: approaching a narrowing or a solid line
+2159|Parking place for vehicles of persons with disabilities
+2160|“STOP” marking: approaching line 1.12
+2161|Vertical marking: dangerous vertical elements of road structures (bridge supports, pillars)
+2162|Vertical marking: side surfaces of road barriers in dangerous places
+2163|Vertical marking: kerbs in dangerous places and raised islands
+2164|Vertical marking: side surfaces of barriers in other places
+2165|Vertical marking: lower edge of tunnels, bridges and flyovers
+2166|Vertical marking: round posts on a refuge island
+2167|Vertical marking: guide posts, barrier supports
+2168|Warning triangle
+2169|“Vehicle for driving training”
+2170|Controls only pedestrian movement
+2171|Controls movement in reversible lanes
+2172|Controls trams and route transport in a dedicated lane
+2173|Controls cyclists and personal mobility devices
+2174|Traffic light with an extra section: gives separate permission in the direction of the arrow
+2175|Controls traffic at a level crossing
+2176|a fine of one half to one BCU
+2177|a fine of one BCU
+2178|an administrative warning or a fine of one half BCU
+2179|an administrative warning or a fine of one BCU
+2180|a fine of one to two BCU, with or without paid seizure of these substances and items, or with or without their confiscation
+2181|an administrative warning or a fine of three BCU
+2182|a fine of five BCU
+2183|a fine of three BCU
+2184|an administrative warning or a fine of two BCU
+2185|a fine of nine BCU
+2186|a fine of fifteen BCU
+2187|a fine of ten BCU
+2188|a fine of one BCU for citizens and two for officials
+2189|a fine of one to three BCU for citizens and three to five for officials, with confiscation of these devices
+2190|a fine of one to three BCU
+2191|a fine of two BCU for citizens and three for officials
+2192|a fine of five BCU for citizens and ten for officials
+2193|a fine of two BCU
+2194|a fine of one half BCU
+2195|a fine of one half BCU
+2196|a fine of forty BCU with loss of the right to drive for three years
+2197|a fine of fifty BCU
+2198|a fine of thirty BCU with loss of the right to drive for three years
+2199|a fine of thirty BCU with loss of the right to drive for two to three years

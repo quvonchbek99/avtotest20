@@ -1,0 +1,1246 @@
+0|What traffic order is set on the roads of Uzbekistan?
+1|What must a person who has created an obstruction do if they cannot clear it quickly?
+2|Which of these is a person without the proper authority forbidden to do on the road?
+3|Which road is a motorway?
+4|Which road is the main one in relation to a dirt or gravel road?
+5|What does it mean if a minor road is paved right next to the junction?
+6|To whom must a vehicle leaving adjacent territory (yard, filling station, parking place) give way?
+7|Which road signs mark the entry and exit roads of a built-up area?
+8|Carrying how many children or more counts as organised transport of a group of children?
+9|What motor may a bicycle have?
+10|Below what visibility distance is visibility called “insufficient”?
+11|What does the term “priority” mean?
+12|Who counts as a passenger?
+13|What does the requirement “give way (do not hinder)” mean?
+14|How is the shoulder separated from the carriageway?
+15|Which of these is not a route vehicle?
+16|What is a road accident?
+17|Who is a road user?
+18|What is the maximum design speed of a light powered two-wheeler?
+19|Is a forced stop a violation?
+20|Do tractors and self-propelled machines count as motor vehicles?
+21|What is the engine capacity of a moped?
+22|What are the engine capacity and design speed of a motorcycle?
+23|What is the power of a scooter's electric motor?
+24|What vehicle is called an electric motorcycle?
+25|Who among these is equated with a pedestrian?
+26|To whom is a person driving a cart or riding an animal equated?
+27|How is the width of a pedestrian crossing determined if there are no markings?
+28|How is a reversible lane marked?
+29|What time counts as the dark time of day?
+30|What must a traffic controller have?
+31|What beacon is fitted to vehicles of emergency and special services?
+32|At least how many motor vehicles make up an organised convoy?
+33|Is a vehicle standing in a lane because of a jam an obstacle?
+34|What is “parking”?
+35|What is “stopping”?
+36|On which side do you pass a refuge island separating opposite directions on a two-way road?
+37|Do exits from adjacent territory count as junctions?
+38|What is “overtaking”?
+39|What is “passing”?
+40|What is “changing lane”?
+41|Who is the driver while someone is being taught to drive?
+42|Which part of the road is the “carriageway”?
+43|How are the borders of a junction determined?
+44|What is a paid parking place?
+45|If the driver has a biometric passport or ID card, which of these is still required?
+46|In what form may a compulsory insurance policy be?
+47|Which of these data do traffic police officers check on a tablet?
+48|With a compulsory insurance policy, which relative of the owner may drive the vehicle on their own (if named in the policy or the policy is unlimited)?
+49|What licence category do you need for mopeds and scooters?
+50|To which category do motorcycles and electric motorcycles belong?
+51|What permissible maximum mass must a category “B” vehicle not exceed?
+52|At most how many seats besides the driver's may a category “B” vehicle have?
+53|With what trailer does a category “B” car stay in category “B” (ordinary case)?
+54|Which category do you need for articulated buses?
+55|To which category does a passenger vehicle with more than 8 seats besides the driver's belong?
+56|Which vehicle may a tram driver drive?
+57|When must the driver and front passenger fasten their seat belts?
+58|Who among these may ride without a seat belt?
+59|Up to what age may children in the back seat of a car ride without a belt?
+60|Who must wear a fastened helmet on a moped, scooter or motorcycle?
+61|What must a car driver forced to stop in the dark put on before stepping onto the carriageway to make repairs?
+62|What must a driver check before setting off?
+63|What must a driver warn passengers about?
+64|In which case must a driver give the vehicle to a medical worker?
+65|Which vehicles may not be used (handed over)?
+66|What must an authorised person who used the vehicle do if the driver asks?
+67|Which of these is the driver forbidden to do while driving?
+68|With which fault is driving forbidden?
+69|May you hand a vehicle to someone who has a licence but is slightly drunk?
+70|What may not be fitted to a vehicle without the proper permit?
+71|What is a driver forbidden to do in built-up areas?
+72|What is a driver forbidden to do in relation to an organised convoy?
+73|If a fault from Annex 3 that forbids use appears while driving, what may the driver do?
+74|Which of these is a car driver forbidden to do while driving?
+75|What is an e-scooter (personal mobility device) rider forbidden to do?
+76|How far may a load not stick out on a personal mobility device?
+77|How must you go over a pedestrian crossing with an e-scooter?
+78|Under what age is riding a personal mobility device on roads forbidden?
+79|With no pavement or paths, how fast may a personal mobility device go along the right edge of the road?
+80|Who has priority where personal mobility devices and pedestrians share the way?
+81|What right does an e-scooter rider in a cyclists' lane have in relation to motor vehicles?
+82|What must a driver involved in a road accident do first?
+83|What must a driver do after urgently taking an injured person to a medical facility in their own vehicle?
+84|If a vehicle involved in an accident hinders others, what must the driver do before clearing the carriageway?
+85|What must the driver do after reporting the accident to the police?
+86|In which case may drivers not report an accident to the traffic police or police?
+87|With no pavement, path or shoulder, how must pedestrians walk along the edge of the carriageway?
+88|In which direction must someone pushing a bicycle or moped along the edge of the carriageway walk?
+89|If a pedestrian with a bulky load hinders others on the pavement, where may they walk?
+90|At most how many people abreast may an organised group of pedestrians walk on the carriageway?
+91|How does an organised group of pedestrians move on the carriageway?
+92|What lights must the escorts of a group of pedestrians carry in the dark?
+93|When may a group of children be led along the shoulder?
+94|If no crossing or junction is in sight, how may a pedestrian cross the road?
+95|Where traffic is controlled but there is no pedestrian light or controller, which signal does a pedestrian obey?
+96|On which side must a pedestrian go round a standing bus or trolleybus to cross the road?
+97|On which side must a pedestrian go round a standing tram?
+98|What is a pedestrian forbidden to do on the carriageway and at crossings?
+99|When may a pedestrian step onto the carriageway at an uncontrolled crossing?
+100|Where must a pedestrian who has not finished crossing stop?
+101|What must a pedestrian on the carriageway do when a vehicle with a blue beacon and siren approaches?
+102|At a stop without a raised platform, when may a pedestrian step onto the carriageway to board route transport?
+103|When and from which side must passengers get in and out of a vehicle?
+104|If it is impossible to get out on the pavement side, may a passenger get out on the carriageway side?
+105|Which of these is forbidden to passengers?
+106|What are passengers in a moving open lorry forbidden to do?
+107|Who must see that passengers observe the prohibitions?
+108|What must a moped or scooter passenger do before setting off?
+109|What must a pedestrian not do when crossing the road away from a crossing?
+110|What must be on for an emergency or special-service vehicle to have priority over others?
+111|From which requirements may the driver of a special vehicle with its beacon on not depart, even on an urgent task?
+112|When may a special-service vehicle use its priority?
+113|What must be on in vehicles escorted by a special-service vehicle?
+114|May you overtake a vehicle with a blue beacon and siren on?
+115|Vehicle B has its blue beacon and siren on. Which vehicle crosses the junction first?
+116|What must a driver do when approaching a standing special vehicle with its blue beacon on?
+117|When must an orange or yellow flashing beacon be on?
+118|Does an orange or yellow beacon that is on give priority?
+119|In which case must an orange (yellow) beacon be on?
+120|What beacon must be on in a vehicle carrying explosive or highly flammable substances?
+121|From which sign may the driver of a road-repair vehicle with an orange beacon on not depart while working?
+122|What must a driver do in relation to vehicles with dipped headlights on, escorted by a vehicle with a blue beacon and siren?
+123|What colours are used in traffic light signals?
+124|What does a flashing green signal mean?
+125|What does a flashing yellow signal mean?
+126|What does it mean when red and yellow are on at the same time?
+127|What does a flashing red signal mean?
+128|What does a steady yellow signal mean?
+129|What may be used to show how many seconds are left before green goes out?
+130|Does an arrow allowing a left turn also allow a U-turn?
+131|What does it mean if the signal in the extra section of a traffic light is off?
+132|Car A wants to turn right. The main green signal is on but the extra section with the right arrow is off. May it turn?
+133|Red and yellow came on together. What must driver A do?
+134|What does it mean if the main green signal has an arrow outline on it?
+135|To whom does a traffic light with a pedestrian figure apply?
+136|To whom does a traffic light with a bicycle figure apply?
+137|What does the X-shaped red signal of a reversible traffic light mean?
+138|What does it mean if the reversible lights above a lane marked on both sides with line 1.9 are off?
+139|On a tram light with white signals in a “T” shape the lower signal is off and the three upper ones are on. What does it mean?
+140|What does a flashing white signal at a level crossing mean?
+141|May you drive if both the white and red signals at a level crossing are off?
+142|The controller's arms are held out to the sides (or lowered). In which directions may trackless vehicles go from his left and right sides?
+143|The controller's arms are held out to the sides. In which direction may a tram go from his left and right sides?
+144|The controller's arms are held out to the sides. May you drive from in front of or behind him?
+145|The controller's right arm is stretched forward. In which directions may trackless vehicles go from his left side?
+146|The controller's right arm is stretched forward. In which direction may a tram go from his left side?
+147|The controller's right arm is stretched forward. In which direction may vehicles go from in front of him?
+148|The controller's right arm is stretched forward. May you drive from behind him or from his right side?
+149|If the controller's right arm is stretched forward, where may pedestrians cross the carriageway?
+150|What does it mean when the controller raises his arm?
+151|What must a driver do if a police officer orders a stop by hand signal or loudspeaker?
+152|What is the controller's whistle used for?
+153|Where must the driver stop at a prohibiting signal if there is a stop line?
+154|Where must you stop at a prohibiting signal at a junction if there is no stop line?
+155|Yellow came on after green. What does a driver who cannot stop without hard braking do?
+156|What must pedestrians still on the carriageway do when yellow comes on?
+157|What do you obey if the controller's signals contradict lights, signs and markings?
+158|What does a driver obey if the traffic light contradicts priority signs?
+159|What does a driver do if the lights at a junction are not working?
+160|Which of these is a warning signal?
+161|Which hand signal shows a left turn?
+162|Which hand signal shows a right turn?
+163|How is the hand signal for stopping given?
+164|In which cases must a driver switch on the turn indicator?
+165|When must the turn indicator be given and switched off?
+166|Does switching on the indicator give the driver the right to go first?
+167|What must a driver make sure of before signalling a change of direction?
+168|In which cases may the horn be used?
+169|When may the horn be used in a built-up area?
+170|What warning may be given of overtaking instead of or together with the horn?
+171|What are hazard lights?
+172|In which of these cases must hazard lights be on?
+173|On which vehicle are hazard lights on when towing?
+174|When are hazard lights on in a vehicle with the “Children” identification sign?
+175|At least how far from the vehicle is the warning triangle placed in a built-up area?
+176|At least how far from the vehicle is the warning triangle placed outside a built-up area?
+177|What should you do if a vehicle suddenly stops and its hazard lights do not work?
+178|In which cases is the warning triangle used?
+179|What is done if the towed vehicle has no hazard lights or they do not work?
+180|Car A is about to move off. What signal must the driver give?
+181|What must a driver be sure of before moving off, manoeuvring or stopping?
+182|To whom must a driver coming onto the road from adjacent territory give way?
+183|To whom must a driver turning off the road into adjacent territory give way?
+184|To whom must a driver changing lane give way?
+185|A and B are both moving into the middle lane at the same time. Who must give way?
+186|What position must a driver take before turning right or left or making a U-turn (except when entering a roundabout)?
+187|In which case may you turn left or make a U-turn from tram tracks going your way in the middle of the carriageway?
+188|What must a turning vehicle not do as it leaves the intersection of carriageways?
+189|How must a vehicle move when turning right?
+190|What may a long bus do if its size prevents it from turning from the outermost position?
+191|To whom must the driver of a trackless vehicle give way when turning left or making a U-turn away from a junction?
+192|Driver A wants to make a U-turn away from a junction. What must they do?
+193|If the carriageway away from a junction is not wide enough for a U-turn from the far left, what may the driver do?
+194|If vehicles' paths cross and the Rules do not set the order, who gives way?
+195|Where must a driver about to turn off slow down on a road with a deceleration lane?
+196|What must a driver joining the flow from an acceleration lane do?
+197|Below what visibility in any direction are U-turns forbidden?
+198|In which of these places is a U-turn forbidden?
+199|May you make a U-turn under a bridge?
+200|Where is reversing forbidden?
+201|What must a driver do if the view behind is poor when reversing?
+202|Car A is leaving a yard (adjacent territory) and turning right. To whom must it give way?
+203|On a two-way road without markings, which part of the carriageway is meant for oncoming traffic?
+204|On a road divided by which line is entering the oncoming side forbidden?
+205|May driver A overtake lorry B? (Look at the line: broken on A's side.)
+206|May driver A overtake B? (Look at the line: solid on A's side.)
+207|May you enter the oncoming lanes on a two-way road with four or more lanes?
+208|When may you enter the middle lane of a marked three-lane two-way road?
+209|May you take the far left lane (for oncoming traffic) on a three-lane two-way road?
+210|Outside a built-up area, may you drive in the left lanes if the right lanes are free?
+211|Which lane may a driver use in a built-up area?
+212|On a road with three or more lanes in one direction, when may a lorry take the far left lane?
+213|In which lane must a vehicle that goes no faster than 40 km/h drive?
+214|May you drive on oncoming tram tracks?
+215|When may you drive on tram tracks going your way that are level with the carriageway?
+216|If sign 5.8.1 or 5.8.2 stands before a junction, may you cross the junction on the tram tracks?
+217|If the carriageway is divided into lanes, when may you cross the broken lines?
+218|Which lane must a driver take when leaving the intersection onto a road with reversible traffic?
+219|May motor vehicles drive on pavements and shoulders?
+220|Which vehicle may drive in over the pavement by the shortest way?
+221|What distance must a driver keep from the vehicle ahead?
+222|On a two-lane road outside built-up areas, drivers of vehicles longer than what must leave a gap for overtakers to move in?
+223|To vehicles that can go no faster than what speed does the duty to leave a gap for overtakers apply?
+224|If an obstacle makes it hard for vehicles going opposite ways to pass, who must give way?
+225|There is an obstacle in front of car A. Who must give way?
+226|On which side do you pass a refuge island and bridge pillars on a two-way road without a dividing strip (if signs and markings do not say otherwise)?
+227|Which movement may driver A make?
+228|What speed must a driver choose?
+229|What must a driver do when a danger they are able to detect arises?
+230|What is the maximum speed in built-up areas (general rule)?
+231|What is the maximum speed in Tashkent, Nukus and regional and district centres?
+232|What speed must not be exceeded within 300 metres before and after a signposted school?
+233|What is the maximum speed in residential zones and adjacent territory?
+234|What is the maximum speed for a car outside built-up areas?
+235|What is the maximum speed outside built-up areas for a lorry with a permissible maximum mass up to 3.5 tonnes?
+236|What is the maximum speed for intercity buses and minibuses outside built-up areas?
+237|What is the maximum speed for a car with a trailer outside built-up areas?
+238|What is the maximum speed for motorcycles and electric motorcycles outside built-up areas?
+239|What is the maximum speed outside built-up areas for a lorry with a permissible maximum mass over 3.5 tonnes?
+240|What is the maximum speed for lorries with trailers outside built-up areas?
+241|What speed must a lorry carrying people in its cargo bed not exceed on any road?
+242|What is the maximum speed of a vehicle carrying a group of children in an organised way?
+243|What is the maximum speed of a vehicle towing a motor vehicle?
+244|At what speed does a vehicle carrying a dangerous, heavy or oversized load travel?
+245|Which of these is the driver forbidden to do?
+246|When is hard braking allowed?
+247|How does the driver of a vehicle with the “Speed limited” identification sign drive?
+248|May a driver exceed the maximum speed in the vehicle's technical specification?
+249|Which signal must a driver switch on before starting to overtake?
+250|What must a driver make sure of before starting to overtake?
+251|If the vehicle ahead is signalling left, may you overtake it on the left?
+252|B has signalled left and begun to turn. On which side must A pass it?
+253|On which side may you pass trackless vehicles going your way?
+254|What is the driver of a vehicle being overtaken forbidden to do?
+255|What must a driver do after finishing overtaking?
+256|In which of these is overtaking forbidden?
+257|How far before a level crossing is overtaking forbidden?
+258|When is overtaking forbidden at an uncontrolled junction?
+259|May you overtake a vehicle that is itself overtaking or going round something?
+260|Within the zone of which road signs is overtaking forbidden?
+261|May you overtake at the end of a climb and where visibility is limited?
+262|May driver A overtake B?
+263|Driver B is overtaking C. May driver A start overtaking B?
+264|Outside a built-up area, what must the driver of a large slow vehicle do if traffic builds up behind it?
+265|May you overtake on a bridge?
+266|Where may a vehicle normally stop and park?
+267|When may you stop and park on the left side of the road in a built-up area?
+268|When may a lorry with a permissible maximum mass over 3.5 tonnes stop on the left of a one-way road?
+269|How are vehicles placed on the carriageway?
+270|How may two-wheelers without a sidecar be placed on the carriageway?
+271|Which vehicles may park at the edge of the pavement where sign 5.15 is used with plate 7.6.2?
+272|Outside built-up areas, where may you park for the night or to rest?
+273|Stopping is forbidden if the distance between the stopped vehicle and a solid line is less than what?
+274|How close to a pedestrian crossing is stopping forbidden?
+275|How far before a crossing with a bicycle path is stopping forbidden?
+276|How close to the edge of the crossing carriageway is stopping forbidden at an intersection?
+277|How close to a route transport stop sign (before and after it) is stopping forbidden?
+278|When may you stop at a route transport stop (within marking 1.17)?
+279|How close to U-turn places (before or after) is stopping forbidden?
+280|Below what visibility distance is stopping forbidden near hilltops and at dangerous bends?
+281|When is stopping on a bridge forbidden?
+282|In which of these is stopping forbidden?
+283|What is forbidden on the carriageway of a road marked with sign 2.1 “Main road” outside built-up areas?
+284|How close to a level crossing, on both sides, is parking forbidden?
+285|What is forbidden within marking 1.10 (yellow broken line)?
+286|May driver A stop here to let a passenger out?
+287|Who may park where signs 5.15 “Parking place” and 7.17 “Persons with disabilities” are used together?
+288|What must a driver do when forced to stop where stopping is forbidden?
+289|When is it forbidden to open a vehicle door?
+290|What must a driver do before leaving their seat?
+291|May you stop on tram tracks?
+292|To whom must a driver turning right or left at a junction give way?
+293|Driver A is turning right. What must they do?
+294|If there is a jam beyond the junction and the driver would stop in it and block cross traffic, what must they do?
+295|Which junction counts as uncontrolled?
+296|Who has priority at a roundabout junction?
+297|Which vehicle goes first?
+298|To whom must a driver turning left on a green signal give way?
+299|The green signal is on. Which car goes first?
+300|The green signal is on. A wants to make a U-turn, B is turning right. Who goes first?
+301|Driver A is turning right on the green arrow of the extra section. Which vehicle goes first?
+302|To whom must a driver moving on the green arrow of the extra section (with the main red on) give way?
+303|If the light lets a tram and a trackless vehicle go at the same time, who goes first?
+304|The green signal is on. Tram (A) is turning left, B is going straight on. Who goes first?
+305|A driver entered the junction on green and red is on at the exit (there is no stop line inside). What must they do?
+306|Green came on for A. What must driver A do?
+307|To whom must a driver give way when the permitting signal comes on?
+308|At a junction of unequal roads, to whom does the driver on the minor road give way?
+309|In what order do the vehicles go?
+310|Tram (A) is on the minor road, B on the main road. Who goes first?
+311|On the main road tram (A) is turning left and B is coming straight on from the opposite side. Who goes first?
+312|To whom must the driver of a trackless vehicle give way at a junction of equal roads?
+313|A junction of equal roads. Which car goes first?
+314|A junction of equal roads. In what order do the vehicles go?
+315|A junction of equal roads. Who goes first?
+316|A junction of equal roads. Tram (B) is approaching from the left. Who goes first?
+317|What right does a tram have over trackless vehicles at a junction of equal roads?
+318|If the main road changes direction at a junction, which rule do drivers on it follow among themselves?
+319|To whom must a driver turning left at a junction of equal roads give way?
+320|If a driver cannot tell the road surface because of darkness, mud or snow and there are no priority signs, which road do they assume they are on?
+321|The traffic light is flashing yellow. Which vehicle goes first?
+322|The light is green for A and red for B. On A's side there is sign 2.4 “Give way”. What must driver A do?
+323|What must a driver do if a pedestrian is crossing at an uncontrolled crossing?
+324|What must driver A do?
+325|B has stopped before a pedestrian crossing. What must driver A in the next lane do?
+326|At a controlled crossing green came on for the driver, but a pedestrian has not finished crossing. What must the driver do?
+327|If a jam beyond a pedestrian crossing would force the driver to stop on the crossing, what must they do?
+328|When must a driver let a blind pedestrian signalling with a white cane pass?
+329|Passengers are walking over the carriageway to board route transport at a stop. What must an approaching driver do?
+330|What must an approaching driver do when a bus with the “Transport of a group of children” sign and hazard lights on has stopped?
+331|Which vehicles may use a lane set aside for route transport?
+332|How may you enter a route transport lane to get into adjacent territory?
+333|Which car's driver is breaking the rules at the pedestrian crossing?
+334|Where may a driver cross a railway?
+335|What must a driver about to go over a level crossing observe?
+336|In which case is entering a level crossing forbidden whatever the traffic light shows?
+337|The boom gate is open but the light shows a prohibiting signal. May you enter the crossing?
+338|What does it mean if the crossing attendant faces the driver holding a baton up?
+339|If a jam beyond a level crossing could force the driver to stop on it, what must they do?
+340|Is driver A acting correctly?
+341|Below what speed may a vehicle not go over a level crossing without the permission of the railway section head?
+342|May agricultural and road-building machines not put into transport position be taken over a crossing?
+343|When crossing is forbidden and there is no stop line or light, at least how many metres before the boom gate must the driver stop?
+344|If the crossing has no gate, at least how many metres before the first rail must the driver stop?
+345|What must a driver forced to stop on a level crossing do first?
+346|If you are forced to stop on a level crossing, how far each way are two people sent to stop the train?
+347|How is the general alarm signal given?
+348|How is the stop signal given to a train driver?
+349|If a train within sight is approaching the crossing, may you enter it even with the gate open?
+350|Which of these may not travel on a motorway?
+351|Vehicles slower than what speed may not travel on a motorway?
+352|What are lorries forbidden to do on a motorway?
+353|Where may you stop on a motorway?
+354|May you make a U-turn at technological gaps in the dividing strip of a motorway?
+355|Which of these is forbidden on a motorway?
+356|What must a driver forced to stop on the carriageway of a motorway do?
+357|Where may pedestrians walk in residential zones?
+358|Which signs mark the entries and exits of a residential zone?
+359|Which of these is forbidden in residential zones?
+360|May you teach driving in a residential zone?
+361|Where may a lorry with a permissible maximum mass over 3.5 tonnes park in a residential zone?
+362|What must a driver do when leaving a residential zone?
+363|Do the residential zone rules also apply to yards?
+364|If an obstacle hinders oncoming traffic on a slope marked with signs 1.13 and 1.14, who must give way?
+365|Where must a driver steer if the brakes fail on a steep descent?
+366|What is forbidden on a section marked with sign 1.13?
+367|Who has priority where tram tracks cross the carriageway away from a junction?
+368|What are other vehicles forbidden to do in a route transport lane marked with signs 5.9, 5.10.1 — 5.10.3?
+369|If a lane marked with sign 5.9 is separated from the others by a broken line, what must a driver turning right do?
+370|Bus B is moving off from a stop in a built-up area. Who goes first?
+371|When may a bus or trolleybus driver move off from a stop?
+372|May route vehicles pick up and set down passengers away from stops?
+373|When may you move into a route transport lane marked with sign 5.9?
+374|Which lights must be on in a motor vehicle moving in the dark?
+375|Must headlights be on when driving in a lit tunnel?
+376|Which lights must be on in the dark on trailers and towed motor vehicles?
+377|At least how far from an oncoming vehicle is main beam switched to dipped beam?
+378|Which lights must you use in the dark if the road is lit?
+379|What must a driver dazzled by an oncoming vehicle's lights do?
+380|Which lights must be on in a vehicle parked in the dark on an unlit section of road?
+381|When may front fog lights be used?
+382|In which case must dipped headlights be on in daylight?
+383|On which vehicle are dipped headlights on by day when towing?
+384|Which lights must be on by day when riding a motorcycle or moped?
+385|Must dipped headlights be on by day in a bus carrying passengers?
+386|When may spotlights and searchlights be used?
+387|When may rear fog lights be used?
+388|May rear fog lights be wired to the brake lights?
+389|When must the “Road train” identification sign be lit?
+390|In which case must main beam be switched to dipped beam?
+391|Who must be at the wheel of a vehicle towed with a rigid or flexible coupling?
+392|Where may people not ride when towing with a rigid or flexible coupling?
+393|Where may people not ride when towing by partial loading?
+394|What must the distance between vehicles be when towing with a flexible coupling?
+395|What is the greatest distance between vehicles when towing with a rigid coupling?
+396|In which case is towing forbidden?
+397|Over what total length of the two vehicles with the coupling is towing forbidden?
+398|If a vehicle whose service brake does not work weighs more than what share of the towing vehicle's mass, is towing forbidden?
+399|What kind of towing is forbidden on an icy (slippery) road?
+400|How many vehicles is it forbidden to tow at once?
+401|May a two-wheeled motorcycle tow a car?
+402|Which requirement for towing is correct?
+403|Where must initial driving training take place?
+404|Who may teach driving on the roads?
+405|Which documents must a driving instructor have during training?
+406|How old must a learner be by the end of training for categories “B” and “C”?
+407|How old must a learner be for category “A”?
+408|How old must a learner be for category “D”, tram and trolleybus?
+409|How old must a learner be for categories “BE” and “CE”?
+410|What must a driving-training vehicle be equipped with?
+411|With whom must training routes be agreed?
+412|What category and experience must a driver have to carry people in a lorry's cargo bed?
+413|If more than 8 people (including the cab) are carried in a lorry, which extra category must the driver have?
+414|At what height are seats fixed in the cargo bed of a lorry meant for carrying people?
+415|How high at least must the sides be on a lorry meant for carrying people?
+416|Who may be in the cargo bed of a lorry not adapted for carrying people?
+417|Who must be in the bus during organised transport of a group of children?
+418|Where on the bus is the “Transport of a group of children” sign placed?
+419|When may the driver open the doors and when may they move off?
+420|In which of these is carrying children forbidden?
+421|How is it forbidden to carry a child under 12?
+422|When may a child under 12 be carried in the front seat of a car?
+423|May people be carried on a tractor or in the bed of a goods trailer?
+424|What if there are more people in the vehicle than its technical specification allows?
+425|What must the mass of the load and the axle load be?
+426|What must the driver do about the load before setting off and while driving?
+427|How high may a load on a car's roof rack be at most?
+428|How far beyond the car may a roof load stick out at most?
+429|How must a loose load be carried in an open lorry?
+430|What must a driver do if the load does not meet the requirements and this cannot be corrected?
+431|How far must a load stick out to need the “Oversized load” sign?
+432|How are the front and rear of an oversized load marked in the dark?
+433|Over what width must a vehicle's journey be agreed with the traffic police?
+434|Over what height above the road must a vehicle's journey be agreed with the traffic police?
+435|Over what length must a single motor vehicle's journey be agreed with the traffic police?
+436|May a roof rack for goods be fitted to a bus or minibus?
+437|From what age may you ride a bicycle on the road?
+438|From what age may you ride a moped, scooter or light powered two-wheeler?
+439|From what age may you drive a cart or herd animals on the road?
+440|How must cyclists ride on the carriageway?
+441|May a cyclist ride on the shoulder?
+442|What colour reflector or light is fitted to the front of a bicycle in the dark?
+443|What colour reflector or light is fitted to the rear of a bicycle in the dark?
+444|With no bicycle path, what must a cyclist on the carriageway wear in the dark?
+445|What must a bicycle be equipped with?
+446|Which of these is forbidden to cyclists?
+447|Whom may you carry on a bicycle?
+448|How far may a load not stick out beyond a bicycle?
+449|If there is a bicycle path, may a cyclist ride on the carriageway?
+450|May a cyclist turn left on a road with tram tracks or several lanes in one direction?
+451|How must a cyclist cross the carriageway at a pedestrian crossing?
+452|Who must give way at an uncontrolled intersection of a bicycle path and a road away from a junction?
+453|Who gives way where a bicycle path and a pavement cross?
+454|What must be fitted to the rear of a cart in the dark?
+455|What must a cart driver leaving adjacent territory where visibility is limited do?
+456|When and where must animals be driven along the road?
+457|Which of these is forbidden to a herder?
+458|May a herd be driven across a railway in the dark?
+459|How high at least must the registration number painted on the rear of a lorry body be?
+460|What does the “Studded tyres” identification sign look like?
+461|Where on the vehicle is the “Speed limited” sign placed?
+462|The “Novice driver” sign is for drivers with less than how many years' experience?
+463|The “Long vehicle” sign is for vehicles longer than what?
+464|Which of these identification signs is fitted if the driver wishes?
+465|At least how many markers (flags) are put on a flexible coupling?
+466|In which of these cases may a vehicle not be used?
+467|May a vehicle with a flashing beacon or siren fitted without traffic police permission be used?
+468|Onto which roads may officials not send tracked tractors?
+469|Below what light transmission of front and side windows (without a permit) may a vehicle not be used?
+470|Below what remaining tread depth may a car (M1) not be used?
+471|Below what remaining tread depth may a bus (M2, M3) not be used?
+472|Below what remaining tread depth may a motorcycle or moped not be used?
+473|Below what remaining tread depth may a heavy lorry (N2, N3) not be used?
+474|How many degrees of total steering play may a car (M1) have at most?
+475|How many degrees of total steering play may a heavy lorry (N2, N3) have at most?
+476|On what slope must the parking brake hold a fully equipped car or bus?
+477|On what slope must the parking brake hold a fully equipped lorry or road train?
+478|With which fault may a vehicle not be used?
+479|What colour front fog lights are allowed?
+480|What colour must the reversing light be?
+481|What must a car (M1) carry?
+482|How many fire extinguishers must a bus (M2, M3) carry?
+483|May tyres of different sizes or tread patterns be fitted on one axle?
+484|May a vehicle be used without the seat belts or head restraints provided in its design?
+485|What vehicle is called a minibus?
+486|May a vehicle be used if the windscreen wipers do not work as required?
+487|What must you do first at an accident scene, before helping the injured?
+488|Which number calls an ambulance in Uzbekistan?
+489|Which number calls the police in Uzbekistan?
+490|Which number calls the fire service?
+491|How do you check whether an injured person is conscious?
+492|For how long should you check the breathing of an unconscious person?
+493|In what position should you put an unconscious person who is breathing normally (if no spinal injury is suspected)?
+494|What is the ratio of chest compressions to rescue breaths in adult CPR?
+495|How deep are chest compressions in adult CPR?
+496|What must the rate of chest compressions be in CPR?
+497|Where are the hands placed in CPR?
+498|When may you stop CPR?
+499|What is the first and main way to stop heavy bleeding?
+500|What is the main sign of arterial bleeding?
+501|With life-threatening bleeding from an arm or leg that pressure does not stop, where is a tourniquet placed?
+502|What must you do when applying a tourniquet?
+503|How do you help with a nosebleed?
+504|What is first aid for a broken arm or leg?
+505|What should you do with an open fracture (bone visible through the wound)?
+506|What should you do if you suspect a spinal (neck) injury?
+507|When must an injured person be taken out of the car at once?
+508|What is first aid for a thermal burn?
+509|What should you do with blisters from a burn?
+510|What should you do if clothing has stuck to burnt skin?
+511|When should a motorcyclist's helmet be removed?
+512|What should you do first in an electric shock?
+513|What should you do if an injured person shows signs of shock (pale, cold sweat, fast weak pulse)?
+514|May you give water or medicine to an unconscious person?
+515|What should you do if a chemical (for example battery electrolyte) gets into the eye?
+516|What should you do if an adult has a foreign body in the airway and cannot cough?
+517|How should a wound be dressed using the car first-aid kit?
+518|What is this sign called?
+519|Find the “Dangerous bend (right)” sign
+520|Find the “Dangerous bend (left)” sign
+521|Find the “Dangerous bends (first bend to the right)” sign
+522|Find the “Dangerous bends (first bend to the left)” sign
+523|Find the “Road narrows (both sides)” sign
+524|Find the “Road narrows (on the right)” sign
+525|Find the “Road narrows (on the left)” sign
+526|Find the “Minor road joins (from the right)” sign
+527|Find the “Minor road joins (from the left)” sign
+528|Find the sign “In the ecological zone, motor vehicles of the “medium” and “harmful” ecological categories are forbidden”
+529|Find the “Direction for vehicles carrying dangerous goods (straight ahead)” sign
+530|Find the “Direction for vehicles carrying dangerous goods (left)” sign
+531|Find the “Direction for vehicles carrying dangerous goods (right)” sign
+532|Find the “Road number (number given to the road)” sign
+533|Find the “Road number (road number and direction)” sign
+534|Find the “Zone of effect (tells drivers they are within the zone)” sign
+535|Find the “Zone of effect (square, building front)” sign
+536|What does the road marking in the picture mean?
+537|Which picture shows “Solid line: separates opposite flows”?
+538|Which picture shows “Wide solid line: edge of the carriageway”?
+539|Which picture shows “Double solid line: separates flows on a road with 4 or more lanes”?
+540|Which picture shows “Yellow solid line: stopping forbidden”?
+541|Which picture shows “Broken line: separates flows or lanes on a road with 2–3 lanes”?
+542|Which picture shows “Approach line: a solid line is ahead”?
+543|Which picture shows “Short broken line: lanes within a junction”?
+544|Which picture shows “Wide broken line: border of an acceleration or deceleration lane”?
+545|Which picture shows “Double broken line: reversible lanes”?
+546|Which picture shows “Yellow broken line: parking forbidden”?
+547|Which picture shows “Solid and broken double line: may be crossed from one side only”?
+548|Which picture shows “Row of triangles: place to stop to give way”?
+549|Which picture shows “White “zebra”: pedestrian crossing”?
+550|Which picture shows “White-and-yellow “zebra”: pedestrian crossing”?
+551|Which picture shows “White-and-red “zebra”: crossing near a school”?
+552|Which picture shows “Bicycle path crossing the carriageway”?
+553|Which picture shows “Guiding island”?
+554|Which picture shows “Yellow zigzag: route transport stop and taxi rank”?
+555|Which picture shows “Arrows for directions by lane”?
+556|Which picture shows “Arrow: approaching a narrowing or a solid line”?
+557|Which picture shows “Triangle: approaching line 1.13”?
+558|Which picture shows ““STOP” marking: approaching line 1.12”?
+559|Which picture shows “Letter “A”: route transport lane”?
+560|Which picture shows “Parking place for vehicles of persons with disabilities”?
+561|Which picture shows “Marking that repeats a warning sign”?
+562|Which picture shows “Marking that repeats a prohibitory sign”?
+563|Which picture shows ““MAKTAB” (school) marking”?
+564|Which picture shows “Rumble strips”?
+565|Which picture shows “Yellow grid: box junction (do not enter in a jam)”?
+566|Which picture shows “Vertical marking: dangerous vertical elements of road structures (bridge supports, pillars)”?
+567|Which picture shows “Vertical marking: lower edge of tunnels, bridges and flyovers”?
+568|Which picture shows “Vertical marking: round posts on a refuge island”?
+569|Which picture shows “Vertical marking: guide posts, barrier supports”?
+570|Which picture shows “Vertical marking: side surfaces of road barriers in dangerous places”?
+571|Which picture shows “Vertical marking: side surfaces of barriers in other places”?
+572|Which picture shows “Vertical marking: kerbs in dangerous places and raised islands”?
+573|Which identification sign is shown in the picture?
+574|What does the traffic light in the picture do?
+575|Drivers breaking the rules on using seat belts when driving and carrying passengers, or motorcycle and moped riders breaking the rules on helmets — what is the penalty?
+576|Driving a vehicle with faulty brakes, steering or coupling, or one refitted without the proper permit — what is the penalty?
+577|Driving a vehicle whose use has been banned in the established way, or one whose number plate was removed without authority — what is the penalty?
+578|Driving a vehicle with a number plate that does not belong to it — what is the penalty?
+579|Keeping vehicles of enterprises, institutions and organisations outside working hours in a place not specially equipped as their conditions of use require — what is the penalty?
+580|Breaking the rules on keeping consignment notes in goods transport, waybills in international haulage, or ticket records and waybills in passenger transport — what is the penalty?
+581|Breaking the rules on carrying loads or on towing — what is the penalty?
+582|Taking to the road in a vehicle whose dimensions (loaded or not), total actual mass or axle load exceed the norm by up to ten percent — what is the penalty?
+583|Taking to the road in a vehicle whose dimensions (loaded or not), total actual mass or axle load exceed the norm by ten to twenty percent — what is the penalty?
+584|Breaking the safety rules when using vehicles that run on compressed natural gas, liquefied petroleum gas or a diesel-gas mixture — what is the penalty?
+585|Carrying passengers by road without the certificate for regular routes at hand, raising the set fares, not keeping to the approved timetable, or leaving the approved route — what is the penalty?
+586|Sounding the horn without reason, or fitting or altering sound or light devices not provided for by the vehicle's manufacturer — what is the penalty?
+587|Fitting special sound or light devices without the proper permit, or fitting materials or coatings that limit the visibility of number plates or make them hard to read — what is the penalty?
+588|Drivers using a phone while driving (except through an earpiece or other hands-free device) — what is the penalty?
+589|Using a monitor (display) in the front of the cabin to watch TV or video while driving — what is the penalty?
+590|Drivers exceeding the speed limit by no more than 20 km/h — what is the penalty?
+591|Drivers exceeding the speed limit by more than 20 but no more than 40 km/h — what is the penalty?
+592|Drivers exceeding the speed limit by more than 40 but no more than 60 km/h — what is the penalty?
+593|Drivers exceeding the speed limit by more than 60 km/h — what is the penalty?
+594|Driving over the stop line shown by markings or signs at a prohibiting signal of the light or controller — what is the penalty?
+595|Drivers passing through in disobedience to a prohibiting signal of the light or controller — what is the penalty?
+596|Drivers hindering the free passage of approaching emergency and special-service vehicles with a blue or red, or blue and red, beacon and the siren on — what is the penalty?
+597|Drivers breaking the rules on stopping or parking — what is the penalty?
+598|Driving in a lane set aside for route vehicles (except in permitted cases) — what is the penalty?
+599|Breaking the rules on carrying people — what is the penalty?
+600|Carrying people in buses and minibuses without a police escort where such an escort is required — what is the penalty?
+601|Breaking the rules on overtaking — what is the penalty?
+602|Drivers taking part in group driving that threatens road safety or creates an emergency situation — what is the penalty?
+603|Drivers breaking the rules on level crossings — what is the penalty?
+604|Driving while drunk or under the influence of narcotic drugs, psychotropic substances, their analogues or other substances that affect the mind — what is the penalty?
+605|Driving by a person deprived of the right to drive — what is the penalty?
+606|Drivers refusing the established examination for drunkenness or the influence of narcotic drugs, psychotropic substances, their analogues or other substances that affect the mind — what is the penalty?
+607|Those involved in a road accident leaving the scene in breach of the rules — what is the penalty?
+608|Those involved in a road accident leaving the scene in breach of the rules, if the accident caused the victim minor bodily injury or considerable material damage — what is the penalty?
+609|People standing on the carriageway to offer drivers services, or grazing cattle in the roadside strip — what is the penalty?
+610|A passenger putting parts of the body (other than the hand) out of a moving vehicle — what is the penalty?
+611|Riding personal mobility devices, scooters, mopeds, bicycles or carts not fitted with the required reflectors and lights, or riders of personal mobility devices and scooters carrying people — what is the penalty?
+612|Breaking the traffic rules on a scooter, moped, bicycle, personal mobility device or cart while under the influence of alcohol or drugs or otherwise intoxicated — what is the penalty?
+613|The person responsible for vehicles' technical condition and use sending out vehicles that are not registered or have not passed the compulsory technical inspection — what is the penalty?
+614|The person responsible for vehicles' technical condition and use sending out vehicles that are faulty, banned from use under certain conditions, or refitted without a permit — what is the penalty?
+615|The owner or lawful user of a vehicle knowingly handing it to a person who is drunk or under the influence of narcotic drugs, psychotropic substances, their analogues or other substances that affect the mind — what is the penalty?
+616|Breaking the rules on carrying combustible, toxic, highly flammable, explosive and poisonous substances and items as hand luggage on rail, air and water transport — what is the penalty?
+617|Handing explosive, highly flammable, poisonous or foul-smelling substances and items to a left-luggage office — what is the penalty?
+618|Carrying explosive, highly flammable, toxic or poisonous substances and items on a trolleybus, tram, metro, bus or fixed-route taxi — what is the penalty?
+619|On the left in built-up areas, on the right outside them
+620|It depends on the type of road
+621|On the right
+622|On the left
+623|Warn others of the danger by available means and report it to the police
+624|Nothing — that is the job of the road service
+625|Only switch on hazard lights and leave
+626|Only photograph the obstacle
+627|Walking at the edge of the road
+628|Installing an artificial speed bump
+629|Waiting at a roadside stop
+630|Pushing a bicycle on the pavement
+631|Any road with more than two lanes in each direction
+632|Any road with sign 5.3 “Road for motor vehicles”
+633|Any paved intercity road
+634|A road marked with sign 5.1, whose directions are separated by a dividing strip and which crosses no other road at the same level
+635|The road with heavier traffic
+636|They count as equal
+637|The wider road
+638|A road with a hard surface (asphalt, cement concrete and the like)
+639|The roads remain equal
+640|This road becomes the main road
+641|It does not make it equal to the main road
+642|Priority passes to the paved part
+643|Only to pedestrians
+644|Only to those approaching from the right
+645|To all road users
+646|To nobody — it is entering a main road
+647|Twelve or more
+648|Eight or more
+649|Five or more
+650|Ten or more
+651|A bicycle may not have a motor
+652|Power up to 1 kW, speed up to 40 km/h
+653|An internal combustion engine up to 50 cm³
+654|Rated power no more than 0.25 kW and speed no more than 25 km/h
+655|The right to exceed the speed limit
+656|The right to use any lane
+657|The right to stop anywhere
+658|The right to go before other road users in the intended direction
+659|A person waiting at a stop
+660|A person in a vehicle (other than the driver), or getting into or out of it
+661|Only a person travelling with a ticket on route transport
+662|Only the person sitting next to the driver
+663|Only slowing down
+664|Sounding the horn and passing with care
+665|Not starting, continuing or manoeuvring if this could force the one with priority to change direction or speed
+666|Coming to a full stop in every case
+667|By a dividing strip
+668|It has a different surface or is separated by marking 1.1
+669|Only by broken line 1.5
+670|Only by kerbstones
+671|Tram
+672|Fixed-route taxi
+673|A taxi working on order
+674|Trolleybus
+675|Only a collision of two cars
+676|An incident with a vehicle moving on the road in which people were killed or injured or material damage was caused
+677|Damage to the road surface
+678|Only an incident in which people were injured
+679|Driver, passenger and pedestrian
+680|Only pedestrians and passengers
+681|Only drivers
+682|Drivers and the controller
+683|It is a violation only outside built-up areas
+684|No — it is a last resort and does not count as a violation
+685|Yes, in every case
+686|It is not a violation only on a motorway
+687|Only when moving on a public road
+688|Yes, the term also covers all tractors and self-propelled machines
+689|Only if they have a number plate
+690|No, they count as agricultural machinery
+691|25 cm³ or more but no more than 50 cm³
+692|From 50 to 125 cm³
+693|50 cm³ or more
+694|Up to 25 cm³
+695|Over 125 cm³ and over 80 km/h
+696|25–50 cm³ and 25–50 km/h
+697|Over 25 cm³ and over 25 km/h
+698|50 cm³ or more and 50 km/h or more
+699|Up to 0.25 kW
+700|From 1 kW to 10 kW
+701|4 kW or more
+702|0.25 kW or more but no more than 4 kW
+703|Any electric vehicle with pedals
+704|With power of 0.25–4 kW and speed of 25–50 km/h
+705|With power up to 0.25 kW
+706|With an electric motor of 4 kW or more and a design speed of 50 km/h or more
+707|A person riding a moped
+708|A person driving a cart
+709|A person pushing a bicycle
+710|A person riding a bicycle
+711|To a cyclist
+712|To a pedestrian
+713|To a driver
+714|To a passenger
+715|By the distance between signs 5.16.1 and 5.16.2
+716|The driver judges it
+717|By the width of the pavement
+718|It is taken as 4 metres
+719|With sign 5.8.1 and marking 1.5
+720|With sign 4.1.1 and marking 1.1
+721|With sign 5.15.1 and marking 1.18
+722|With signs 5.35 — 5.37, marking 1.9 and a reversible traffic light above it
+723|From the end of evening twilight to the start of morning twilight
+724|From sunset to sunrise
+725|From 20:00 to 06:00
+726|While the street lights are on
+727|Only a whistle
+728|Only an official ID
+729|Special clothing and (or) a distinctive sign: armband, baton, red reflector, red light or flag
+730|Only an official car
+731|A white flashing light
+732|An orange (yellow) beacon
+733|A blue or red, or blue and red, flashing beacon
+734|A green beacon
+735|Three
+736|Two
+737|Ten
+738|Five
+739|Yes
+740|Only if hazard lights are on
+741|Only outside built-up areas
+742|No
+743|Deliberately stopping for more than 10 minutes for reasons not connected with passengers or goods
+744|Stopping at a red light
+745|Stopping for more than 5 minutes
+746|Stopping for more than 30 minutes
+747|Stopping for up to 5 minutes
+748|Stopping a vehicle for up to 10 minutes
+749|Stopping for up to 20 minutes
+750|Stopping only to let passengers out
+751|On either side
+752|On the left only if there is sign 4.2.2
+753|On the right
+754|On the left
+755|Only if the road is paved
+756|Only if a traffic light is installed
+757|Moving faster than other vehicles going the same way
+758|Turning left at a junction
+759|Moving from one lane to another
+760|Passing that involves moving into the oncoming lane and then returning to your own
+761|Moving into the oncoming lane and leaving another vehicle behind
+762|Moving in the same direction faster than another vehicle
+763|Moving to the left lane
+764|Exceeding the speed limit
+765|Turning round to the opposite direction
+766|Moving to another lane while keeping the original direction
+767|Reversing
+768|The instructor
+769|The owner of the vehicle
+770|The learner
+771|Both
+772|The whole road with its shoulder
+773|The part meant for trackless vehicles
+774|The part used by all vehicles including trams
+775|The part meant for pedestrians and cyclists
+776|Any lengthwise strip, marked or not, wide enough for one row of vehicles
+777|A lane set aside for route transport
+778|The far left part of the carriageway
+779|Only a lane marked by lines
+780|By the stop line (1.12)
+781|By the place where the traffic light stands
+782|By the pedestrian crossings
+783|By imaginary lines joining the farthest curve points of the opposite sides at the ends of the carriageways
+784|Any unmarked parking place
+785|A parking place used for payment
+786|Only a taxi rank
+787|Only an underground car park
+788|Vehicle registration certificate
+789|Waybill or power of attorney from a legal entity and documents for the load carried
+790|Driving licence
+791|Compulsory insurance policy
+792|Only as a notarised copy
+793|Only as a bank statement
+794|On paper or in electronic form
+795|Only on paper
+796|Documents for the load carried
+797|Licence certificate
+798|Waybill issued by a legal entity
+799|Whether the vehicle has passed technical inspection
+800|Brother or sister
+801|Nephew or niece
+802|Uncle
+803|Child's parent-in-law
+804|No licence is required
+805|Only with a single-axle trailer
+806|With any trailer
+807|If the trailer weighs up to 1 500 kg
+808|If the trailer's permissible maximum mass does not exceed 750 kg
+809|“BE”
+810|“CE”
+811|All route transport
+812|Only a tram
+813|A tram and a bus
+814|A tram and a trolleybus
+815|Before moving off
+816|When speed goes over 60 km/h
+817|After leaving the built-up area
+818|Only when entering a motorway
+819|A passenger in the front seat of a taxi
+820|A 14-year-old in the front seat
+821|An instructor in a training vehicle driven by a learner
+822|A driver going a short distance in town
+823|Only the passenger
+824|Only outside built-up areas
+825|Only the driver
+826|Both driver and passenger
+827|White clothing
+828|Nothing — hazard lights are enough
+829|A special reflective vest
+830|A hat
+831|That the vehicle is in working order, clean and fully equipped
+832|Only the amount of fuel
+833|Only the documents
+834|Only the tyre pressure
+835|Only the route
+836|No warning is required
+837|That putting parts of the body (other than the hand) outside while moving is forbidden and that belts must be fastened
+838|The fare
+839|When a medical worker asks for any purpose
+840|Never
+841|When a medical worker is late for work
+842|To take someone who needs urgent medical help to a medical facility
+843|Private cars
+844|Taxis
+845|Lorries
+846|Vehicles of diplomatic missions, fire, convoy and cash-collection services
+847|Write in the waybill the time and distance driven, their name, position and place of work
+848|Write nothing
+849|Only say thank you
+850|Only leave a phone number
+851|Watching TV or video on a monitor in the front of the cabin
+852|Talking through a hands-free device
+853|Talking on the phone through an earpiece
+854|Watching the situation behind in the mirrors
+855|If the air conditioner does not work
+856|If the cabin clock does not work
+857|If the radio does not work
+858|If the wipers do not work in rain or snow
+859|Only for a short distance
+860|No — handing it to anyone who is intoxicated is forbidden
+861|Yes, if they feel well
+862|A navigator
+863|A child seat
+864|A dash camera
+865|Special technical equipment such as a two-way radio or siren
+866|Playing a tape recorder or audio equipment louder than the set norm
+867|Listening to the radio
+868|Switching on dipped headlights
+869|Using the horn to prevent an accident
+870|Hindering its movement and driving in between its vehicles
+871|Stopping to let it pass
+872|Driving behind it at a distance
+873|Giving way to it
+874|Carry on driving as usual
+875|Only switch on hazard lights and keep the same speed
+876|Fix it or, if impossible, take the vehicle with care, by tow truck or in tow to a place of repair or parking
+877|Leave the vehicle where it is
+878|Driving with a window down
+879|Lowering the sun visor
+880|Driving with parts of the body (other than the hand) outside
+881|Signalling a turn by hand
+882|Carrying people
+883|Riding in a cyclists' lane
+884|Holding the handlebars with both hands
+885|Riding by day
+886|More than 0.5 metres in length or width
+887|You may ride across while sounding a signal
+888|You must walk it across
+889|You may ride across slowly
+890|You may ride across only on green
+891|Whoever is going faster
+892|Whoever comes from the right
+893|The rider of the personal mobility device
+894|Pedestrians in every case
+895|Has priority
+896|Has priority only by day
+897|Must give way to them
+898|Has equal rights
+899|Move away from the scene
+900|Stop at once, switch on hazard lights and place the warning triangle
+901|Move the vehicle to the roadside at once
+902|Go to the insurance company
+903|Carry on with their business
+904|Give their details there and return to the scene
+905|Go home
+906|Only inform the insurance company
+907|Only take the other driver's phone number
+908|Nothing — clear it at once
+909|Touch nothing until the police arrive
+910|Record the position of the vehicles, traces and objects on photo or video in front of witnesses
+911|Take the vehicle to be repaired
+912|Write down the witnesses' names and addresses and wait for the police
+913|Leave the scene
+914|Only wait for the insurance agent
+915|If it happened at night
+916|When an accident notice has been completed as the compulsory insurance law provides
+917|Never
+918|Always, if the damage is small
+919|In single file, against the direction of traffic
+920|In the middle of the carriageway
+921|In single file, in the direction of traffic
+922|Two abreast, in any direction
+923|Against the direction of traffic
+924|In the direction of traffic
+925|Only along the left edge of the carriageway
+926|In any direction
+927|Only on the pavement, even if it hinders others
+928|Along the edge of the carriageway
+929|On the tram tracks
+930|Two people
+931|Three people
+932|Six people
+933|Four people
+934|Against the traffic, on the left
+935|Only in the direction of traffic, on the right
+936|Red in front, white behind
+937|Green both in front and behind
+938|Yellow both in front and behind
+939|White in front, red behind
+940|Never
+941|If there are no pavements or paths, only in daylight and accompanied by adults
+942|At any time, without an escort
+943|Only in the dark, with a light
+944|Crossing is not allowed in such a place
+945|Anywhere, at an angle
+946|On a road without a dividing strip or barriers, where it is clearly visible both ways, at right angles to the edge of the carriageway
+947|Only through a gap in the barrier
+948|Only road signs
+949|Drivers' hand signals
+950|They cross as they please
+951|The signals of the vehicle traffic light
+952|They do not cross until the bus has left
+953|On any side
+954|From behind
+955|From the front
+956|From the front side
+957|Going round a tram is forbidden
+958|Walking faster
+959|Holding a child by the hand
+960|Using a phone, reading a book or using electronic devices that distract attention
+961|Looking left and right
+962|Only when there are no vehicles at all
+963|Only when a driver waves
+964|Always — they are given way
+965|After judging the distance and speed of approaching vehicles and making sure it is safe to cross
+966|On the tram tracks
+967|On the refuge island or, if there is none, on the line dividing opposite flows
+968|Anywhere on the carriageway
+969|They must go back without stopping
+970|Raise an arm to signal the driver
+971|Stand still
+972|Calmly carry on crossing
+973|Give way to it and clear the carriageway at once
+974|At any time
+975|Never — boarding is only from the pavement
+976|After the vehicle has come to a full stop
+977|When the vehicle approaches the stop
+978|After it has fully stopped, from the pavement or shoulder side
+979|At any time, from any side
+980|Only from the carriageway side
+981|From the pavement side, even while it is moving slowly
+982|Only with the driver's written permission
+983|Yes, if it is not dangerous and does not hinder others
+984|Only at night
+985|No, never
+986|Telling the driver the address
+987|Opening a window
+988|Opening the doors while the vehicle is moving
+989|Fastening the seat belt
+990|Sitting in special seats
+991|Talking
+992|Standing, or sitting on the sides or on a load higher than the sides
+993|Sitting inside the bed and holding a handrail
+994|The driver
+995|The passengers themselves
+996|Only police officers
+997|Nothing — a helmet is compulsory only for the driver
+998|Put on and fasten a helmet
+999|Only put on goggles
+1000|Only hold on to the driver
+1001|Let vehicles pass
+1002|Step out from behind a parked vehicle or obstacle that limits the view without making sure no vehicles are coming
+1003|Look left and right
+1004|Cross the road at right angles
+1005|A blue (red) flashing beacon and the special siren
+1006|Only the flashing beacon
+1007|Only dipped headlights
+1008|Hazard lights
+1009|Road markings
+1010|Traffic light signals
+1011|The controller's signals
+1012|Road signs
+1013|Only in the dark
+1014|As soon as the beacon is switched on
+1015|Only on a motorway
+1016|After making sure that others are giving way
+1017|Dipped headlights
+1018|Main beam
+1019|Rear fog light
+1020|Only if the road ahead is free
+1021|Yes, if it is moving slowly
+1022|No, it is forbidden
+1023|B (ambulance)
+1024|Both at the same time
+1025|Sound the horn and pass
+1026|Slow down enough to be able to stop at once if necessary
+1027|Switch on hazard lights and go back
+1028|Speed up and pass
+1029|When taking a patient to hospital
+1030|When construction, repair or cleaning work is done on the road
+1031|When carrying passengers
+1032|Always in the dark
+1033|Yes, in every case
+1034|No — it only warns of danger
+1035|Only at junctions
+1036|Only together with the siren
+1037|When a taxi waits for a passenger
+1038|When a police car chases an offender
+1039|When an ambulance carries a patient
+1040|When escorting an organised group of cyclists
+1041|Orange or yellow
+1042|Blue
+1043|Green
+1044|Red
+1045|2.5 “No passing without stopping”
+1046|3.27 “No stopping”
+1047|3.1 “No entry”
+1048|5.15.1 “Directions by lane”
+1049|Give way to them too
+1050|Overtake them
+1051|Drive in between them and carry on
+1052|Give way only to the special vehicle and not to the others
+1053|Green, yellow, red and white
+1054|Green, yellow, red and blue
+1055|Only red and green
+1056|Only green, yellow and red
+1057|Allows movement and shows that the prohibiting signal is coming soon
+1058|Forbids movement
+1059|Shows that the light is faulty
+1060|Lets only pedestrians go
+1061|Allows careful movement and shows that there is an uncontrolled junction or crossing
+1062|Shows that green is coming soon
+1063|Allows only a right turn
+1064|Allows careful movement
+1065|Forbids movement and shows that green is coming soon
+1066|Shows that the light is switched off
+1067|Forbids movement
+1068|Lets you stop and then continue
+1069|Forbids only a left turn
+1070|Allows movement
+1071|Requires you to speed up and pass
+1072|Forbids movement (except in the cases of rule 42) and warns that the signals are about to change
+1073|An extra section
+1074|A flashing yellow signal
+1075|A digital display
+1076|A sound signal
+1077|Only in the dark
+1078|Yes, unless a U-turn is forbidden by a sign
+1079|Only when the extra section is lit
+1080|That the light is faulty
+1081|That movement in the direction controlled by this section is forbidden
+1082|That you may go with care
+1083|That movement in this direction is allowed
+1084|Yes — the main green allows all directions
+1085|Yes, giving way only to pedestrians
+1086|Only if there are no other vehicles at the junction
+1087|No — if the extra section is off, movement in that direction is forbidden
+1088|Move off
+1089|Wait until green comes on
+1090|Enter the junction with care
+1091|May only turn right
+1092|That the light is reversible
+1093|That you may go in all directions
+1094|That there is an extra section, and which directions the main green allows
+1095|That you may only go straight on
+1096|To pedestrians and drivers
+1097|Only to cyclists
+1098|To pedestrians
+1099|To cyclists and riders of personal mobility devices
+1100|To all vehicles
+1101|Repair work is going on in the lane
+1102|Forbids movement in the lane above which it is placed
+1103|You may make a U-turn in this lane
+1104|Allows movement in the lane above which it is placed
+1105|Movement in this lane is allowed
+1106|Entering this lane is forbidden
+1107|Only route transport may move
+1108|You may go with care
+1109|Only straight ahead is allowed
+1110|Only left is allowed
+1111|Movement is allowed in all directions
+1112|Movement is forbidden
+1113|Allows movement over the crossing
+1114|Shows that a train is approaching
+1115|Only if the attendant allows it
+1116|Only if the boom gate is open
+1117|Yes, if no approaching train is within sight
+1118|Only right
+1119|In all directions
+1120|Straight ahead and right
+1121|Only straight ahead
+1122|Only left
+1123|No — movement of all vehicles and pedestrians is forbidden
+1124|Only pedestrians may go
+1125|You may only turn right
+1126|Allowed in all directions
+1127|Movement is forbidden
+1128|No — movement of all vehicles is forbidden
+1129|You may only go straight ahead
+1130|Behind the controller's back
+1131|From his left side
+1132|From in front of him
+1133|Nowhere
+1134|Movement is forbidden in all directions (except in the cases of rule 42)
+1135|Only pedestrians may go
+1136|Attention — the signal does not change
+1137|You may only go straight ahead
+1138|Only switch on hazard lights
+1139|Stop at the place shown
+1140|Keep driving until they find a convenient place
+1141|They may ignore the order
+1142|To allow movement
+1143|To forbid movement
+1144|As an extra signal to attract the attention of road users
+1145|Only to stop pedestrians
+1146|On the pedestrian crossing
+1147|On the stop line
+1148|Level with the traffic light post
+1149|Before the stop line, with the front of the vehicle not going over it
+1150|In the centre of the junction
+1151|Before the intersection of carriageways, without hindering pedestrians
+1152|By the traffic light post, inside the junction
+1153|May continue driving
+1154|Must stop in the middle of the junction
+1155|Must go back
+1156|Must brake hard and stop wherever they are
+1157|Stop vehicles by hand
+1158|Clear the carriageway or, if impossible, stop on the line dividing opposite flows
+1159|Run back
+1160|Stand still and wait for green
+1161|Road signs
+1162|Road markings
+1163|Traffic light signals
+1164|The controller's signals
+1165|Priority signs
+1166|The rule of giving way to the right
+1167|Makes sure the light in the crossing direction is not working either, and continues while keeping it safe
+1168|Waits until the light is repaired
+1169|Always goes first
+1170|Switching on the cabin light
+1171|Flashing the headlights
+1172|Switching on the side lights
+1173|Switching on the number plate light
+1174|Lowering the left arm
+1175|Holding the right arm out to the side
+1176|Raising the left arm
+1177|Left arm out to the side, or right arm bent up at a right angle at the elbow
+1178|Raising the right arm
+1179|Stretching the left arm forward
+1180|Right arm out to the side, or left arm bent up at a right angle at the elbow
+1181|Holding the left arm out to the side
+1182|By waving the palm
+1183|By raising the left or right arm
+1184|By stretching the arm forward
+1185|By lowering the arm
+1186|Only when turning at a junction
+1187|Before moving off, changing lane, turning (making a U-turn) and stopping
+1188|Only when making a U-turn
+1189|Only when overtaking
+1190|Given for 3 seconds and then switched off
+1191|Given ahead of the manoeuvre and switched off as soon as it is finished
+1192|Given only during the manoeuvre
+1193|Given when the manoeuvre begins and switched off at the next junction
+1194|Yes, the driver who signals goes first
+1195|Only on a main road
+1196|Only if signalled by hand
+1197|No — it gives no priority and does not free the driver from taking care
+1198|That the vehicle ahead has slowed down
+1199|That the passengers have fastened their belts
+1200|That the green light is on
+1201|That a vehicle behind has not started to overtake or pass them
+1202|To hurry the driver ahead at the lights
+1203|To warn of overtaking outside built-up areas and when necessary to prevent an accident
+1204|To make pedestrians cross faster
+1205|To greet an acquaintance
+1206|When leaving a parking place
+1207|Only when necessary to prevent a road accident
+1208|Before turning
+1209|Always before overtaking
+1210|Switching on fog lights
+1211|Switching on hazard lights
+1212|Raising an arm
+1213|Flashing of the main beam
+1214|Continuous sounding of the horn
+1215|The rear fog light being on
+1216|All turn indicators flashing at the same time
+1217|When waiting at a red light
+1218|When driving in rain
+1219|When an oncoming vehicle's lights dazzle the driver
+1220|When letting a passenger out in a permitted place
+1221|On both
+1222|On the towed motor vehicle
+1223|On neither
+1224|On the towing vehicle
+1225|Throughout the journey
+1226|When children are getting on and off
+1227|Wait until help comes
+1228|Place the warning triangle at once
+1229|Opening the bonnet is enough
+1230|Only switch on the side lights
+1231|After an accident and at a forced stop where stopping is forbidden or visibility is limited
+1232|Only at night
+1233|At any stop
+1234|A warning triangle is fixed to its rear
+1235|Towing is forbidden
+1236|Nothing is done
+1237|Hazard lights are switched on in the towing vehicle
+1238|Switch on the left indicator
+1239|Switch on the right indicator
+1240|No signal is needed
+1241|Switch on hazard lights
+1242|Only that the light is green
+1243|Only that the indicator is on
+1244|That there is no vehicle behind — nothing else matters
+1245|That the manoeuvre does not endanger other road users
