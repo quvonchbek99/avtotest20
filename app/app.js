@@ -199,7 +199,7 @@
     if (nx) h += '<a class="nxt" href="../kurs/#/dars/' + encodeURIComponent(nx.id) + '" style="background-image:linear-gradient(180deg,#0000 35%,#06102ae6),url(../kurs/img/s/' + encodeURIComponent(nx.id) + '.jpg)"><span class="b">' + (Object.keys(rd).length ? 'Davom etish' : 'Boshlash') + ' · ' + nx.no + '-mavzu</span><b>' + E(nx.n) + '</b><small>' + Object.keys(rd).length + ' / ' + M.topics.length + ' mavzu oʻqildi · ' + nx.k + ' ta savol ▶</small></a>';
     else h += '<a class="it" href="../kurs/#/imtihon"><span class="ico g">🏁</span><span class="tx"><b>Hamma mavzular oʻqildi!</b><span>Endi yakuniy imtihonni topshiring</span></span><span class="ch">›</span></a>';
     h += '<div class="card"><h2>Mening natijam</h2>' + seg('per', [['7', '7 kun'], ['30', '30 kun'], ['all', 'Hammasi']], period) + '<div class="prog" style="margin-top:12px">' + ring(o) + '<div class="tiles">' +
-      tile('#0b5ed7', o.att, 'Davomat') + tile('#ffc20e', o.hw, 'Uy vazifa') + tile('#1f9d55', o.test, 'Testlar') + tile('#64b5f6', o.vid, 'Oʻqilgan mavzular') + '</div></div><p class="mut sm" style="margin:10px 0 0">Umumiy foiz — davomat, uy vazifa, testlar va oʻqilgan mavzularning oʻrtachasi.</p>' + goal(o) + '</div>' + weak() + badges();
+      tile('#0b5ed7', o.att, 'Davomat') + tile('#ffc20e', o.hw, 'Uy vazifa') + tile('#1f9d55', o.test, 'Testlar') + tile('#64b5f6', o.vid, 'Oʻqilgan mavzular') + '</div></div><p class="mut sm" style="margin:10px 0 0">Umumiy foiz — davomat, uy vazifa, testlar va oʻqilgan mavzularning oʻrtachasi.</p>' + goal(o) + '</div><a class="it" href="#/statistika"><span class="ico g">📈</span><span class="tx"><b>Mening statistikam</b><span>31 mavzu, haftalik oʻsish, jonli dars javoblari</span></span><span class="ch">›</span></a>' + weak() + badges();
     h += '<div class="card"><h2>Natijalar</h2>' + chart() + '</div>';
     var ms = missed(); if (ms) h += '<h2>Bajarilmagan</h2>' + ms;
     h += '<div class="card"><h2>Faollik</h2><div id="calw">' + calendar() + '</div></div>';
@@ -337,6 +337,7 @@
       '<div class="qs"><div><b id="qsN">…</b><span>oʻquvchi</span></div><div><b>' + D.as.filter(function (a) { return !a.due || a.due > Date.now(); }).length + '</b><span>faol vazifa</span></div><div><b id="qsU">…</b><span>tekshirish kerak</span></div></div>' +
       '<div class="qa"><a href="#/jonli"><span>🎥</span>Jonli dars</a><a href="#/yangi"><span>📝</span>Vazifa berish</a><a href="#/natijalar"><span>📊</span>Natijalar</a><a href="#" id="qng"><span>➕</span>Yangi guruh</a></div><h2>Guruhlarim</h2>';
     h += '<a class="it" href="../tahlil/" style="border:2px solid #ffd24d"><span class="ico y">🧑‍🏫</span><span class="tx"><b>Avtotest tahlili</b><span>Savol + belgilar izohi + ovozli oʻqish — darsda doskaga chiqaring</span></span><span class="ch">›</span></a>';
+    h += '<a class="it" href="#/statistika"><span class="ico g">📈</span><span class="tx"><b>Statistika</b><span>Faollik, oʻrtacha natija, qiyin mavzular, eʼtibor kerak oʻquvchilar</span></span><span class="ch">›</span></a>';
     h += D.groups.length ? D.groups.map(function (g) { return '<a class="it" href="#/g/' + g.id + '"><span class="ico">👥</span><span class="tx"><b>' + E(g.name) + '</b><span>Kod: <b style="display:inline;letter-spacing:2px">' + E(g.code) + '</b> · <span data-mn="' + g.id + '">…</span></span></span><span class="ch">›</span></a>'; }).join('') : empty('👥', 'Hali guruh yoʻq. Birinchi guruhingizni oching.');
     h += '<a class="it" href="#/natijalar"><span class="ico g">📊</span><span class="tx"><b>Natijalar</b><span>Guruhlar boʻyicha davomat, test va uy vazifa jadvali</span></span><span class="ch">›</span></a><div class="card"><h3>Yangi guruh</h3><form id="gf" class="row"><input id="gn" maxlength="40" placeholder="Masalan: 03-25 YHQ" style="flex:1" required><button class="btn p">＋ Ochish</button></form><p class="mut sm">Guruh ochilgach 6 harfli kod chiqadi — oʻquvchilar shu kod yoki havola bilan qoʻshiladi.</p></div>';
     V.innerHTML = h;
@@ -579,6 +580,72 @@
       (D.groups.length ? D.groups.map(function (g) { return '<a class="it" href="#/g/' + g.id + '/nat"><span class="ico g">📊</span><span class="tx"><b>' + E(g.name) + '</b><span>' + D.as.filter(function (a) { return a.gid === g.id; }).length + ' ta vazifa</span></span><span class="ch">›</span></a>'; }).join('') : empty('👥', 'Avval guruh oching.'));
   }
 
+  /* ---------- STATISTIKA (o'qituvchi va o'quvchi) ---------- */
+  var sP = '30', sG = 'all', sC = null;
+  function sIn(t) { return sP === 'all' || (t && Date.now() - +new Date(t) <= +sP * 864e5); }
+  function sTile(v, t) { return '<div class="tile"><b>' + v + '</b><span>' + t + '</span></div>'; }
+  function sReal(r) { return !/\(xatolar\)$/.test(String(r.topic)); }
+  function sAvg(L) { return L.length ? Math.round(L.reduce(function (a, r) { return a + pct(r.correct, r.total); }, 0) / L.length) : null; }
+  function sPill(p) { return p == null ? '<span class="mut">—</span>' : '<span class="pill ' + (p >= 80 ? 'g' : p >= 60 ? 'y' : 'r') + '">' + p + '%</span>'; }
+  function sName(t) { return String(t).replace(/^a20v:[^:]+: /, '').replace(/^avtotestonline: ([A-Z]{6}: )?/, ''); }
+  function sDays(res) { /* oxirgi 14 kun: kuniga nechta test */
+    var n = 14, c = [], i, d, k, m = {}, w = 336, hh = 130, mx = 1;
+    res.forEach(function (r) { if (r.at) { k = iso(new Date(r.at)); m[k] = (m[k] || 0) + 1; } });
+    for (i = n - 1; i >= 0; i--) { d = new Date(); d.setDate(d.getDate() - i); c.push([d, m[iso(d)] || 0]); mx = Math.max(mx, m[iso(d)] || 0); }
+    return '<svg class="chart" viewBox="0 0 ' + w + ' ' + hh + '" role="img" aria-label="Oxirgi 14 kundagi testlar">' + c.map(function (x, j) { var bh = x[1] ? Math.max(4, x[1] / mx * 88) : 2, xx = j * 24 + 3;
+      return '<g><title>' + dstr(x[0]) + ' — ' + x[1] + ' ta test</title><rect x="' + xx + '" y="' + (110 - bh) + '" width="18" height="' + bh + '" rx="4" fill="#0b5ed7" opacity="' + (x[1] ? 1 : .25) + '"/>' + (x[1] ? '<text x="' + (xx + 9) + '" y="' + (105 - bh) + '" font-size="10" text-anchor="middle" fill="currentColor">' + x[1] + '</text>' : '') + '<text x="' + (xx + 9) + '" y="124" font-size="10" text-anchor="middle" fill="currentColor" opacity=".7">' + x[0].getDate() + '</text></g>'; }).join('') + '</svg>';
+  }
+  function sTopics(res) { /* mavzu bo'yicha o'rtacha: {no:{p,n}} */
+    var b = {}; res.forEach(function (r) { var m = /(\d+)-mavzu/.exec(r.topic); if (!m) return; (b[m[1]] = b[m[1]] || []).push(r); });
+    return Object.keys(b).map(function (no) { var t = M.topics.filter(function (x) { return String(x.no) === no; })[0]; return { no: no, t: t, p: sAvg(b[no]), n: b[no].length }; }).filter(function (x) { return x.t; });
+  }
+  function sBind(f) { onSeg('sp', function (k) { sP = k; f(); }); }
+  var SEG = [['7', '7 kun'], ['30', '30 kun'], ['all', 'Hammasi']];
+  function tStat() {
+    nav(''); if (!sC) busy('Statistika yuklanmoqda…');
+    var get = sC && Date.now() - sC.t < 3e5 ? Promise.resolve(sC) : Promise.all([K.allStudents(), Promise.all(D.groups.map(function (g) { return members(g.id).catch(function () { return []; }); }))]).then(function (r) { return sC = { t: Date.now(), us: r[0][0], res: r[0][1].filter(sReal), pr: r[0][2], mem: r[1] }; });
+    get.then(function (c) {
+      if (location.hash !== '#/statistika') return;
+      var ids = null, now = Date.now(), pv = {}; c.pr.forEach(function (p) { pv[p.id] = p.v || {}; });
+      function idsOf(i) { var o = {}; (c.mem[i] || []).forEach(function (x) { if (x.ok !== false) o[x.id] = 1; }); return o; }
+      D.groups.forEach(function (g, i) { if (g.id === sG) ids = idsOf(i); });
+      var us = c.us.filter(function (u) { return !ids || ids[u.id]; }), by = {}; c.res.forEach(function (r) { (by[r.uid] = by[r.uid] || []).push(r); });
+      var rows = us.map(function (u) { var all = by[u.id] || [], my = all.filter(function (r) { return sIn(r.at); }), v = pv[u.id] || {}, last = 0; all.forEach(function (r) { last = Math.max(last, r.at ? +r.at : 0); }); Object.keys(v).forEach(function (k) { last = Math.max(last, +v[k] || 0); });
+        return { u: u, res: all, rv: v, n: my.length, all: all.length, avg: sAvg(my), vid: Object.keys(v).length, last: last, my: my }; });
+      var R = [].concat.apply([], rows.map(function (x) { return x.my; })), act = rows.filter(function (x) { return x.last && now - x.last < 7 * 864e5; }).length;
+      var top = rows.filter(function (x) { return x.n; }).sort(function (a, b) { return b.avg - a.avg || b.n - a.n; }).slice(0, 5);
+      var bad = rows.filter(function (x) { return !x.last || now - x.last > 7 * 864e5 || (x.avg != null && x.avg < 60); }).sort(function (a, b) { return a.last - b.last; });
+      var hard = sTopics(R).sort(function (a, b) { return a.p - b.p; }).slice(0, 5);
+      var line = function (x, s) { return '<button class="it" data-u="' + E(x.u.id) + '" style="width:100%;text-align:left"><span class="ico">' + E(initials(x.u.name)) + '</span><span class="tx"><b>' + E(x.u.name) + '</b><span>' + s + '</span></span>' + sPill(x.avg) + '</button>'; };
+      V.innerHTML = '<a class="back" href="#/">← Bosh sahifa</a><h1>Statistika</h1>' + seg('sp', SEG, sP) +
+        (D.groups.length ? '<label class="l" for="sg">Guruh</label><select id="sg"><option value="all">Hamma oʻquvchilar</option>' + D.groups.map(function (g) { return '<option value="' + E(g.id) + '"' + (g.id === sG ? ' selected' : '') + '>' + E(g.name) + '</option>'; }).join('') + '</select>' : '') +
+        '<div class="tiles" style="grid-template-columns:1fr 1fr;margin:12px 0">' + sTile(rows.length, 'oʻquvchi') + sTile(act, 'oxirgi 7 kunda faol') + sTile(R.length, 'ishlangan test') + sTile(R.length ? sAvg(R) + '%' : '—', 'oʻrtacha natija') + '</div>' +
+        '<div class="card"><h2>Oxirgi 14 kundagi testlar</h2>' + sDays([].concat.apply([], rows.map(function (x) { return x.res; }))) + '</div>' +
+        (D.groups.length > 1 && !ids ? '<div class="card tw"><h2>Guruhlar</h2><table><tr><th>Guruh</th><th>Oʻquvchi</th><th>Test</th><th>Oʻrtacha</th></tr>' + D.groups.map(function (g, i) { var o = idsOf(i), L = R.filter(function (r) { return o[r.uid]; }); return '<tr><td>' + E(g.name) + '</td><td>' + Object.keys(o).length + '</td><td>' + L.length + '</td><td>' + sPill(sAvg(L)) + '</td></tr>'; }).join('') + '</table></div>' : '') +
+        '<div class="card"><h2>Eng qiyin mavzular</h2>' + (hard.length ? hard.map(function (x) { return '<a class="it" href="#/yangi/' + encodeURIComponent(x.t.id) + '"><span class="tx"><b>' + E(x.no + '. ' + x.t.n) + '</b><span>' + x.n + ' ta test · bosib, shu mavzudan vazifa bering</span></span>' + sPill(x.p) + '</a>'; }).join('') : '<p class="mut">Bu davrda mavzu testi ishlanmagan.</p>') + '</div>' +
+        '<div class="card"><h2>Eng yaxshi natijalar</h2>' + (top.length ? top.map(function (x) { return line(x, x.n + ' ta test · ' + x.vid + '/31 mavzu'); }).join('') : '<p class="mut">Bu davrda test ishlanmagan.</p>') + '</div>' +
+        '<div class="card"><h2>Eʼtibor kerak (' + bad.length + ')</h2><p class="mut sm">7 kundan beri kirmagan yoki oʻrtachasi 60% dan past.</p>' + (bad.length ? bad.slice(0, 15).map(function (x) { return line(x, x.last ? 'Oxirgi faollik: ' + dstr(x.last) : 'Hali boshlamagan'); }).join('') : '<p class="mut">Hamma faol 👍</p>') + '</div>' +
+        '<a class="it" href="#/oquvchilar"><span class="ico g">🎓</span><span class="tx"><b>Hamma oʻquvchilar jadvali</b></span><span class="ch">›</span></a>';
+      sBind(tStat); var s = document.getElementById('sg'); if (s) s.onchange = function () { sG = s.value; tStat(); };
+      Array.prototype.forEach.call(V.querySelectorAll('[data-u]'), function (b) { b.onclick = function () { var x = rows.filter(function (y) { return y.u.id === b.getAttribute('data-u'); })[0], a = {}; Object.keys(x).forEach(function (k) { a[k] = x[k]; }); a.n = x.all; a.avg = sAvg(x.res); stDetail(a); }; });
+    }, function (x) { V.innerHTML = '<a class="back" href="#/">← Bosh sahifa</a>' + empty('⚠️', 'Statistika yuklanmadi.'); err(x); });
+  }
+  function sStat() {
+    nav('');
+    var all = (D.res || []).filter(sReal), R = all.filter(function (r) { return sIn(r.at); }), q = 0, ok = 0, best = null, b = topicBest(all), rd = (D.prog && D.prog.v) || {};
+    R.forEach(function (r) { q += r.total; ok += r.correct; best = Math.max(best || 0, pct(r.correct, r.total)); });
+    var wk = function (a, z) { return sAvg(all.filter(function (r) { var d = r.at ? (Date.now() - r.at) / 864e5 : 1e9; return d >= a && d < z; })); }, w1 = wk(0, 7), w0 = wk(7, 14);
+    var lv = R.filter(function (r) { return /^Jonli dars: /.test(r.topic); }), lt = all.filter(function (r) { return r.at; }).sort(function (x, y) { return y.at - x.at; }).slice(0, 10);
+    V.innerHTML = '<a class="back" href="#/">← Bosh sahifa</a><h1>Mening statistikam</h1>' + seg('sp', SEG, sP) +
+      '<div class="tiles" style="grid-template-columns:1fr 1fr;margin:12px 0">' + sTile(R.length, 'ishlangan test') + sTile(R.length ? sAvg(R) + '%' : '—', 'oʻrtacha natija') + sTile(best == null ? '—' : best + '%', 'eng yaxshi natija') + sTile(ok + ' / ' + q, 'toʻgʻri javob') + sTile(Object.keys(rd).length + '/' + (M.topics.length || 31), 'oʻqilgan mavzu') + sTile(streakBest() + ' kun', 'eng uzun seriya') + '</div>' +
+      (w1 != null && w0 != null ? '<div class="card"><div class="row"><span>Bu hafta <b>' + w1 + '%</b>, oldingi hafta <b>' + w0 + '%</b></span><span class="sp"></span><span class="pill ' + (w1 >= w0 ? 'g' : 'r') + '">' + (w1 >= w0 ? '+' : '') + (w1 - w0) + '%</span></div></div>' : '') +
+      '<div class="card"><h2>Oxirgi 14 kundagi testlar</h2>' + sDays(all) + '</div>' +
+      (lv.length ? '<div class="card"><h2>Jonli darsdagi javoblar</h2>' + lv.slice().sort(function (x, y) { return (y.at || 0) - (x.at || 0); }).slice(0, 8).map(function (r) { return '<div class="row" style="padding:6px 0"><span>' + E(r.topic.slice(12)) + (r.at ? '<br><span class="mut sm">' + dstr(r.at) + '</span>' : '') + '</span><span class="sp"></span><b>' + r.correct + ' / ' + r.total + '</b></div>'; }).join('') + '</div>' : '') +
+      '<div class="card"><h2>31 mavzu boʻyicha natijam</h2><p class="mut sm">Har mavzudagi eng yaxshi test natijasi. Mavzuni bosib, qayta ishlang.</p>' + M.topics.map(function (t) { var p = b[t.no]; return '<a class="row" style="padding:8px 0;border-bottom:1px solid var(--line);text-decoration:none;color:inherit;flex-wrap:nowrap" href="../kurs/#/dars/' + encodeURIComponent(t.id) + '"><span style="flex:1">' + E(t.no + '. ' + t.n) + '</span>' + sPill(p) + '</a>'; }).join('') + '</div>' +
+      '<div class="card"><h2>Oxirgi testlar</h2>' + (lt.length ? lt.map(function (r) { return '<div class="row" style="padding:6px 0;flex-wrap:nowrap"><span style="flex:1">' + E(sName(r.topic)) + '<br><span class="mut sm">' + dtstr(r.at) + '</span></span>' + sPill(pct(r.correct, r.total)) + '</div>'; }).join('') : '<p class="mut">Hali test ishlanmagan.</p>') + '</div>';
+    sBind(sStat);
+  }
+
   /* ---------- yo'nalish ---------- */
   function route() {
     var p = (location.hash || '#/').replace(/^#\/?/, '').split('/');
@@ -593,11 +660,11 @@
       if (!isT()) { checkNew(); watch(); }
       if (isT()) {
         if (p[0] === 'g' && p[1]) return tGroup(p[1], p[2] === 'nat' ? 'nat' : undefined);
-        if (p[0] === 'vazifalar') return tTasks(); if (p[0] === 'yangi') return tNew(p[1]); if (p[0] === 'kurs') return tCourse(p[1]); if (p[0] === 'oquvchilar') return tStudents(); if (p[0] === 'v' && p[1]) return tTask(p[1]);
+        if (p[0] === 'vazifalar') return tTasks(); if (p[0] === 'yangi') return tNew(p[1]); if (p[0] === 'kurs') return tCourse(p[1]); if (p[0] === 'oquvchilar') return tStudents(); if (p[0] === 'statistika') return tStat(); if (p[0] === 'v' && p[1]) return tTask(p[1]);
         if (p[0] === 'natijalar') return tResults(); if (p[0] === 'jonli') return sLive(); if (p[0] === 'profil') return sProfile();
         return tGroups();
       }
-      if (p[0] === 'testlar') return sTests(); if (p[0] === 'uyvazifa') return sHw(); if (p[0] === 'uy' && p[1]) return sHwOne(p[1]);
+      if (p[0] === 'statistika') return sStat(); if (p[0] === 'testlar') return sTests(); if (p[0] === 'uyvazifa') return sHw(); if (p[0] === 'uy' && p[1]) return sHwOne(p[1]);
       if (p[0] === 'jonli') return sLive(); if (p[0] === 'profil') return sProfile();
       sHome();
     }, function (x) {

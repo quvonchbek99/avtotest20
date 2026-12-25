@@ -4,6 +4,7 @@
      BOT_TOKEN  — @avtotest20uz_bot tokeni (Secret)
      SA_EMAIL   — Firebase service account email (…@avtotest20-8f339.iam.gserviceaccount.com)
      SA_KEY     — o'sha service account'ning private_key matni (Secret, -----BEGIN PRIVATE KEY----- bilan)
+     TURN_ID, TURN_KEY — Cloudflare → Realtime → TURN Server kaliti (TURN_KEY — Secret). Jonli darsga mobil internetdan ulanish uchun
      ORIGINS    — https://quvonchbek99.github.io,https://texnikum1son.uz */
 const enc = new TextEncoder();
 const hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
@@ -130,6 +131,13 @@ export default {
     if (url.pathname === '/' && req.method === 'GET') return json({ ok: true, service: 'avtotest20 tg-kirish' });
     if (url.pathname === '/bot' && req.method === 'POST') { if (!env.BOT_TOKEN || req.headers.get('X-Telegram-Bot-Api-Secret-Token') !== await secretOf(env)) return new Response('no', { status: 403 }); try { await onUpdate(env, await req.json()); } catch (e) {} return new Response('ok'); }
     if (url.pathname === '/setup' && req.method === 'GET') { if (!env.BOT_TOKEN) return json({ error: 'server sozlanmagan' }, 500); return json(await setup(env, url.origin)); }
+    if (url.pathname === '/ice' && req.method === 'POST') { /* jonli dars: vaqtinchalik (6 soat) TURN paroli */
+      if (!ok) return json({ error: 'ruxsat yoʻq' }, 403);
+      if (!env.TURN_ID || !env.TURN_KEY) return json({ error: 'TURN sozlanmagan' }, 503);
+      const r = await fetch('https://rtc.live.cloudflare.com/v1/turn/keys/' + env.TURN_ID + '/credentials/generate-ice-servers', { method: 'POST', headers: { Authorization: 'Bearer ' + env.TURN_KEY, 'Content-Type': 'application/json' }, body: JSON.stringify({ ttl: 21600 }) });
+      if (!r.ok) return json({ error: 'TURN javob bermadi' }, 502);
+      return json({ iceServers: (await r.json()).iceServers });
+    }
     if (url.pathname === '/link' && req.method === 'POST') {
       if (!ok) return json({ error: 'ruxsat yoʻq' }, 403);
       if (!env.BOT_TOKEN || !env.SA_EMAIL || !env.SA_KEY) return json({ error: 'server sozlanmagan' }, 500);

@@ -1,0 +1,27 @@
+Statistika|Статистика|Statistics|Статистика
+Mening statistikam|Моя статистика|My statistics|Менің статистикам
+Dars statistikasi|Статистика урока|Lesson statistics|Сабақ статистикасы
+Statistika yuklanmoqda…|Статистика загружается…|Loading statistics…|Статистика жүктелуде…
+Statistika yuklanmadi.|Статистика не загрузилась.|Statistics did not load.|Статистика жүктелмеді.
+Faollik, oʻrtacha natija, qiyin mavzular, eʼtibor kerak oʻquvchilar|Активность, средний результат, трудные темы, кому нужна помощь|Activity, average score, hard topics, students who need attention|Белсенділік, орташа нәтиже, қиын тақырыптар, көңіл бөлу керек оқушылар
+31 mavzu, haftalik oʻsish, jonli dars javoblari|31 тема, рост за неделю, ответы на живых уроках|31 topics, weekly progress, live lesson answers|31 тақырып, апталық өсім, тікелей сабақ жауаптары
+Hamma oʻquvchilar|Все ученики|All students|Барлық оқушылар
+ishlangan test|пройдено тестов|tests taken|орындалған тест
+oʻrtacha natija|средний результат|average score|орташа нәтиже
+eng yaxshi natija|лучший результат|best score|ең жақсы нәтиже
+toʻgʻri javob|правильных ответов|correct answers|дұрыс жауап
+oʻqilgan mavzu|изучено тем|topics read|оқылған тақырып
+eng uzun seriya|самая длинная серия|longest streak|ең ұзақ серия
+Oxirgi 14 kundagi testlar|Тесты за последние 14 дней|Tests in the last 14 days|Соңғы 14 күндегі тесттер
+Guruhlar|Группы|Groups|Топтар
+Eng qiyin mavzular|Самые трудные темы|Hardest topics|Ең қиын тақырыптар
+Bu davrda mavzu testi ishlanmagan.|За этот период тестов по темам не было.|No topic tests in this period.|Бұл кезеңде тақырып тесті орындалмаған.
+Eng yaxshi natijalar|Лучшие результаты|Top results|Ең жақсы нәтижелер
+Bu davrda test ishlanmagan.|За этот период тестов не было.|No tests in this period.|Бұл кезеңде тест орындалмаған.
+7 kundan beri kirmagan yoki oʻrtachasi 60% dan past.|Не заходили 7 дней или средний результат ниже 60%.|Inactive for 7 days or average below 60%.|7 күн кірмеген немесе орташасы 60%-дан төмен.
+Hali boshlamagan|Ещё не начал|Not started yet|Әлі бастамаған
+Hamma oʻquvchilar jadvali|Таблица всех учеников|Table of all students|Барлық оқушылар кестесі
+Jonli darsdagi javoblar|Ответы на живых уроках|Live lesson answers|Тікелей сабақтағы жауаптар
+31 mavzu boʻyicha natijam|Мои результаты по 31 теме|My results across 31 topics|31 тақырып бойынша нәтижем
+Har mavzudagi eng yaxshi test natijasi. Mavzuni bosib, qayta ishlang.|Лучший результат по каждой теме. Нажмите на тему, чтобы повторить.|Best test result for each topic. Tap a topic to practise again.|Әр тақырыптағы ең жақсы нәтиже. Қайталау үшін тақырыпты басыңыз.
+Oxirgi testlar|Последние тесты|Recent tests|Соңғы тесттер
