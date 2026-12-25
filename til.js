@@ -27,7 +27,7 @@
   document.documentElement.lang = L === 'kk' ? 'kk' : L;
 
   var D = window.AT20_D = window.AT20_D || {};
-  document.write('<script src="' + base + 'til/' + L + '.js?v=2"><\/script>');
+  document.write('<script src="' + base + 'til/' + L + '.js?v=3"><\/script>');
 
   var norm = function (s) { return s.replace(/[ʻʼ‘’`']/g, "'").replace(/\s+/g, ' ').trim(); };
   var NUM = /\d+(?:[.,]\d+)*/g;

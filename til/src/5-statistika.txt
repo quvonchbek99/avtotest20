@@ -25,3 +25,4 @@ Jonli darsdagi javoblar|Ответы на живых уроках|Live lesson an
 31 mavzu boʻyicha natijam|Мои результаты по 31 теме|My results across 31 topics|31 тақырып бойынша нәтижем
 Har mavzudagi eng yaxshi test natijasi. Mavzuni bosib, qayta ishlang.|Лучший результат по каждой теме. Нажмите на тему, чтобы повторить.|Best test result for each topic. Tap a topic to practise again.|Әр тақырыптағы ең жақсы нәтиже. Қайталау үшін тақырыпты басыңыз.
 Oxirgi testlar|Последние тесты|Recent tests|Соңғы тесттер
+Ustoz bergan # harfli xona kodini yozing — ismingizni kiritib, darsga qo'shilasiz.|Введите код комнаты из # букв от преподавателя, укажите имя — и вы на уроке.|Enter the #-letter room code from your teacher, type your name and you're in.|Ұстаз берген # әріпті бөлме кодын жазып, атыңызды енгізіңіз — сабаққа қосыласыз.

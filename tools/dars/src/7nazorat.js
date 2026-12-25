@@ -1,6 +1,6 @@
 /* NAZORAT: aloqa o'lchovlari (ping, yo'qotish, tezlik, sifat), ustoz sozlamalari, test banneri va Kuvi yordamchisi */
-const SDEF={chat:1,mic:1,cam:1,react:1,sec:0,keep:1,smooth:0,mon:1,gok:1,gauto:0,speak:1,sask:1};
-let SS={...SDEF,...(()=>{try{return JSON.parse(lsg('kdset','{}'))}catch{return{}}})()};
+const SDEF={chat:1,mic:1,cam:1,react:1,sec:0,keep:1,smooth:0,mon:1,gok:1,gauto:1,speak:1,sask:0};
+let SS={...SDEF,...(()=>{try{const o=JSON.parse(lsg('kdset','{}'));/* 2026-12-25: hamma ruxsatsiz kiradi — eski saqlangan sozlama bir marta yangilanadi */if(lsg('kdset_v','')!=='2'){delete o.sask;delete o.gauto;lss('kdset',JSON.stringify(o));lss('kdset_v','2')}return o}catch{return{}}})()};
 const NZ={rows:[],me:null,log:[],seen:{},bad:{},errs:0};
 const fmtMs=v=>v==null?'—':Math.round(v)+' ms',lvl=r=>!r||r.rtt==null?0:(r.rtt>400||r.loss>8||r.fps!=null&&r.fps<3&&r.cam)?3:(r.rtt>150||r.loss>2)?2:1;
 const LV=['—','Yaxshi','O‘rtacha','Yomon'],LC=['#888','var(--ok)','#c77700','var(--er)'];
